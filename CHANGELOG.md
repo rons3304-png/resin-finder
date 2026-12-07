@@ -527,3 +527,671 @@ Catalog audit. New rows only. No existing row or value was deleted or overwritte
   - data_confidence: (new row) datasheet
   - notes: (new row) White low-migration grade from the Henkel photopolymer portfolio table. HDT at 0.455 MPa ASTM D648, tensile stress at break, elongation and Young's modulus ASTM D638, flexural modulus ASTM D790, notched Izod ASTM D256, Shore D (3 s) ASTM D2240. Product page https://www.loctiteam.com/loctite-3d-ind3785/ says FDA and EU food-contact use is limited to a validated workflow and the certification scope; no standard number is printed there, so regulatory is empty. Wavelength is not printed on the page; 405 nm is taken from the LOCTITE 3D DLP platform used for the rest of this portfolio.
   - category_group: (new row) Engineering
+
+Second pass, 2026-12-07. New rows only. No existing value was overwritten. Ranges were not averaged.
+
+- **3D Systems — Figure 4 Rigid Composite White** (added). Source: https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-figure-4-rigid-composite-white-datasheet-a4-2025-04-04-web.pdf
+  - name: (new row) Figure 4 Rigid Composite White
+  - manufacturer: (new row) 3D Systems
+  - family: (new row) Figure 4
+  - category: (new row) Rigid / Filled
+  - special_properties: (new row) ["Rigid","High-stiffness"]
+  - applications: (new row) ["Wind tunnel models","Automotive","Jigs & fixtures","Molds & tooling"]
+  - technologies: (new row) ["DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["3D Systems Figure 4 Production"]
+  - status: (new row) Active
+  - colors: (new row) ["White"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 85
+  - tensile_modulus_mpa: (new row) 10200
+  - elongation_at_break_pct: (new row) 1.9
+  - flexural_strength_mpa: (new row) 143
+  - flexural_modulus_mpa: (new row) 9600
+  - izod_impact_notched_j_m: (new row) 15.4
+  - shore_hardness_d: (new row) 90
+  - density_g_cm3: (new row) 1.71
+  - water_absorption_pct: (new row) 0.49
+  - post_cure: (new row) ASTM column, ZY orientation, conditioned at least 40 h at 23 °C and 50% RH. The ISO column is not stored.
+  - datasheet_url: (new row) https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-figure-4-rigid-composite-white-datasheet-a4-2025-04-04-web.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Filled rigid resin. ASTM D638 Type IV, ASTM D790, ASTM D256, ASTM D2240, ASTM D792, ASTM D570. Unnotched Izod 90 J/m (ASTM D4812) is not stored. ISO tensile strength 78 MPa and ISO flexural modulus 10700 MPa are not stored. Marketing text says flexural modulus over 10000 MPa; the ASTM ZY value stored is 9600 MPa.
+  - category_group: (new row) Engineering
+- **3D Systems — Figure 4 Tough Clear** (added). Source: https://www.3dsystems.com/sites/default/files/2023-05/3d-systems-figure-4-tough-clear-datasheet-usen-2023-04-26-a-print_0.pdf
+  - name: (new row) Figure 4 Tough Clear
+  - manufacturer: (new row) 3D Systems
+  - family: (new row) Figure 4
+  - category: (new row) Clear / Optical
+  - special_properties: (new row) ["Tough","Transparent","UV-stable"]
+  - applications: (new row) ["End-use parts","Lenses & light guides","Functional prototypes","Consumer goods"]
+  - technologies: (new row) ["DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["3D Systems Figure 4 Standalone","3D Systems Figure 4 Production"]
+  - status: (new row) Active
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Transparent
+  - tensile_strength_mpa: (new row) 52
+  - tensile_modulus_mpa: (new row) 2300
+  - elongation_at_break_pct: (new row) 12.3
+  - flexural_strength_mpa: (new row) 72
+  - flexural_modulus_mpa: (new row) 2200
+  - izod_impact_notched_j_m: (new row) 19
+  - shore_hardness_d: (new row) 81
+  - viscosity_mpa_s: (new row) 46
+  - density_g_cm3: (new row) 1.2
+  - water_absorption_pct: (new row) 0.57
+  - post_cure: (new row) ASTM column, ZY orientation, conditioned at least 40 h at 23 °C and 50% RH. The ISO column is not stored.
+  - layer_heights_um: (new row) [30]
+  - datasheet_url: (new row) https://www.3dsystems.com/sites/default/files/2023-05/3d-systems-figure-4-tough-clear-datasheet-usen-2023-04-26-a-print_0.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Tensile strength stored is ultimate (yield is also 52 MPa). ASTM D638 Type IV, ASTM D790, ASTM D256, ASTM D2240, ASTM D792, ASTM D570. Viscosity 46 cps at 25 °C. Solid density stored; liquid density 1.11 g/cm³. Unnotched Izod 460 J/m (ASTM D4812) is not stored. Default print layer 30 µm.
+  - category_group: (new row) Engineering
+- **3D Systems — Figure 4 Tough 75C FR Black** (added). Source: https://www.3dsystems.com/sites/default/files/2025-06/3d-systems-figure-4-tough-75c-fr-black-datasheet-usen-2025-05-27-web.pdf
+  - name: (new row) Figure 4 Tough 75C FR Black
+  - manufacturer: (new row) 3D Systems
+  - family: (new row) Figure 4
+  - category: (new row) Flame Retardant
+  - special_properties: (new row) ["Tough","Flame-retardant","Self-extinguishing"]
+  - applications: (new row) ["Electronics housings","Connectors & electronics","Housings & enclosures"]
+  - technologies: (new row) ["DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["3D Systems Figure 4 Standalone","3D Systems Figure 4 Production","3D Systems Figure 4 135"]
+  - status: (new row) Active
+  - colors: (new row) ["Black"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 31
+  - tensile_modulus_mpa: (new row) 1200
+  - elongation_at_break_pct: (new row) 7.8
+  - flexural_strength_mpa: (new row) 45
+  - flexural_modulus_mpa: (new row) 1200
+  - izod_impact_notched_j_m: (new row) 17
+  - shore_hardness_d: (new row) 79
+  - hdt_0_45_mpa_c: (new row) 80
+  - hdt_1_82_mpa_c: (new row) 52
+  - viscosity_mpa_s: (new row) 3500
+  - density_g_cm3: (new row) 1.34
+  - water_absorption_pct: (new row) 0.35
+  - post_cure: (new row) ASTM column, ZY orientation, conditioned at least 40 h at 23 °C and 50% RH. The ISO column is not stored.
+  - regulatory: (new row) ["UL 94 V-0"]
+  - datasheet_url: (new row) https://www.3dsystems.com/sites/default/files/2025-06/3d-systems-figure-4-tough-75c-fr-black-datasheet-usen-2025-05-27-web.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) UL 94 V-0 at 0.4 mm. ASTM D638, ASTM D790, ASTM D256, ASTM D2240, ASTM D648, ASTM D792, ASTM D570. Viscosity 3500 cPs at 25 °C. Solid density stored; liquid density 1.26 g/cm³. Unnotched Izod 210 J/m (ASTM D4812) is not stored. The Figure 4 materials guide also states a FAR 25.853 60-second burn at 1 mm.
+  - category_group: (new row) Engineering
+- **Phrozen — Tough ABS-like+** (added). Source: https://www.phrozen3d.com/uploads/Blogs/shopify/User_Guide_Tough_ABS_Like_EN.pdf
+  - name: (new row) Tough ABS-like+
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Engineering
+  - category: (new row) Tough / ABS-like
+  - special_properties: (new row) ["Tough","405nm-compatible"]
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Gray"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 35.8
+  - tensile_modulus_mpa: (new row) 2490
+  - elongation_at_break_pct: (new row) 17.7
+  - flexural_strength_mpa: (new row) 80
+  - flexural_modulus_mpa: (new row) 1900
+  - izod_impact_notched_j_m: (new row) 66.4
+  - hdt_0_45_mpa_c: (new row) 57
+  - density_g_cm3: (new row) 1.11
+  - post_cure: (new row) UV post-cure (Phrozen Cure & Wash). Shore D is a range and is not stored.
+  - datasheet_url: (new row) https://www.phrozen3d.com/uploads/Blogs/shopify/User_Guide_Tough_ABS_Like_EN.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) UV post-cured single values. ASTM D638, ASTM D790, ASTM D256, ASTM D648. Liquid density ASTM D4052-18a. Shore D 75–80 (ASTM D2240) left null. Viscosity 130–180 cps at 30 °C left null.
+  - category_group: (new row) Engineering
+- **Phrozen — Rigid PC/GF-like** (added). Source: https://www.phrozen3d.com/uploads/Blogs/shopify/PC_GF_Like_EH_20250820.pdf
+  - name: (new row) Rigid PC/GF-like
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Engineering
+  - category: (new row) Rigid / Filled
+  - special_properties: (new row) ["Rigid","High-stiffness","405nm-compatible"]
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Black"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 48.4
+  - tensile_modulus_mpa: (new row) 2567
+  - elongation_at_break_pct: (new row) 9.4
+  - flexural_strength_mpa: (new row) 110.8
+  - flexural_modulus_mpa: (new row) 3015.9
+  - izod_impact_notched_j_m: (new row) 39.8
+  - hdt_0_45_mpa_c: (new row) 65
+  - density_g_cm3: (new row) 1.12
+  - post_cure: (new row) Regular UV post-cure, 120 min (Phrozen Cure & Wash). The UV plus thermal column (2 h at 100 °C) is not used.
+  - datasheet_url: (new row) https://www.phrozen3d.com/uploads/Blogs/shopify/PC_GF_Like_EH_20250820.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) UV post-cured column. ASTM D638, ASTM D790, ASTM D256, ASTM D648. Liquid density ASTM D4052-18a. Shore D 80–82 left null. Viscosity 220–300 cps at 30 °C left null. UV plus thermal, not stored: tensile 63 MPa, modulus 3330 MPa, elongation 5.5%, flexural strength 114.4 MPa, flexural modulus 3007.5 MPa, notched Izod 35.5 J/m, HDT 95.6 °C.
+  - category_group: (new row) Engineering
+- **Phrozen — Aqua Clear Plus** (added). Source: https://www.phrozen3d.com/uploads/Blogs/shopify/Aqua_Clear_Plus_EH_20251120.pdf
+  - name: (new row) Aqua Clear Plus
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Aqua
+  - category: (new row) Clear / Optical
+  - special_properties: (new row) ["Transparent","High-resolution","405nm-compatible"]
+  - applications: (new row) ["Visual prototypes","Lenses & light guides"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Translucent
+  - tensile_strength_mpa: (new row) 34
+  - tensile_modulus_mpa: (new row) 2277.3
+  - elongation_at_break_pct: (new row) 13.6
+  - izod_impact_notched_j_m: (new row) 42.9
+  - hdt_0_45_mpa_c: (new row) 47.9
+  - density_g_cm3: (new row) 1.09
+  - post_cure: (new row) UV post-cure (Phrozen Wash & Cure Kit).
+  - datasheet_url: (new row) https://www.phrozen3d.com/uploads/Blogs/shopify/Aqua_Clear_Plus_EH_20251120.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Appearance is clear with a slight yellow tone. ASTM D638, ASTM D256, ASTM D648. Liquid density ASTM D4052-18a. Shore D 75–80 and viscosity 200–350 cps at 30 °C left null. Transmission 85–95% has no field.
+  - category_group: (new row) Prototyping
+- **Phrozen — AnyCast** (added). Source: https://phrozen3d.com/uploads/Blogs/shopify/AnyCast_EH_20260226.pdf
+  - name: (new row) AnyCast
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Castable
+  - category: (new row) Castable / Wax
+  - special_properties: (new row) ["Castable","405nm-compatible"]
+  - applications: (new row) ["Jewelry","Investment casting"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Green"]
+  - transparency: (new row) Opaque
+  - izod_impact_notched_j_m: (new row) 26.7
+  - post_cure: (new row) UV post-cure (Phrozen Wash & Cure Kit).
+  - datasheet_url: (new row) https://phrozen3d.com/uploads/Blogs/shopify/AnyCast_EH_20260226.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Notched Izod 26.7 J/m (ASTM D256) is the only single mechanical figure. Left null: liquid density 1.05–1.25 g/cm³ (ASTM D4052-18a), Shore D 70–73 (ASTM D2240), ash 0–0.1% (TGA, ASTM E1131 as printed ASTM E113), viscosity 150–250 cps at 30 °C.
+  - category_group: (new row) Casting & Ceramics
+- **Phrozen — Tough 100E Green** (added). Source: https://www.phrozen3d.com/uploads/Blogs/shopify/Tough_100E_EN_20260731.pdf
+  - name: (new row) Tough 100E Green
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Engineering
+  - category: (new row) Tough / ABS-like
+  - special_properties: (new row) ["Tough","High-elongation","405nm-compatible"]
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Green"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 29.9
+  - tensile_modulus_mpa: (new row) 1058.8
+  - elongation_at_break_pct: (new row) 93.5
+  - flexural_strength_mpa: (new row) 33.2
+  - flexural_modulus_mpa: (new row) 1381.7
+  - izod_impact_notched_j_m: (new row) 69.1
+  - hdt_0_45_mpa_c: (new row) 51.5
+  - density_g_cm3: (new row) 1.1
+  - water_absorption_pct: (new row) 5.82
+  - post_cure: (new row) Regular UV post-cure, 60 min (Phrozen Wash & Cure Kit or Cure Mega S).
+  - datasheet_url: (new row) https://www.phrozen3d.com/uploads/Blogs/shopify/Tough_100E_EN_20260731.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Green column. Black is a separate row because the TDS publishes different numbers. ASTM D638, ASTM D790, ASTM D256, ASTM D648, ASTM D570. Liquid density ASTM D4052-18a. Shore D 69–76 and viscosity 1900–2500 cps at 30 °C left null.
+  - category_group: (new row) Engineering
+- **Phrozen — Tough 100E Black** (added). Source: https://www.phrozen3d.com/uploads/Blogs/shopify/Tough_100E_EN_20260731.pdf
+  - name: (new row) Tough 100E Black
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Engineering
+  - category: (new row) Tough / ABS-like
+  - special_properties: (new row) ["Tough","High-elongation","405nm-compatible"]
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Black"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 24.6
+  - tensile_modulus_mpa: (new row) 925.4
+  - elongation_at_break_pct: (new row) 100.5
+  - flexural_strength_mpa: (new row) 23
+  - flexural_modulus_mpa: (new row) 711
+  - izod_impact_notched_j_m: (new row) 77.3
+  - hdt_0_45_mpa_c: (new row) 52.7
+  - density_g_cm3: (new row) 1.1
+  - water_absorption_pct: (new row) 5.79
+  - post_cure: (new row) Regular UV post-cure, 60 min (Phrozen Wash & Cure Kit or Cure Mega S).
+  - datasheet_url: (new row) https://www.phrozen3d.com/uploads/Blogs/shopify/Tough_100E_EN_20260731.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Black column of the Tough 100E TDS. ASTM D638, ASTM D790, ASTM D256, ASTM D648, ASTM D570. Liquid density ASTM D4052-18a. Shore D 69–76 and viscosity 1900–2500 cps at 30 °C left null.
+  - category_group: (new row) Engineering
+- **Phrozen — Speed Plus** (added). Source: https://phrozen3d.com/uploads/Blogs/shopify/Speed_Plus_Black_EN_20260729.pdf
+  - name: (new row) Speed Plus
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Standard
+  - category: (new row) Draft / Fast
+  - special_properties: (new row) ["Fast-printing","405nm-compatible"]
+  - applications: (new row) ["Concept models","Visual prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Black"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 43.6
+  - tensile_modulus_mpa: (new row) 2414
+  - elongation_at_break_pct: (new row) 5.7
+  - izod_impact_notched_j_m: (new row) 39.2
+  - hdt_0_45_mpa_c: (new row) 64.8
+  - density_g_cm3: (new row) 1.14
+  - post_cure: (new row) UV post-cure (Phrozen Wash & Cure Kit). Duration is not in the TDS table.
+  - datasheet_url: (new row) https://phrozen3d.com/uploads/Blogs/shopify/Speed_Plus_Black_EN_20260729.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Black. ASTM D638, ASTM D256, ASTM D648. Liquid density ASTM D4052-18a. Shore D 85–88 and viscosity 150–250 cps left null. The viscosity line does not state 25 °C.
+  - category_group: (new row) Prototyping
+- **Phrozen — Ceramic White** (added). Source: https://www.phrozen3d.com/uploads/Blogs/shopify/Ceramic_White_EH_20250725.pdf
+  - name: (new row) Ceramic White
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Engineering
+  - category: (new row) Rigid / Filled
+  - special_properties: (new row) ["Ceramic-filled","Rigid","High-stiffness","405nm-compatible"]
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["White"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 49.6
+  - tensile_modulus_mpa: (new row) 4320
+  - elongation_at_break_pct: (new row) 2
+  - flexural_strength_mpa: (new row) 72
+  - flexural_modulus_mpa: (new row) 4320
+  - izod_impact_notched_j_m: (new row) 26
+  - hdt_0_45_mpa_c: (new row) 90
+  - density_g_cm3: (new row) 1.45
+  - water_absorption_pct: (new row) 0.86
+  - post_cure: (new row) The only published mechanical column is UV plus thermal: 120 min UV, then 24 h at 80 °C.
+  - datasheet_url: (new row) https://www.phrozen3d.com/uploads/Blogs/shopify/Ceramic_White_EH_20250725.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) No UV-only column is published. ASTM D638, ASTM D790, ASTM D256, ASTM D648, ASTM D570. Liquid density ASTM D4052-18a. Shore D is published as >90 and was left null. Viscosity 45–120 cps at 30 °C left null.
+  - category_group: (new row) Engineering
+- **AmeraLabs — CIT-25** (added). Source: https://ameralabs.com/docs/datasheets/CIT-25-TDS.pdf
+  - name: (new row) CIT-25
+  - manufacturer: (new row) AmeraLabs
+  - family: (new row) Dental
+  - category: (new row) Dental Other
+  - special_properties: (new row) ["Biocompatible","Dental","405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Custom trays"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 56.6
+  - tensile_modulus_mpa: (new row) 3190
+  - elongation_at_break_pct: (new row) 3.1
+  - flexural_strength_mpa: (new row) 84.3
+  - flexural_modulus_mpa: (new row) 2590
+  - shore_hardness_d: (new row) 87
+  - hdt_0_45_mpa_c: (new row) 165.6
+  - hdt_1_82_mpa_c: (new row) 65.7
+  - tg_c: (new row) 140.3
+  - viscosity_mpa_s: (new row) 692.2
+  - density_g_cm3: (new row) 1.24
+  - water_absorption_pct: (new row) 0.22
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) 10 min IPA, 30 min air dry, then 1 h UV (365, 380 and 395 nm sources). Specimens printed at 50 µm.
+  - layer_heights_um: (new row) [50]
+  - regulatory: (new row) ["CE marked","ISO 10993-1"]
+  - datasheet_url: (new row) https://ameralabs.com/docs/datasheets/CIT-25-TDS.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) TDS v1 dated 2026-09-02. Tensile stress at break 56.6 MPa and elongation 3.1% (ISO 527). Tensile modulus stored is 3.19 GPa from the post-cured elongation-modulus figure; 140.3 on that same extracted row is the tan-δ glass transition and is stored as Tg. DMA E' Tg 68.7 °C and E'' Tg 67.5 °C (ASTM 5023) are not stored. Flexural modulus 2.59 GPa and strength 84.3 MPa (ISO 178). HDT at 1.8 MPa is stored in the 1.82 MPa field. Notched impact 0.97 kJ/m² (ASTM D256) is not J/m and is not stored. Solid density stored; liquid density 1.108 g/cm³. CE Class I. Prints up to 200 µm layers.
+  - category_group: (new row) Dental
+- **AmeraLabs — TRY-23** (added). Source: https://ameralabs.com/docs/datasheets/TRY-23-TDS.pdf
+  - name: (new row) TRY-23
+  - manufacturer: (new row) AmeraLabs
+  - family: (new row) Dental
+  - category: (new row) Dental Other
+  - special_properties: (new row) ["Biocompatible","Dental","405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Try-in dentures"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - colors: (new row) ["A1","A2","B1","B2"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 46.1
+  - tensile_modulus_mpa: (new row) 2700
+  - elongation_at_break_pct: (new row) 8.7
+  - flexural_strength_mpa: (new row) 63.4
+  - flexural_modulus_mpa: (new row) 2030
+  - shore_hardness_d: (new row) 82
+  - hdt_0_45_mpa_c: (new row) 57.6
+  - tg_c: (new row) 85.8
+  - viscosity_mpa_s: (new row) 1202
+  - density_g_cm3: (new row) 1.2
+  - water_absorption_pct: (new row) 0.62
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) 10 min IPA, 30 min air dry, then 10 min under vacuum in an Asiga Cure 1.5. Specimens printed at 50 µm.
+  - layer_heights_um: (new row) [50]
+  - regulatory: (new row) ["CE marked","ISO 10993-1"]
+  - datasheet_url: (new row) https://ameralabs.com/docs/datasheets/TRY-23-TDS.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) TDS v1 dated 2026-09-02. Tensile stress at break 46.1 MPa (yield 54.4 MPa) and elongation at break 8.7% (ISO 527). Tensile modulus stored is 2.7 GPa. Tan-δ Tg 85.8 °C is stored; E' Tg 26.3 °C and E'' Tg 44.4 °C are not. Flexural modulus 2.03 GPa and strength 63.4 MPa (ISO 178). HDT at 1.8 MPa is unpublished. Notched impact 2.16 kJ/m² (ASTM D256) is not stored. Solid density stored; liquid density 1.098 g/cm³. CE Class I. Shades A1, A2, B1, B2.
+  - category_group: (new row) Dental
+- **BASF Forward AM — Ultracur3D ST 80** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D ST 80
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D ST
+  - category: (new row) Tough / ABS-like
+  - special_properties: (new row) ["405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Transparent
+  - tensile_strength_mpa: (new row) 35
+  - tensile_modulus_mpa: (new row) 1500
+  - elongation_at_break_pct: (new row) 20
+  - flexural_strength_mpa: (new row) 60
+  - flexural_modulus_mpa: (new row) 1700
+  - izod_impact_notched_j_m: (new row) 24
+  - shore_hardness_d: (new row) 80
+  - hdt_0_45_mpa_c: (new row) 46
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. ASTM D638 type IV, ASTM D790, ASTM D256, ASTM D2240, ASTM D648. The ST 80 extended TDS typical line agrees: modulus 1500 MPa, tensile 35 MPa, elongation 20%.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D ST 1400** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D ST 1400
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D ST
+  - category: (new row) Tough / ABS-like
+  - special_properties: (new row) ["405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Transparent
+  - tensile_strength_mpa: (new row) 45
+  - tensile_modulus_mpa: (new row) 1900
+  - elongation_at_break_pct: (new row) 43
+  - flexural_strength_mpa: (new row) 80
+  - flexural_modulus_mpa: (new row) 1540
+  - izod_impact_notched_j_m: (new row) 43
+  - shore_hardness_d: (new row) 78
+  - hdt_0_45_mpa_c: (new row) 57
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. ASTM methods as in the overview. The ST 1400 extended TDS typical line agrees: modulus 1900 MPa, tensile 45 MPa, elongation 43%.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D RG 50** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D RG 50
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D RG
+  - category: (new row) Rigid / Filled
+  - special_properties: (new row) ["405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 63
+  - tensile_modulus_mpa: (new row) 2300
+  - elongation_at_break_pct: (new row) 4
+  - flexural_strength_mpa: (new row) 87
+  - flexural_modulus_mpa: (new row) 2100
+  - izod_impact_notched_j_m: (new row) 11
+  - shore_hardness_d: (new row) 85
+  - hdt_0_45_mpa_c: (new row) 66
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. ASTM D638 type IV, ASTM D790, ASTM D256, ASTM D2240, ASTM D648. Color is not named in the overview column.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D FL 60** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D FL 60
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D FL
+  - category: (new row) Flexible
+  - special_properties: (new row) ["Flexible","405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Functional prototypes","Wearables"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Transparent
+  - tensile_strength_mpa: (new row) 4
+  - elongation_at_break_pct: (new row) 90
+  - shore_hardness_a: (new row) 60
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. FL 60 extended TDS: ultimate tensile strength 4 MPa and elongation 90% by ASTM D412 C, which matches this overview. Shore 60 A.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D EL 150** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D EL 150
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D EL
+  - category: (new row) Elastic / Rubber-like
+  - special_properties: (new row) ["Elastic","High-elongation","405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Functional prototypes","Gaskets & seals"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Transparent
+  - tensile_strength_mpa: (new row) 7
+  - elongation_at_break_pct: (new row) 182
+  - shore_hardness_a: (new row) 80
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. Shore 80 A. The flexible-line comparison marks this tensile figure as ASTM D412 C. Modulus cells for this grade are blank in the overview.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D DM 2304** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D DM 2304
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D DM
+  - category: (new row) Dental Other
+  - special_properties: (new row) ["Dental","Flexible","405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Gingiva masks"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["Pink"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 4
+  - elongation_at_break_pct: (new row) 160
+  - shore_hardness_a: (new row) 50
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. Gingiva grade, Shore 50 A. Pink is the color named for DM 2304 in the Forward AM product-range brochure. Tensile method is not repeated on this overview row.
+  - category_group: (new row) Dental
+- **BASF Forward AM — Ultracur3D DMD 1005** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D DMD 1005
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D DMD
+  - category: (new row) Dental Model
+  - special_properties: (new row) ["405nm-compatible","385nm-compatible"]
+  - applications: (new row) ["Dental models"]
+  - technologies: (new row) ["DLP","LCD/MSLA"]
+  - wavelength_nm: (new row) [385,405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["Beige"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 60
+  - tensile_modulus_mpa: (new row) 2710
+  - elongation_at_break_pct: (new row) 4
+  - flexural_strength_mpa: (new row) 85
+  - flexural_modulus_mpa: (new row) 2400
+  - shore_hardness_d: (new row) 80
+  - hdt_0_45_mpa_c: (new row) 93
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. Dental model grade. The Fall 2024 catalog card also lists Young's modulus 2710 MPa, tensile strength 60 MPa, HDT 93 °C and Shore D 80. Izod is blank in the overview.
+  - category_group: (new row) Dental
+- **BASF Forward AM — Ultracur3D EPD 1006** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D EPD 1006
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D EPD
+  - category: (new row) Tough / ABS-like
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [460]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 40
+  - tensile_modulus_mpa: (new row) 1500
+  - elongation_at_break_pct: (new row) 25
+  - flexural_strength_mpa: (new row) 52
+  - flexural_modulus_mpa: (new row) 1460
+  - izod_impact_notched_j_m: (new row) 35
+  - shore_hardness_d: (new row) 79
+  - hdt_0_45_mpa_c: (new row) 44
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. Daylight grade. This row uses 460 nm, from the overview header, not 385/405.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D EPD 1086** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D EPD 1086
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D EPD
+  - category: (new row) Tough / ABS-like
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [460]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 42
+  - tensile_modulus_mpa: (new row) 1810
+  - elongation_at_break_pct: (new row) 26
+  - flexural_strength_mpa: (new row) 67
+  - flexural_modulus_mpa: (new row) 1620
+  - izod_impact_notched_j_m: (new row) 28
+  - shore_hardness_d: (new row) 81
+  - hdt_0_45_mpa_c: (new row) 53
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. Daylight grade, 460 nm.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D EPD 2006** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D EPD 2006
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D EPD
+  - category: (new row) Tough / ABS-like
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [460]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 50
+  - tensile_modulus_mpa: (new row) 2370
+  - elongation_at_break_pct: (new row) 10.3
+  - flexural_strength_mpa: (new row) 90
+  - flexural_modulus_mpa: (new row) 2210
+  - izod_impact_notched_j_m: (new row) 11
+  - shore_hardness_d: (new row) 80
+  - hdt_0_45_mpa_c: (new row) 81
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. Daylight grade, 460 nm.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D EPD 3500** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D EPD 3500
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D EPD
+  - category: (new row) Tough / ABS-like
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [460]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 60
+  - tensile_modulus_mpa: (new row) 2500
+  - elongation_at_break_pct: (new row) 18
+  - flexural_strength_mpa: (new row) 110
+  - flexural_modulus_mpa: (new row) 2400
+  - shore_hardness_d: (new row) 79
+  - hdt_0_45_mpa_c: (new row) 70
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. Daylight grade, 460 nm. Izod was cut off in the overview extract and is not stored.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D EPD 4006** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D EPD 4006
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D EPD
+  - category: (new row) Tough / ABS-like
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [460]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 45
+  - tensile_modulus_mpa: (new row) 1800
+  - elongation_at_break_pct: (new row) 45
+  - flexural_strength_mpa: (new row) 70
+  - flexural_modulus_mpa: (new row) 1600
+  - shore_hardness_d: (new row) 78
+  - hdt_0_45_mpa_c: (new row) 54
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. Daylight grade, 460 nm. Izod was cut off in the overview extract and is not stored.
+  - category_group: (new row) Engineering
+- **BASF Forward AM — Ultracur3D SLA 7700** (added). Source: https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - name: (new row) Ultracur3D SLA 7700
+  - manufacturer: (new row) BASF Forward AM
+  - family: (new row) Ultracur3D SLA
+  - category: (new row) Rigid / Filled
+  - applications: (new row) ["Functional prototypes"]
+  - technologies: (new row) ["SLA"]
+  - wavelength_nm: (new row) [355]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - transparency: (new row) Opaque
+  - shore_hardness_d: (new row) 80
+  - hdt_0_45_mpa_c: (new row) 51
+  - post_cure: (new row) Typical values in the Forward AM overview. The overview does not print the cure schedule.
+  - datasheet_url: (new row) https://move.forward-am.com/hubfs/LFS%20Documentation/General/Ultracur3D%20Photopolymers_Material%20Properties%20Overview_Europe.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. SLA column, 355 nm. Shore D 80 and HDT 51 °C are the single figures. Left null as ranges: modulus 2250–2550 MPa, tensile strength 46–51 MPa, elongation 5–15%, flexural modulus 2200–2450 MPa, flexural strength 85–90 MPa.
+  - category_group: (new row) Engineering
