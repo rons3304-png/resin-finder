@@ -509,3 +509,185 @@ Source: https://www.phrozen3d.com/uploads/Blogs/shopify/Water-Washable_Series_EH
 - Data confidence: 'estimated' → 'datasheet'
 - Property count: 5 → 0
 
+### Liqcreate official product pages
+
+#### Castable Wax Resin (`formlabs-castable-wax`)
+Source: https://media.formlabs.com/m/2940168342261f32/original/-ENUS-Castable-Wax-TDS.pdf
+- Ash content: 0 → None
+- Price USD/L: 299 → None
+- Shelf life: 12 → None
+- Datasheet URL: 'https://formlabs.com/materials/castable/' → 'https://media.formlabs.com/m/2940168342261f32/original/-ENUS-Castable-Wax-TDS.pdf'
+- Notes: '20 % wax-filled pattern resin for jewelry and dental RPD/crown casting; zero ash, standard burnout schedules. Tensile strength from the materials page; modulus/elongation recalled from the TDS.' → 'Official Formlabs Castable Wax TDS. Ash content is published as 0.0–0.1% (ASTM E1131), not as zero, so it is not stored. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 3
+
+#### Standard Resin V4 (Grey / White / Black / Clear) (`formlabs-standard-v4`)
+Source: https://formlabs-media.formlabs.com/datasheets/1801089-TDS-ENUS-0.pdf
+- Elongation at break: 6.2 → 6
+- Price USD/L: 149 → None
+- Shelf life: 12 → None
+- Datasheet URL: 'https://formlabs.com/materials/standard/' → 'https://formlabs-media.formlabs.com/datasheets/1801089-TDS-ENUS-0.pdf'
+- Notes: 'Laser-SLA formulation for Form 2/3 series; one TDS covers all four colors (Clear is transparent). Superseded on Form 4 by the V5 colors. Values recalled from the V4 TDS, post-cured.' → 'General Purpose TDS. Stored figures are the post-cured column, not green. Green values are also printed (tensile 38 MPa, elongation 12%, HDT 0.45 MPa 50°C, HDT 1.8 MPa 43°C). No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 7
+
+#### Color Kit (Color Base Resin) (`formlabs-color-kit`)
+Source: https://media.formlabs.com/m/5aa4785e01bd62c8/original/-ENUS-General-Purpose-Resins-TDS.pdf
+- Elongation at break: 6.2 → 6
+- Price USD/L: 135 → None
+- Shelf life: 12 → None
+- Post-cure: '30 min at 60 °C (Form Cure)' → '60 min at 60°C'
+- Datasheet URL: 'https://formlabs.com/materials/' → 'https://media.formlabs.com/m/5aa4785e01bd62c8/original/-ENUS-General-Purpose-Resins-TDS.pdf'
+- Notes: 'Kit = 1 L Color Base Resin ($79) plus five pigments ($135 total); mechanical values match Standard V4. Formlabs also sells factory-mixed Color Resin for Form 4 (54 MPa tensile, 15 % elongation, from $99).' → 'Color Kit uses the general-purpose base. Stored figures are the post-cured column of the General Purpose Resins TDS (60 min at 60°C, 1.25 mW/cm² of 405 nm). Factory-mixed Color Resin is a different product and is not used here. Green values are also printed (tensile 38 MPa, elongation 12%, HDT 0.45 MPa 50°C, HDT 1.8 MPa 43°C). No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 7
+
+#### Grey Pro Resin (`formlabs-grey-pro`)
+Source: https://media.formlabs.com/m/65bdfd3a4ec1f123/original/-ENUS-Grey-Pro-TDS.pdf
+- Notched Izod: 18 → 19
+- HDT 0.45 MPa: 62 → 78
+- HDT 1.8/1.82 MPa: None → 62
+- Price USD/L: 219 → None
+- Shelf life: 12 → None
+- Post-cure: '15 min at 80 °C (Form Cure)' → 'Form Cure post-cure'
+- Datasheet URL: 'https://formlabs.com/materials/standard/' → 'https://media.formlabs.com/m/65bdfd3a4ec1f123/original/-ENUS-Grey-Pro-TDS.pdf'
+- Notes: 'Precision engineering resin with moderate elongation and low creep; Form 2/3 series only (not on Form 4). Tensile strength and flexural modulus from the current materials page, remainder recalled from TDS.' → 'Official Grey Pro TDS, post-cured column (Form Cure). The previously stored 62°C was the 1.8 MPa HDT, not the 0.45 MPa HDT (78°C). Green Izod and green HDT are printed as not tested. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 7
+
+#### Durable Resin V2 (`formlabs-durable-v2`)
+Source: https://media.formlabs.com/m/3cc0667b453908e5/original/-ENUS-Durable-TDS.pdf
+- HDT 0.45 MPa: None → 41
+- Price USD/L: 149 → None
+- Shelf life: 12 → None
+- Post-cure: '60 min at 60 °C (Form Cure)' → 'Form Cure for 60 minutes'
+- Datasheet URL: 'https://formlabs.com/materials/tough-durable/' → 'https://media.formlabs.com/m/3cc0667b453908e5/original/-ENUS-Durable-TDS.pdf'
+- Notes: 'Polypropylene-like, low-friction, lubricious surface. Withdrawn from direct sale 31 May 2026 and replaced by Tough 1000 Resin. Modulus and Izod recalled from the V2 TDS.' → 'Official Durable Resin TDS, post-cured with Form Cure for 60 minutes. Green HDT at 0.45 MPa is printed as <30°C and is not stored. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 7
+
+#### Rigid 4000 Resin (`formlabs-rigid-4000`)
+Source: https://media.formlabs.com/m/4f8db0ba395cd2de/original/-ENUS-Rigid-4000-TDS.pdf
+- Flexural strength: 105 → None
+- Notched Izod: 19 → 23
+- HDT 1.8/1.82 MPa: 63 → 60
+- Price USD/L: 229 → None
+- Shelf life: 12 → None
+- Post-cure: '15 min at 80 °C (Form Cure)' → 'Form Cure for 15 minutes at 80°C'
+- Datasheet URL: 'https://formlabs.com/materials/rigid/' → 'https://media.formlabs.com/m/4f8db0ba395cd2de/original/-ENUS-Rigid-4000-TDS.pdf'
+- Notes: 'Glass-filled, stiff, polished finish; good for thin walls and features. Tensile/flexural values from the materials page, modulus/Izod/HDT recalled from the TDS.' → 'Official Rigid 4000 TDS, post-cured with Form Cure for 15 minutes at 80°C. The sheet prints flexural stress at 5% strain as 105 MPa, which is not flexural strength, so flexural strength is left empty. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 10 → 7
+
+#### High Temp Resin (`formlabs-high-temp`)
+Source: https://media.formlabs.com/m/41c07afd78a70b19/original/-ENUS-High-Temp-TDS.pdf
+- Tensile strength: 49 → 58
+- Elongation at break: 2.3 → 3.3
+- Flexural strength: 97 → 95
+- Flexural modulus: 2800 → 2600
+- Notched Izod: None → 18
+- HDT 0.45 MPa: 238 → 120
+- HDT 1.8/1.82 MPa: 130 → 78
+- Price USD/L: 199 → None
+- Shelf life: 12 → None
+- Post-cure: '120 min at 80 °C (Form Cure); optional 3 h at 160 °C thermal post-cure' → 'Form Cure at 60°C for 60 minutes'
+- Datasheet URL: 'https://formlabs.com/materials/rigid/' → 'https://media.formlabs.com/m/41c07afd78a70b19/original/-ENUS-High-Temp-TDS.pdf'
+- Notes: 'HDT 238 °C at 0.45 MPa is reached after the optional thermal post-cure; brittle. Tensile, flexural and HDT 0.45 from the materials page; HDT 1.82 and tensile modulus recalled from the V2 TDS.' → 'Official High Temp TDS. Stored figures are the standard Form Cure schedule, 60 min at 60°C. The optional extra thermal schedule (120 min at 80°C plus 180 min at 160°C) is a separate column: tensile 49 MPa, elongation 2.3%, flexural strength 97 MPa, flexural modulus 2.8 GPa, Izod 17 J/m, HDT 101°C at 1.8 MPa and 238°C at 0.45 MPa. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 8
+
+#### Draft Resin V2 (`formlabs-draft-v2`)
+Source: https://formlabs-media.formlabs.com/datasheets/2001477-TDS-ENUS-0.pdf
+- Elongation at break: 8 → 4
+- Flexural modulus: None → 2300
+- Notched Izod: None → 26
+- HDT 0.45 MPa: None → 74
+- HDT 1.8/1.82 MPa: None → 57
+- Price USD/L: 149 → None
+- Shelf life: 12 → None
+- Post-cure: None → 'Form Cure at 60°C for 5 minutes'
+- Datasheet URL: 'https://formlabs.com/materials/standard/' → 'https://formlabs-media.formlabs.com/datasheets/2001477-TDS-ENUS-0.pdf'
+- Notes: 'Fast 200 µm draft resin for Form 3/3L; up to 4x faster than Standard. Replaced on Form 4 by Fast Model Resin. Headline values recalled from the V2 TDS; verify before use.' → 'Official Draft V2 TDS. Stored figures are post-cured in Form Cure at 60°C for 5 minutes. A room-temperature 5 minute post-cure is also printed (tensile 36 MPa, elongation 5%, HDT 0.45 MPa 53°C). Green is printed separately. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 7
+
+#### Rigid 10K Resin (`formlabs-rigid-10k`)
+Source: https://media.formlabs.com/m/522eb50e6c8ac0e3/original/-ENUS-Rigid-10K-TDS.pdf
+- Tensile strength: 88 → 65
+- Tensile modulus: 10000 → None
+- Elongation at break: 0.7 → None
+- Flexural strength: 158 → 126
+- Flexural modulus: 9900 → 9000
+- HDT 0.45 MPa: 218 → 163
+- HDT 1.8/1.82 MPa: 163 → 82
+- Price USD/L: 299 → None
+- Shelf life: 12 → None
+- Post-cure: '60 min at 70 °C (Form Cure)' → 'Form Cure for 60 minutes at 70°C'
+- Datasheet URL: 'https://formlabs.com/materials/rigid/' → 'https://media.formlabs.com/m/522eb50e6c8ac0e3/original/-ENUS-Rigid-10K-TDS.pdf'
+- Notes: 'Highly glass-filled, 10 GPa modulus, brittle (<1 % elongation); current V1.1 formulation (Apr 2024). Strength/flexural values from the materials page; modulus, Izod and HDT recalled from the TDS.' → 'Official Rigid 10K TDS (rev 06, 26 Jun 2024). Stored figures are the 60 min at 70°C post-cure, not the additional 125 min at 90°C thermal column and not the media-blasted column. Tensile modulus is printed as 7.5 GPa, 10 GPa and 11 GPa and elongation as 2%, 1% and 1.7%, which do not line up one-for-one with the four cure columns, so those two fields are left empty. The thermal column reaches HDT 218°C at 0.45 MPa; the media-blasted column prints tensile 88 MPa and flexural strength 158 MPa. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 10 → 6
+
+#### Flexible 80A Resin V1 (`formlabs-flexible-80a-v1`)
+Source: https://media.formlabs.com/m/442fcd13220df367/original/-ENUS-Flexible-80A-TDS.pdf
+- Tensile strength: 8.9 → 6.4
+- Elongation at break: 120 → 130
+- Tear strength: 24 → 13
+- Tg: None → 23
+- Viscosity: None → 3350
+- Price USD/L: 199 → None
+- Shelf life: 12 → None
+- Post-cure: '10 min at 60 °C (Form Cure)' → 'Post-cured column of the V1.1 TDS'
+- Datasheet URL: 'https://formlabs.com/materials/flexible-elastic/' → 'https://media.formlabs.com/m/442fcd13220df367/original/-ENUS-Flexible-80A-TDS.pdf'
+- Notes: 'Original Flexible 80A (V1.1); scheduled for withdrawal 31 Dec 2026 in favour of V2. Tear strength recalled from the TDS, other values from the materials page.' → 'Official Flexible 80A V1.1 TDS, post-cured column (green tensile is 3.0 MPa, green Shore A is 67). No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+
+#### Permanent Crown Resin (`formlabs-permanent-crown`)
+Source: https://formlabs-media.formlabs.com/datasheets/2002482-TDS-ENUS-0.pdf
+- Flexural modulus: 4800 → 4090
+- Price USD/L: 399 → None
+- Shelf life: 12 → None
+- Datasheet URL: 'https://formlabs.com/materials/dental/' → 'https://formlabs-media.formlabs.com/datasheets/2002482-TDS-ENUS-0.pdf'
+- Notes: 'Ceramic-filled resin for permanent single crowns, inlays, onlays and veneers. Withdrawn from direct sale 1 Mar 2026 in favour of BEGO VarseoSmile TriniQ on Form 4B. Values recalled from the TDS.' → 'Official Permanent Crown TDS. Flexural strength 116 MPa and flexural modulus 4090 MPa are the post-cured ISO 10477 / ISO 4049 values. Viscosity is published only as 2500–6000 mPa·s and is not stored. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 2
+
+#### Temporary CB Resin (`formlabs-temporary-cb`)
+Source: https://formlabs-media.formlabs.com/datasheets/2001431-TDS-ENUS-0.pdf
+- Flexural strength: 116 → None
+- Price USD/L: 349 → None
+- Shelf life: 12 → None
+- Datasheet URL: 'https://formlabs.com/materials/dental/' → 'https://formlabs-media.formlabs.com/datasheets/2001431-TDS-ENUS-0.pdf'
+- Notes: 'Tooth-coloured resin for temporary crowns, bridges, inlays, onlays and veneers (up to 12 months). Withdrawn from direct sale 1 Mar 2026; Formlabs points to Premium Teeth or BEGO TriniQ. Flexural strength recalled from the TDS.' → 'Official Temporary CB TDS. Flexural strength is published only as ≥100 MPa (EN ISO 10477 / ISO 4049, post-cured) and viscosity only as 2500–6000 mPa·s, so neither is stored as a single number. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 0
+
+#### Soft Tissue Starter Pack (`formlabs-soft-tissue-starter-pack`)
+Source: https://formlabs-media.formlabs.com/datasheets/2001499-TDS-ENUS-0.pdf
+- Shore A: 50 → None
+- Shelf life: 12 → None
+- Datasheet URL: 'https://formlabs.com/materials/dental/' → 'https://formlabs-media.formlabs.com/datasheets/2001499-TDS-ENUS-0.pdf'
+- Notes: 'Flexible base resin plus pigments mixed in-house to print removable gingiva masks for implant models; not a medical device. Formlabs publishes no mechanical values; Shore A is a class-typical estimate.' → 'Official Soft Tissue Starter Pack TDS. The printed mechanical table is for the Flexible 80A base before pigment (post-cured tensile 8.9 MPa, elongation 120%, tear 24 kN/m, Shore 80A). The TDS states that adding the color pigments alters mechanical properties, so those base figures are not stored as the pigmented mix. The previous Shore A 50 was a class-typical estimate and is removed. No USD per litre price is on the TDS.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+### Liqcreate official product pages
+
+#### DB 4000 (`carbon-db-4000`)
+Source: https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_db4000.pdf
+- Flexural strength: 65 → None
+- Flexural modulus: 2000 → None
+- Viscosity: None → 3500
+- Datasheet URL: 'https://go.carbon3d.com/material-db4000-labs' → 'https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_db4000.pdf'
+- Notes: "Carbon-branded hi-impact denture base (ISO 20795-1 Type 1): flexural strength >65 MPa, modulus >2000 MPa, work of fracture 4000 J/m², water sorption <32 µg/mm³. Values are minimum/threshold figures from Carbon's launch page." → 'Official Carbon DB 4000 TDS. ISO 20795-1 figures are minimums (flexural modulus >2000 MPa, flexural strength >65 MPa) and are not stored as typical values. Modified ISO 20795-1 total fracture work is 4000 J/m², which this catalog cannot store as a flexural or impact field. Viscosity is 3500 cP at 25°C. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 1
+
+#### FP3D (`carbon-fp3d`)
+Source: https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_fp3d.pdf
+- Flexural strength: 30 → None
+- Flexural modulus: 850 → None
+- Notes: 'Flexible partial-denture (nylon-like) dual-cure resin developed with Keystone Industries. TDS gives flexural modulus 700–1000 MPa, strength ≥25 MPa, elongation >12 % (marketing page says 150 %). Midpoint values used.' → 'Official Carbon FP3D TDS. Flexural modulus is published only as 700–1000 MPa, flexural strength only as ≥25 MPa (ISO 20795-2), and elongation only as >12% (ASTM D638), so none of those is stored as a single number. Viscosity is 7200 cP at 25°C for the A+B mix. Density is 1.02 kg/L. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 2
+
