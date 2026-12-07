@@ -5,3 +5,525 @@ Every data change is logged with: date, resin, field, old value, new value, sour
 ## 2026-12-07
 
 Imported the existing site unchanged. No data changes.
+
+Catalog audit. New rows only. No existing row or value was deleted or overwritten.
+
+- **Formlabs — Alpha Clear Resin** (added). Source: https://formlabs.com/materials/tds/alpha-clear-resin/
+  - name: (new row) Alpha Clear Resin
+  - manufacturer: (new row) Formlabs
+  - family: (new row) Alpha
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["Transparent","Low-odor","405nm-compatible","High-precision","Skin-contact safe"]
+  - applications: (new row) ["Visual prototypes","Concept models","Functional prototypes","Molds & tooling"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["Formlabs Form Studio 1"]
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Transparent
+  - tensile_strength_mpa: (new row) 38
+  - tensile_modulus_mpa: (new row) 1870
+  - elongation_at_break_pct: (new row) 32
+  - flexural_strength_mpa: (new row) 63
+  - flexural_modulus_mpa: (new row) 1800
+  - izod_impact_notched_j_m: (new row) 39
+  - shore_hardness_d: (new row) 70
+  - hdt_0_45_mpa_c: (new row) 57.1
+  - hdt_1_82_mpa_c: (new row) 45.3
+  - tg_c: (new row) 79.5
+  - viscosity_mpa_s: (new row) 400
+  - density_g_cm3: (new row) 1.22
+  - shelf_life_months: (new row) 24
+  - odor: (new row) Low
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) Default post-cure (the values in this row): Form Cure V2 or Form Cure L V2 for 1 min at room temperature, or Form Studio Wash+Cure for 5 min. Washed 5 min in ≥99% IPA. The max-strength column (5 min at 60 °C) is not used.
+  - layer_heights_um: (new row) [100]
+  - datasheet_url: (new row) https://formlabs.com/materials/tds/alpha-clear-resin/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Form Studio 1 only (masked stereolithography, 405 nm). Specimens printed at 100 µm. Store listing showed $36 with no confirmed cartridge volume, so price is null. UL GREENGUARD Gold and long-term skin contact are stated for parts printed on Form Studio 1 with the VOC Extractor. Unnotched Izod 119 J/m (ASTM D4812-11) is not stored; notched Izod is ASTM D256-10. Tensile ASTM D638-14, flexural ASTM D790-15, HDT ASTM D648-16, Tg ASTM D4065, Shore ASTM D2240-15, viscosity ASTM D7867, density ASTM D792. Bulk density stored; liquid density 1.11 g/cm³.
+  - category_group: (new row) Prototyping
+- **Formlabs — Alpha Grey Resin** (added). Source: https://formlabs.com/materials/tds/alpha-grey-resin/
+  - name: (new row) Alpha Grey Resin
+  - manufacturer: (new row) Formlabs
+  - family: (new row) Alpha
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["Low-odor","405nm-compatible","High-precision","Skin-contact safe"]
+  - applications: (new row) ["Concept models","Functional prototypes","Jigs & fixtures"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["Formlabs Form Studio 1"]
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - colors: (new row) ["Grey"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 43
+  - tensile_modulus_mpa: (new row) 2150
+  - elongation_at_break_pct: (new row) 34
+  - flexural_strength_mpa: (new row) 75
+  - flexural_modulus_mpa: (new row) 2080
+  - izod_impact_notched_j_m: (new row) 39
+  - shore_hardness_d: (new row) 74
+  - hdt_0_45_mpa_c: (new row) 55.4
+  - hdt_1_82_mpa_c: (new row) 48.3
+  - tg_c: (new row) 88
+  - viscosity_mpa_s: (new row) 600
+  - density_g_cm3: (new row) 1.22
+  - shelf_life_months: (new row) 24
+  - odor: (new row) Low
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) Default post-cure (the values in this row): Form Cure V2 or Form Cure L V2 for 1 min at room temperature, or Form Studio Wash+Cure for 5 min. Washed 5 min in ≥99% IPA. The max-strength column (5 min at 60 °C) is not used.
+  - layer_heights_um: (new row) [100]
+  - datasheet_url: (new row) https://formlabs.com/materials/tds/alpha-grey-resin/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Form Studio 1 only (masked stereolithography, 405 nm). Specimens printed at 100 µm. Store listing showed $36 with no confirmed cartridge volume, so price is null. UL GREENGUARD Gold and long-term skin contact are stated for parts printed on Form Studio 1 with the VOC Extractor. Unnotched Izod 184 J/m (ASTM D4812) is not stored; notched Izod is ASTM D256. Tensile ASTM D638 Type 1, flexural ASTM D790, HDT ASTM D648, Tg by DMA tension mode, Shore ASTM D2240-15, viscosity ASTM D7867, density ASTM D792. Bulk density stored; liquid density 1.11 g/cm³.
+  - category_group: (new row) Prototyping
+- **Formlabs — Alpha White Resin** (added). Source: https://formlabs.com/materials/tds/alpha-white-resin/
+  - name: (new row) Alpha White Resin
+  - manufacturer: (new row) Formlabs
+  - family: (new row) Alpha
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["Low-odor","405nm-compatible","High-precision","Skin-contact safe"]
+  - applications: (new row) ["Concept models","Functional prototypes","Jigs & fixtures"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["Formlabs Form Studio 1"]
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - colors: (new row) ["White"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 35
+  - tensile_modulus_mpa: (new row) 1690
+  - elongation_at_break_pct: (new row) 26
+  - flexural_strength_mpa: (new row) 63
+  - flexural_modulus_mpa: (new row) 1770
+  - izod_impact_notched_j_m: (new row) 34
+  - shore_hardness_d: (new row) 65
+  - hdt_0_45_mpa_c: (new row) 51.7
+  - hdt_1_82_mpa_c: (new row) 44.3
+  - tg_c: (new row) 103
+  - viscosity_mpa_s: (new row) 596
+  - density_g_cm3: (new row) 1.21
+  - shelf_life_months: (new row) 24
+  - odor: (new row) Low
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) Default post-cure (the values in this row): Form Cure V2 or Form Cure L V2 for 1 min at room temperature, or Form Studio Wash+Cure for 5 min. Washed 5 min in ≥99% IPA. The max-strength column (5 min at 60 °C) is not used.
+  - layer_heights_um: (new row) [100]
+  - datasheet_url: (new row) https://formlabs.com/materials/tds/alpha-white-resin/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Form Studio 1 only (masked stereolithography, 405 nm). Specimens printed at 100 µm. Store listing showed $36 with no confirmed cartridge volume, so price is null. UL GREENGUARD Gold and long-term skin contact are stated for parts printed on Form Studio 1 with the VOC Extractor. Unnotched Izod 210 J/m (ASTM D4812) is not stored; notched Izod is ASTM D256. Tensile ASTM D638 Type 1, flexural ASTM D790, HDT ASTM D648, Tg by DMA tension mode, Shore ASTM D2240-15, viscosity ASTM D7867, density ASTM D792. Bulk density stored; liquid density 1.11 g/cm³.
+  - category_group: (new row) Prototyping
+- **Formlabs — Alpha Black Resin** (added). Source: https://formlabs.com/materials/tds/alpha-black-resin/
+  - name: (new row) Alpha Black Resin
+  - manufacturer: (new row) Formlabs
+  - family: (new row) Alpha
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["Low-odor","405nm-compatible","High-precision","Skin-contact safe"]
+  - applications: (new row) ["Concept models","Visual prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["Formlabs Form Studio 1"]
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - colors: (new row) ["Black"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 42
+  - tensile_modulus_mpa: (new row) 2020
+  - elongation_at_break_pct: (new row) 36
+  - flexural_strength_mpa: (new row) 65
+  - flexural_modulus_mpa: (new row) 1830
+  - izod_impact_notched_j_m: (new row) 33
+  - shore_hardness_d: (new row) 72
+  - hdt_0_45_mpa_c: (new row) 55.5
+  - hdt_1_82_mpa_c: (new row) 48.1
+  - tg_c: (new row) 91
+  - viscosity_mpa_s: (new row) 600
+  - density_g_cm3: (new row) 1.22
+  - shelf_life_months: (new row) 24
+  - odor: (new row) Low
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) Default post-cure (the values in this row): Form Cure V2 or Form Cure L V2 for 1 min at room temperature, or Form Studio Wash+Cure for 5 min. Washed 5 min in ≥99% IPA. The max-strength column (5 min at 60 °C) is not used.
+  - layer_heights_um: (new row) [100]
+  - datasheet_url: (new row) https://formlabs.com/materials/tds/alpha-black-resin/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Form Studio 1 only (masked stereolithography, 405 nm). Specimens printed at 100 µm. Store listing showed $36 with no confirmed cartridge volume, so price is null. UL GREENGUARD Gold and long-term skin contact are stated for parts printed on Form Studio 1 with the VOC Extractor. Unnotched Izod 178 J/m (ASTM D4812) is not stored; notched Izod is ASTM D256. Tensile ASTM D638 Type 1, flexural ASTM D790, HDT ASTM D648, Tg by DMA tension mode, Shore ASTM D2240-15, viscosity ASTM D7867, density ASTM D792. Bulk density stored; liquid density 1.11 g/cm³.
+  - category_group: (new row) Prototyping
+- **Formlabs — Alpha Model Resin** (added). Source: https://formlabs.com/materials/tds/alpha-model-resin/
+  - name: (new row) Alpha Model Resin
+  - manufacturer: (new row) Formlabs
+  - family: (new row) Alpha
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["Low-odor","405nm-compatible","High-precision","High-resolution","Skin-contact safe"]
+  - applications: (new row) ["Miniatures & figurines","Art & sculpture","Concept models"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["Formlabs Form Studio 1"]
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 40
+  - tensile_modulus_mpa: (new row) 1980
+  - elongation_at_break_pct: (new row) 24
+  - flexural_strength_mpa: (new row) 57
+  - flexural_modulus_mpa: (new row) 1660
+  - izod_impact_notched_j_m: (new row) 35
+  - shore_hardness_d: (new row) 70
+  - hdt_0_45_mpa_c: (new row) 49.8
+  - hdt_1_82_mpa_c: (new row) 44.3
+  - tg_c: (new row) 90
+  - viscosity_mpa_s: (new row) 596
+  - density_g_cm3: (new row) 1.21
+  - shelf_life_months: (new row) 24
+  - odor: (new row) Low
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) Default post-cure (the values in this row): Form Cure V2 or Form Cure L V2 for 1 min at room temperature, or Form Studio Wash+Cure for 5 min. Washed 5 min in ≥99% IPA. The max-strength column (5 min at 60 °C) is not used.
+  - layer_heights_um: (new row) [100]
+  - datasheet_url: (new row) https://formlabs.com/materials/tds/alpha-model-resin/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Form Studio 1 only (masked stereolithography, 405 nm). Specimens printed at 100 µm. Store listing showed $36 with no confirmed cartridge volume, so price is null. UL GREENGUARD Gold and long-term skin contact are stated for parts printed on Form Studio 1 with the VOC Extractor. Color is not named on the TDS (described as a deep matte neutral surface). Unnotched Izod 140 J/m (ASTM D4812) is not stored; notched Izod is ASTM D256. Tensile ASTM D638 Type 1, flexural ASTM D790, HDT ASTM D648, Tg by DMA tension mode, Shore ASTM D2240-15, viscosity ASTM D7867, density ASTM D792. Bulk density stored; liquid density 1.11 g/cm³.
+  - category_group: (new row) Prototyping
+- **Formlabs — Alpha Fast Resin** (added). Source: https://formlabs.com/materials/tds/alpha-fast-resin/
+  - name: (new row) Alpha Fast Resin
+  - manufacturer: (new row) Formlabs
+  - family: (new row) Alpha
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["Low-odor","405nm-compatible","Fast-printing","Skin-contact safe"]
+  - applications: (new row) ["Functional prototypes","Jigs & fixtures"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["Formlabs Form Studio 1"]
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 46
+  - tensile_modulus_mpa: (new row) 2230
+  - elongation_at_break_pct: (new row) 34
+  - flexural_strength_mpa: (new row) 78
+  - flexural_modulus_mpa: (new row) 2110
+  - izod_impact_notched_j_m: (new row) 37
+  - shore_hardness_d: (new row) 71
+  - hdt_0_45_mpa_c: (new row) 59
+  - hdt_1_82_mpa_c: (new row) 50.2
+  - tg_c: (new row) 102
+  - viscosity_mpa_s: (new row) 596
+  - density_g_cm3: (new row) 1.22
+  - shelf_life_months: (new row) 24
+  - odor: (new row) Low
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) Default post-cure (the values in this row): Form Cure V2 or Form Cure L V2 for 1 min at room temperature, or Form Studio Wash+Cure for 5 min. Washed 5 min in ≥99% IPA. The max-strength column (5 min at 60 °C) is not used.
+  - layer_heights_um: (new row) [100]
+  - datasheet_url: (new row) https://formlabs.com/materials/tds/alpha-fast-resin/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Form Studio 1 only (masked stereolithography, 405 nm). Specimens printed at 100 µm. Store listing showed $36 with no confirmed cartridge volume, so price is null. UL GREENGUARD Gold and long-term skin contact are stated for parts printed on Form Studio 1 with the VOC Extractor. Color is not named on the TDS. Published print speed up to 130 mm/h. Unnotched Izod 199 J/m (ASTM D4812) is not stored; notched Izod is ASTM D256. Tensile ASTM D638 Type 1, flexural ASTM D790, HDT ASTM D648, Tg by DMA tension mode, Shore ASTM D2240-15, viscosity ASTM D7867, density ASTM D792. Bulk density stored; liquid density 1.11 g/cm³.
+  - category_group: (new row) Prototyping
+- **Siraya Tech — Blu Lava Black** (added). Source: https://siraya.tech/pages/blu-tough-blu-lava-black-tds
+  - name: (new row) Blu Lava Black
+  - manufacturer: (new row) Siraya Tech
+  - family: (new row) Blu
+  - category: (new row) Tough / ABS-like
+  - special_properties: (new row) ["Tough","High-stiffness","High-impact","405nm-compatible"]
+  - applications: (new row) ["Functional prototypes","End-use parts","Jigs & fixtures","Medical devices"]
+  - technologies: (new row) ["LCD/MSLA","DLP","SLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["Black"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 60
+  - tensile_modulus_mpa: (new row) 2500
+  - elongation_at_break_pct: (new row) 12
+  - flexural_strength_mpa: (new row) 65
+  - flexural_modulus_mpa: (new row) 2600
+  - izod_impact_notched_j_m: (new row) 47
+  - shore_hardness_d: (new row) 87
+  - hdt_0_45_mpa_c: (new row) 75
+  - viscosity_mpa_s: (new row) 1600
+  - density_g_cm3: (new row) 1.15
+  - water_absorption_pct: (new row) 2
+  - regulatory: (new row) ["ISO 10993-5","ISO 10993-10"]
+  - datasheet_url: (new row) https://siraya.tech/pages/blu-tough-blu-lava-black-tds
+  - data_confidence: (new row) datasheet
+  - notes: (new row) TDS is for Blu Lava Black only. Tensile strength stored is stress at break (yield 65 MPa), ASTM D638. Flexural strength stored is flexural stress at yield (ASTM D790); flexural strain at break was not published. Young's modulus and flexural modulus ASTM D638 and ASTM D790. HDT at 0.455 MPa, notched Izod, Shore D, solid density and 24 h water absorption are on the TDS without a method in that table. Solid density stored; liquid density 1.1 g/mL. Designed for MSLA/LCD and some 405 nm SLA and DLP printers. Post-cure schedule is not on this TDS page.
+  - category_group: (new row) Engineering
+- **Siraya Tech — Tenacious Lava** (added). Source: https://siraya.tech/pages/tenacious-lava-tds
+  - name: (new row) Tenacious Lava
+  - manufacturer: (new row) Siraya Tech
+  - family: (new row) Tenacious
+  - category: (new row) Tough / ABS-like
+  - special_properties: (new row) ["Tough","High-impact","High-elongation","Abrasion-resistant","405nm-compatible"]
+  - applications: (new row) ["Functional prototypes","End-use parts","Housings & enclosures"]
+  - technologies: (new row) ["LCD/MSLA","DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - release_year: (new row) 2025
+  - colors: (new row) ["Black"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 46
+  - tensile_modulus_mpa: (new row) 1800
+  - elongation_at_break_pct: (new row) 75
+  - flexural_modulus_mpa: (new row) 1600
+  - izod_impact_notched_j_m: (new row) 65
+  - shore_hardness_d: (new row) 73
+  - hdt_0_45_mpa_c: (new row) 55
+  - viscosity_mpa_s: (new row) 1600
+  - density_g_cm3: (new row) 1.2
+  - water_absorption_pct: (new row) 2
+  - datasheet_url: (new row) https://siraya.tech/pages/tenacious-lava-tds
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Tensile strength stored is stress at break (yield 45 MPa). Tensile and modulus ASTM D638, flexural modulus ASTM D790, HDT at 0.455 MPa ASTM D648, notched Izod ASTM D256, Shore D ASTM D2240, solid density ASTM 792, 24 h water absorption ASTM D570, viscosity ASTM D7867. Solid density stored; liquid density 1.1 g/mL. Official introduction dated 2025-02-11. Print above 25 °C. Post-cure schedule is not on this TDS page. Color Lava Black, SKU ST0049.
+  - category_group: (new row) Engineering
+- **Siraya Tech — Magna Durable** (added). Source: https://siraya.tech/pages/siraya-tech-magna-durable-resin-tds
+  - name: (new row) Magna Durable
+  - manufacturer: (new row) Siraya Tech
+  - family: (new row) Magna
+  - category: (new row) Tough / ABS-like
+  - special_properties: (new row) ["Tough","High-impact","High-elongation","405nm-compatible"]
+  - applications: (new row) ["Functional prototypes","End-use parts"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["Grey"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 44
+  - tensile_modulus_mpa: (new row) 1750
+  - elongation_at_break_pct: (new row) 65
+  - flexural_modulus_mpa: (new row) 1550
+  - izod_impact_notched_j_m: (new row) 65
+  - shore_hardness_d: (new row) 74
+  - hdt_0_45_mpa_c: (new row) 57
+  - viscosity_mpa_s: (new row) 1550
+  - density_g_cm3: (new row) 1.15
+  - water_absorption_pct: (new row) 0.5
+  - datasheet_url: (new row) https://siraya.tech/pages/siraya-tech-magna-durable-resin-tds
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Tensile strength stored is stress at break (yield 42 MPa). Tensile and modulus ASTM D638, flexural modulus ASTM D790, notched Izod ASTM D256, Shore D ASTM D2240, HDT at 0.455 MPa ASTM D648, viscosity ASTM D7867, solid density ASTM 792, 24 h water absorption ASTM D570. Solid density stored; liquid density 1.1 g/mL. SKU ST0051. TDS says the resin is flexible before it is fully cured and needs heavy supports. Post-cure schedule is not on this TDS page.
+  - category_group: (new row) Engineering
+- **Phrozen — Aqua Hyperfine Resin** (added). Source: https://phrozen3d.com/uploads/Blogs/shopify/Aqua_Hyperfine_Series_EH_20260225.pdf
+  - name: (new row) Aqua Hyperfine Resin
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Aqua
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["High-resolution","High-precision","405nm-compatible"]
+  - applications: (new row) ["Miniatures & figurines","Visual prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) New
+  - release_year: (new row) 2026
+  - colors: (new row) ["Graphite","Blue","Green","Red","Purple"]
+  - transparency: (new row) Opaque
+  - post_cure: (new row) UV post-cure (Phrozen Wash & Cure Kit). Numeric properties are published as ranges for that state and are not stored.
+  - datasheet_url: (new row) https://phrozen3d.com/uploads/Blogs/shopify/Aqua_Hyperfine_Series_EH_20260225.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) UV post-cured ranges were left null because each property field holds one number: tensile strength 32.0–38.7 MPa (ASTM D638), tensile modulus 1614–2104 MPa (ASTM D638), elongation 2.9–6.6% (ASTM D638), notched Izod 36.5–45.9 J/m (ASTM D256), HDT at 0.45 MPa 55.6–61.7 °C (ASTM D648), Shore D 75–86 (ASTM D2240). Liquid density 1.13–1.15 g/cm³ (ASTM D4052-18a). Viscosity 300–350 cps at 30 °C (Brookfield LV), not stored (range, and not 25 °C). Product page: detail models, not load-bearing parts. User guide dated 2026-02-25.
+  - category_group: (new row) Prototyping
+- **Phrozen — RPG Resin** (added). Source: https://phrozen3d.com/uploads/Blogs/shopify/RPG_Series_EN_20260407.pdf
+  - name: (new row) RPG Resin
+  - manufacturer: (new row) Phrozen
+  - family: (new row) RPG
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["High-resolution","405nm-compatible"]
+  - applications: (new row) ["Miniatures & figurines","Visual prototypes"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Gray","Smoke","Beige"]
+  - transparency: (new row) Opaque
+  - density_g_cm3: (new row) 1.13
+  - post_cure: (new row) UV post-cure (Phrozen Wash & Cure Kit). Mechanical properties are published as ranges for that state.
+  - datasheet_url: (new row) https://phrozen3d.com/uploads/Blogs/shopify/RPG_Series_EN_20260407.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Liquid density 1.13 g/cm³ (ASTM D4052-18a) is the only single published figure stored. UV post-cured ranges left null: tensile strength 21.7–24.2 MPa (ASTM D638), tensile modulus 959.8–1152.3 MPa (ASTM D638), elongation 25.3–30.6% (ASTM D638), notched Izod 66.5–80.8 J/m (ASTM D256), HDT at 0.45 MPa 48.9–56.6 °C (ASTM D648), Shore D 75–80 (ASTM D2240). Viscosity 200–350 cps at 30 °C (Brookfield LV), not stored.
+  - category_group: (new row) Prototyping
+- **Phrozen — EL400** (added). Source: https://www.phrozen3d.com/uploads/Blogs/shopify/EL400_EH_20250820.pdf
+  - name: (new row) EL400
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Engineering
+  - category: (new row) Elastic / Rubber-like
+  - special_properties: (new row) ["Elastic","High-elongation","405nm-compatible"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Gray"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 6.3
+  - elongation_at_break_pct: (new row) 391
+  - tear_strength_kn_m: (new row) 31
+  - density_g_cm3: (new row) 1.04
+  - post_cure: (new row) Regular UV post-cure, 60 min (Phrozen Cure & Wash). The additional thermal post-cure (2 h at 80 °C) is not used for these values.
+  - datasheet_url: (new row) https://www.phrozen3d.com/uploads/Blogs/shopify/EL400_EH_20250820.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) UV post-cured column. Tensile strength and elongation ASTM D412, tear strength ASTM D624. Shore A 70–75 (ASTM D2240) left null (range). Viscosity 2300–3000 cps at 30 °C left null (range, and not 25 °C). Density is liquid resin, ASTM D4052-18a. Rebound resilience 40–45% (ASTM D7121) has no field. UV plus thermal column, not stored: tensile 10.5 MPa, elongation 357%, tear 39.1 kN/m, Shore A 73–75.
+  - category_group: (new row) Engineering
+- **Phrozen — FR940** (added). Source: https://www.phrozen3d.com/uploads/Blogs/shopify/FR940_EH_20250710.pdf
+  - name: (new row) FR940
+  - manufacturer: (new row) Phrozen
+  - family: (new row) Engineering
+  - category: (new row) Flame Retardant
+  - special_properties: (new row) ["Flame-retardant","Self-extinguishing","405nm-compatible"]
+  - technologies: (new row) ["LCD/MSLA"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - validated_printers: (new row) ["Phrozen Sonic Mighty 8K","Phrozen Sonic Mini 8K"]
+  - status: (new row) Active
+  - colors: (new row) ["Gray"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 28.5
+  - tensile_modulus_mpa: (new row) 1812
+  - elongation_at_break_pct: (new row) 3.8
+  - flexural_strength_mpa: (new row) 38.5
+  - flexural_modulus_mpa: (new row) 1557.4
+  - izod_impact_notched_j_m: (new row) 30.7
+  - hdt_0_45_mpa_c: (new row) 59.8
+  - density_g_cm3: (new row) 1.14
+  - post_cure: (new row) UV post-cure (Phrozen Wash & Cure Kit). The UV plus thermal column is not used for these values.
+  - regulatory: (new row) ["UL 94 V-0"]
+  - datasheet_url: (new row) https://www.phrozen3d.com/uploads/Blogs/shopify/FR940_EH_20250710.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) UV post-cured column. Tensile ASTM D638, flexural ASTM D790, notched Izod ASTM D256, HDT at 0.45 MPa ASTM D648. Shore D 75–80 (ASTM D2240) left null (range). Viscosity 180–285 cps at 30 °C left null. Density is liquid resin, ASTM D4052-18a. UL 94 V-0 at 3.0–3.3 mm. UV plus thermal column, not stored: tensile 38.1 MPa, tensile modulus 1537 MPa, elongation 4.9%, flexural strength 50.7 MPa, flexural modulus 1553.8 MPa, notched Izod 17.5 J/m, HDT 82.8 °C, Shore D 80–82.
+  - category_group: (new row) Engineering
+- **Anycubic — 16K Standard Resin** (added). Source: https://store.anycubic.com/products/16k-standard-resin
+  - name: (new row) 16K Standard Resin
+  - manufacturer: (new row) Anycubic
+  - family: (new row) Standard
+  - category: (new row) General Purpose
+  - special_properties: (new row) ["High-precision","Low-odor","405nm-compatible","Low-shrinkage"]
+  - applications: (new row) ["Miniatures & figurines","Functional prototypes"]
+  - technologies: (new row) ["LCD/MSLA","DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Open
+  - status: (new row) New
+  - colors: (new row) ["Blue Mist Gray","Ice Cloud White","Light Beige","Sky Gray","Orange Red"]
+  - transparency: (new row) Opaque
+  - izod_impact_notched_j_m: (new row) 102
+  - odor: (new row) Low
+  - wash_solvents: (new row) ["IPA"]
+  - post_cure: (new row) 3 min at 405 nm, 25000–30000 µW/cm², 18–30 °C, after ≥3 min in 95% IPA.
+  - datasheet_url: (new row) https://store.anycubic.com/products/16k-standard-resin
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Notched Izod 102 J/m is the only single mechanical figure stored. Ranges left null: tensile strength 40–50 MPa, elongation 12–16%, Shore D 83–85, Young's modulus 1800–2800 MPa, viscosity 500–600 mPa·s at 25 °C, density 1.05–1.10 g/cm³, volumetric shrinkage 3–4%. The product page labels Bending Modulus 50–70 MPa and Bending Strength 2000–3000 MPa; those labels are inconsistent with the usual units, so neither was copied into the flexural fields. Wavelength on the page is 365–405 nm. No ASTM method is printed on the product page.
+  - category_group: (new row) Prototyping
+- **Raise3D — Draft Grey Resin** (added). Source: https://www.raise3d.com/materials/draft-grey-resin/
+  - name: (new row) Draft Grey Resin
+  - manufacturer: (new row) Raise3D
+  - family: (new row) Draft
+  - category: (new row) Draft / Fast
+  - special_properties: (new row) ["Fast-printing","Rigid","405nm-compatible","Low-viscosity"]
+  - applications: (new row) ["Concept models","Visual prototypes","Functional prototypes","Education"]
+  - technologies: (new row) ["DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["Raise3D DF2"]
+  - status: (new row) Active
+  - colors: (new row) ["Grey"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 56.5
+  - tensile_modulus_mpa: (new row) 2900
+  - elongation_at_break_pct: (new row) 8.31
+  - flexural_strength_mpa: (new row) 98.1
+  - flexural_modulus_mpa: (new row) 3300
+  - izod_impact_notched_j_m: (new row) 18.4
+  - hdt_0_45_mpa_c: (new row) 96
+  - post_cure: (new row) Post-cured 20 min UV on DF Cure, no heat. Green values are not used.
+  - layer_heights_um: (new row) [200]
+  - datasheet_url: (new row) https://www.raise3d.com/materials/draft-grey-resin/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Post-cured column. Specimens printed on DF2 at 405 nm, 2.3 mW/cm², 200 µm, 5 s exposure. Tensile and Young's modulus ASTM D638 (2.9 GPa stored as 2900 MPa), flexural ASTM D790 (3.3 GPa stored as 3300 MPa), notched Izod ASTM D256, HDT at 0.45 MPa ASTM D648. Washed 5 min in DF Wash; the solvent is not named. Low viscosity is stated with no number.
+  - category_group: (new row) Prototyping
+- **Raise3D — ESD V1 Resin** (added). Source: https://www.raise3d.com/materials/esd-resin/
+  - name: (new row) ESD V1 Resin
+  - manufacturer: (new row) Raise3D
+  - family: (new row) ESD
+  - category: (new row) ESD / Conductive
+  - special_properties: (new row) ["ESD-safe","Rigid","High-stiffness","405nm-compatible"]
+  - applications: (new row) ["Jigs & fixtures","Electronics housings","Connectors & electronics","Aerospace"]
+  - technologies: (new row) ["DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Closed
+  - validated_printers: (new row) ["Raise3D DF2"]
+  - status: (new row) Active
+  - release_year: (new row) 2025
+  - colors: (new row) ["Black"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 68
+  - tensile_modulus_mpa: (new row) 3000
+  - elongation_at_break_pct: (new row) 6
+  - flexural_strength_mpa: (new row) 126
+  - flexural_modulus_mpa: (new row) 3000
+  - izod_impact_notched_j_m: (new row) 28
+  - shore_hardness_d: (new row) 85
+  - hdt_0_45_mpa_c: (new row) 76
+  - hdt_1_82_mpa_c: (new row) 53
+  - viscosity_mpa_s: (new row) 1267
+  - density_g_cm3: (new row) 1.25
+  - post_cure: (new row) Post-cured 10 min per side at room temperature on DF Cure. Green values are not used.
+  - layer_heights_um: (new row) [100]
+  - datasheet_url: (new row) https://www.raise3d.com/materials/esd-resin/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Post-cured column from the March 2025 TDS (Rev 1). Specimens printed on DF2 at 405 nm, 2.3 mW/cm², 100 µm, 7 s exposure. Tensile and E-modulus ASTM D638 (3.0 GPa stored as 3000 MPa), flexural ASTM D790 (3.0 GPa stored as 3000 MPa), notched Izod ASTM D256, HDT ASTM D648, Shore D ASTM D2240, viscosity ASTM D7867, density ASTM D792. Solid density stored; liquid density 1.15 g/cm³. Surface resistivity 10^5–10^8 ohm/sq has no field.
+  - category_group: (new row) Engineering
+- **Henkel Loctite — 3D MED9851** (added). Source: https://www.loctiteam.com/loctite-3d-med9851/
+  - name: (new row) 3D MED9851
+  - manufacturer: (new row) Henkel Loctite
+  - family: (new row) LOCTITE 3D
+  - category: (new row) Medical / Biocompatible
+  - special_properties: (new row) ["Biocompatible","Tough","High-impact","High-stiffness","Transparent"]
+  - applications: (new row) ["Medical devices","Wearables"]
+  - technologies: (new row) ["DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Validated + Open
+  - validated_printers: (new row) ["Raise3D DF2+"]
+  - status: (new row) Active
+  - release_year: (new row) 2024
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Transparent
+  - tensile_strength_mpa: (new row) 45
+  - tensile_modulus_mpa: (new row) 2300
+  - elongation_at_break_pct: (new row) 40
+  - izod_impact_notched_j_m: (new row) 50
+  - shore_hardness_d: (new row) 80
+  - hdt_0_45_mpa_c: (new row) 68
+  - post_cure: (new row) Henkel validated workflow. The portfolio page does not print the cure time or temperature.
+  - regulatory: (new row) ["ISO 10993-5","ISO 10993-10","ISO 10993-23"]
+  - datasheet_url: (new row) https://www.loctiteam.com/loctite-3d-med9851/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Clear grade from the Henkel healthcare table and the MED9851 product page. HDT at 0.455 MPa ASTM D648, tensile stress at break and Young's modulus and elongation ASTM D638, notched Izod ASTM D256, Shore D (3 s) ASTM D2240. Page says results hold on an approved Henkel workflow and that parts can meet ISO 10993-5, -10 and -23. Listed by Henkel as validated on Raise3D DF2+ (405 nm DLP). Launch noted by Henkel for MDM West 2024. Flexural strength, viscosity and density are not on this page.
+  - category_group: (new row) Medical
+- **Henkel Loctite — 3D IND3785** (added). Source: https://www.loctiteam.com/production-resins/
+  - name: (new row) 3D IND3785
+  - manufacturer: (new row) Henkel Loctite
+  - family: (new row) LOCTITE 3D
+  - category: (new row) Engineering Polymer-like
+  - special_properties: (new row) ["Rigid","Chemical-resistant","High-stiffness"]
+  - applications: (new row) ["Fluid handling","Medical devices","End-use parts"]
+  - technologies: (new row) ["DLP"]
+  - wavelength_nm: (new row) [405]
+  - material_system: (new row) Validated + Open
+  - status: (new row) Active
+  - colors: (new row) ["White"]
+  - transparency: (new row) Opaque
+  - tensile_strength_mpa: (new row) 60
+  - tensile_modulus_mpa: (new row) 2500
+  - elongation_at_break_pct: (new row) 5
+  - flexural_modulus_mpa: (new row) 2600
+  - izod_impact_notched_j_m: (new row) 22
+  - shore_hardness_d: (new row) 75
+  - hdt_0_45_mpa_c: (new row) 97
+  - post_cure: (new row) Henkel validated workflow. The portfolio page does not print the cure time or temperature.
+  - datasheet_url: (new row) https://www.loctiteam.com/production-resins/
+  - data_confidence: (new row) datasheet
+  - notes: (new row) White low-migration grade from the Henkel photopolymer portfolio table. HDT at 0.455 MPa ASTM D648, tensile stress at break, elongation and Young's modulus ASTM D638, flexural modulus ASTM D790, notched Izod ASTM D256, Shore D (3 s) ASTM D2240. Product page https://www.loctiteam.com/loctite-3d-ind3785/ says FDA and EU food-contact use is limited to a validated workflow and the certification scope; no standard number is printed there, so regulatory is empty. Wavelength is not printed on the page; 405 nm is taken from the LOCTITE 3D DLP platform used for the rest of this portfolio.
+  - category_group: (new row) Engineering
