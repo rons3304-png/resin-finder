@@ -2543,3 +2543,591 @@ Source: https://dentona.de/media/9b/9f/ca/1783083672/IFU%20optiprint%20durotec-D
 - Data confidence: 'estimated' → 'datasheet'
 - Property count: 4 → 1
 
+### Liqcreate official product pages
+
+#### E-Dent 400 (`desktop-health-e-dent-400`)
+Source: https://knowledge.etec.desktopmetal.com/Materials/Instructions-for-Use/E-Dent%20400/IFU_EnvisionTec-E-Dent-400_IEDENT400201702UK.pdf
+- Flexural strength: 105 → None
+- Flexural modulus: 2900 → None
+- Shore D: 85 → None
+- Post-cure: 'Flash post-cure (Otoflash / PCA 4000) per IFU' → 'IFU curing table: 30 min Blue UV-A, LC-3DPrint Box'
+- Datasheet URL: 'https://health.desktopmetal.com/3d-printers/materials/' → 'https://knowledge.etec.desktopmetal.com/Materials/Instructions-for-Use/E-Dent%20400/IFU_EnvisionTec-E-Dent-400_IEDENT400201702UK.pdf'
+- Notes: 'Micro-filled Class IIa temporary C&B resin in Vita shades; successor to E-Dent 100. Class-typical values.' → 'Official manufacturer source. Cure: IFU curing table: 30 min Blue UV-A, LC-3DPrint Box Class IIa crown-and-bridge IFU. Curing table prints 30 min Blue UV-A. No tensile, flexural, or Shore numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### E-Denture (`desktop-health-e-denture`)
+Source: https://knowledge.etec.desktopmetal.com/Materials/Instructions-for-Use/E-Denture/IFU_EnvisionTec-E-Denture_IEDENTURE201702UK.pdf
+- Flexural strength: 88 → None
+- Flexural modulus: 2300 → None
+- Shore D: 84 → None
+- Post-cure: 'Flash post-cure (Otoflash / PCA 4000) per IFU' → 'IFU curing table: 10 min Blue UV-A, LC-3DPrint Box'
+- Datasheet URL: 'https://health.desktopmetal.com/3d-printers/materials/' → 'https://knowledge.etec.desktopmetal.com/Materials/Instructions-for-Use/E-Denture/IFU_EnvisionTec-E-Denture_IEDENTURE201702UK.pdf'
+- Notes: 'Class IIa denture-base resin, predecessor to Flexcera Base. Class-typical values.' → 'Official manufacturer source. Cure: IFU curing table: 10 min Blue UV-A, LC-3DPrint Box Class IIa denture-base IFU. Curing table prints 10 min Blue UV-A. No flexural or Shore numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### E-Guard (`desktop-health-e-guard`)
+Source: https://knowledge.etec.desktopmetal.com/Materials-DH/Instructions-for-Use/E-Guard/E-Guard-Instructions-for-Use.htm
+- Tensile strength: 48 → None
+- Elongation at break: 9 → None
+- Flexural strength: 80 → None
+- Flexural modulus: 2100 → None
+- Shore D: 82 → None
+- Post-cure: 'Flash post-cure (Otoflash / PCA 4000) per IFU' → 'Instruction for Use – E-Guard, Revision 08, 17.04.2023'
+- Datasheet URL: 'https://health.desktopmetal.com/3d-printers/materials/' → 'https://knowledge.etec.desktopmetal.com/Materials-DH/Instructions-for-Use/E-Guard/E-Guard-Instructions-for-Use.htm'
+- Notes: 'Clear Class IIa splint/night-guard resin; values recalled and rounded from the TDS.' → 'Official manufacturer source. Cure: Instruction for Use – E-Guard, Revision 08, 17.04.2023 US IFU Rev.08 is a 5-page instruction. The rendered pages cover indication, processing, and patient cleaning and do not contain a mechanical-property table. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### E-Guide Tint (`desktop-health-e-guide-tint`)
+Source: https://knowledge.etec.desktopmetal.com/Materials/Instructions-for-Use/E-Guide%20Tint/IFU_EnvisionTec-E-Guide-Tint_IEGUIDETINT201703UK.pdf
+- Tensile strength: 50 → None
+- Flexural strength: 85 → None
+- Flexural modulus: 2200 → None
+- Shore D: 85 → None
+- Post-cure: 'Flash post-cure (Otoflash / PCA 4000) per IFU' → 'IFU curing table: 10 min Blue UV-A; autoclave sterilization described separately'
+- Datasheet URL: 'https://health.desktopmetal.com/3d-printers/materials/' → 'https://knowledge.etec.desktopmetal.com/Materials/Instructions-for-Use/E-Guide%20Tint/IFU_EnvisionTec-E-Guide-Tint_IEGUIDETINT201703UK.pdf'
+- Notes: 'Tinted Class I surgical-guide resin; autoclavable. Class-typical values, TDS not read.' → 'Official manufacturer source. Cure: IFU curing table: 10 min Blue UV-A; autoclave sterilization described separately Class I surgical-guide IFU. Curing table prints 10 min Blue UV-A. No tensile, flexural, or Shore numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### E-Model Light (`desktop-health-e-model-light`)
+Source: https://knowledge.etec.desktopmetal.com/Materials/Material-Best-Practice/E-Model-Light-Material-Best-Practice/TS-DPI-Workflow-Dental-Models-E-Model-Light-V20220120-FN-EN.pdf
+- Tensile strength: 45 → None
+- Elongation at break: 5 → None
+- Flexural modulus: 2200 → None
+- Shore D: 85 → None
+- Post-cure: 'Flash post-cure (Otoflash / PCA 4000) per IFU' → 'Technical guide for dental models in E-Model Light; no property table'
+- Datasheet URL: 'https://health.desktopmetal.com/3d-printers/materials/' → 'https://knowledge.etec.desktopmetal.com/Materials/Material-Best-Practice/E-Model-Light-Material-Best-Practice/TS-DPI-Workflow-Dental-Models-E-Model-Light-V20220120-FN-EN.pdf'
+- Notes: 'Low-viscosity, fast dental model resin (E-Model family also includes E-Model HD/Dental variants). Class-typical values.' → 'Official manufacturer source. Cure: Technical guide for dental models in E-Model Light; no property table Workflow guide prints wall-thickness and mixing steps. No tensile, flexural, elongation, or Shore numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### E-Shell 600 (`desktop-health-e-shell-600`)
+Source: https://knowledge.etec.desktopmetal.com/Materials/Instructions-for-Use/E-Shell-300-500-600-Series/GI_e-shell-300_500_600_V12_GB.pdf
+- Tensile strength: 55 → None
+- Elongation at break: 6 → None
+- Flexural strength: 90 → None
+- Flexural modulus: 2000 → None
+- Shore D: 84 → None
+- Post-cure: 'Flash post-cure (Otoflash / PCA 4000) per IFU' → 'e-shell 3xx, 5xx, 600 series IFU; post-cure referenced to Otoflash G171'
+- Datasheet URL: 'https://etec.desktopmetal.com/materials/' → 'https://knowledge.etec.desktopmetal.com/Materials/Instructions-for-Use/E-Shell-300-500-600-Series/GI_e-shell-300_500_600_V12_GB.pdf'
+- Notes: 'Newer-generation hearing-aid shell resin for the Envision One/Einstein cDLM speed; class-typical values, TDS not read in this pass.' → 'Official manufacturer source. Cure: e-shell 3xx, 5xx, 600 series IFU; post-cure referenced to Otoflash G171 Series IFU includes e-shell 600 for hearing-aid shells/earmolds. It prints wall thickness and voxel depth, not tensile, flexural, or Shore numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### Flexcera Smile Ultra+ (`desktop-health-flexcera-smile-ultra-plus`)
+Source: https://knowledge.desktophealth.com/Materials-DH/Safety-Data-Sheets/Flexcera-Smile-Ultra-Plus/SDS%20Flexcera%20Smile%20Ultra%20series-EU.pdf
+- Flexural strength: 145 → None
+- Flexural modulus: 4000 → None
+- Post-cure: 'Flash post-cure (Otoflash / PCA 4000) per IFU' → 'Liquid resin properties on the Flexcera Smile Ultra+ series SDS; cured flexural values are not in this SDS'
+- Datasheet URL: 'https://health.desktopmetal.com/3d-printers/materials/flexcera/' → 'https://knowledge.desktophealth.com/Materials-DH/Safety-Data-Sheets/Flexcera-Smile-Ultra-Plus/SDS%20Flexcera%20Smile%20Ultra%20series-EU.pdf'
+- Notes: 'Ceramic-reinforced Flexcera grade cleared for permanent crowns, bridges, inlays/onlays, veneers and denture teeth. Values are class-typical; TDS not read.' → 'Official manufacturer source. Cure: Liquid resin properties on the Flexcera Smile Ultra+ series SDS; cured flexural values are not in this SDS density_g_cm3 is published as Density and/or relative density 1.05 - 1.2 g/cm³ Temperature 25 °C and is not stored as a single number. viscosity_mpa_s is published as Dynamic viscosity 600 - 1200 mPa*s Temperature 30 °C and is not stored as a single number. SDS also prints flash point >150 °C and boiling point >100 °C. The IFU does not add cured flexural strength or modulus. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### LuxaPrint Base (`dmg-luxaprint-base`)
+Source: https://www.dmg-america.com/solutions/digital-workflow/resins/luxaprint-base
+- Flexural strength: 85 → None
+- Flexural modulus: 2300 → None
+- Shore D: 80 → None
+- Water absorption: 0.3 → None
+- Notes: 'Denture-base resin for full dentures and interim prostheses with very low shrinkage; LuxaPrint Base Bond for tooth bonding. Values are ISO 20795-1-class estimates.' → 'Official manufacturer source. Page describes extremely low shrinkage and dimensional stability for denture bases. No flexural, Shore, or water-absorption number is printed. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### LuxaPrint Cast (`dmg-luxaprint-cast`)
+Source: https://medien.dmg-dental.com/CIP/asset/download/TYPO3/24348
+- Flexural strength: 45 → None
+- Shore D: 72 → None
+- Ash content: 0.1 → None
+- Post-cure: 'DMG 3Decure' → 'Technical data, cured material, LuxaPrint Cast section'
+- Datasheet URL: 'https://www.dmg-america.com/en/products/product/luxaprint-1/' → 'https://medien.dmg-dental.com/CIP/asset/download/TYPO3/24348'
+- Notes: 'Burn-out resin for crowns, bridges and partial frameworks. Values are estimates.' → 'Official manufacturer source. Cure: Technical data, cured material, LuxaPrint Cast section Brochure describes residual-free burnout without printing an ash percentage, so ash is not stored as 0. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### LuxaPrint Gingiva (`dmg-luxaprint-gingiva`)
+Source: https://medien.dmg-dental.com/CIP/asset/download/TYPO3/24348
+- Tensile strength: 4 → None
+- Elongation at break: 80 → None
+- Shore A: 65 → None
+- Post-cure: 'DMG 3Decure' → 'Technical data, cured material, LuxaPrint Gingiva section'
+- Datasheet URL: 'https://www.dmg-america.com/en/products/product/luxaprint-1/' → 'https://medien.dmg-dental.com/CIP/asset/download/TYPO3/24348'
+- Notes: 'Elastic, tear-resistant gingiva masks for implant models. Values are estimates.' → 'Official manufacturer source. Cure: Technical data, cured material, LuxaPrint Gingiva section Marketing text says minimal shrinkage and highly tear-resistant without a tear-strength number or a shrinkage percent. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### LuxaPrint Ortho (`dmg-luxaprint-ortho`)
+Source: https://medien.dmg-dental.com/CIP/asset/download/TYPO3/15672
+- Flexural strength: 70 → None
+- Flexural modulus: 1000 → None
+- Shore D: 60 → None
+- Post-cure: 'DMG 3Decure' → 'Cured material performance characteristics in the LuxaPrint Ortho IFU'
+- Notes: '99 % transparent, autoclavable surgical-guide resin. DMG TDS minimums: flexural strength ≥70 MPa, flexural modulus ≥1 GPa, Shore D ≥60 (ISO 20795-2 class test). Newer MDR version marketed as LuxaPrint Ortho NX.' → 'Official manufacturer source. Cure: Cured material performance characteristics in the LuxaPrint Ortho IFU The same minima are repeated in the other language blocks of this IFU. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 0
+
+#### LuxaPrint Tray (`dmg-luxaprint-tray`)
+Source: https://medien.dmg-dental.com/CIP/asset/download/TYPO3/24348
+- Flexural strength: 70 → None
+- Flexural modulus: 1800 → None
+- Shore D: 80 → None
+- Post-cure: 'DMG 3Decure' → 'Technical data, cured material, LuxaPrint Tray section of the DMG resins brochure'
+- Datasheet URL: 'https://www.dmg-america.com/solutions/digital-workflow/resins/luxaprint-tray' → 'https://medien.dmg-dental.com/CIP/asset/download/TYPO3/24348'
+- Notes: 'Class I impression-tray resin, quick to print and dimensionally stable. Estimates.' → 'Official manufacturer source. Cure: Technical data, cured material, LuxaPrint Tray section of the DMG resins brochure Heat disinfection is stated to deform the tray. No single nominal flexural strength beyond the ≥ 70 MPa minimum. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### optiprint cast nf (`dentona-optiprint-cast-nf`)
+Source: https://dentona.de/en/optiprint/3d-printing-resins/optiprint-cast-nf/48400
+- Flexural strength: 45 → None
+- Shore D: 72 → None
+- Ash content: 0.05 → None
+- Price USD/L: 160 → None
+- Post-cure: 'UV box 5 min' → 'Processing guide: Otoflash G171 with nitrogen, 2 x 500 flashes'
+- Datasheet URL: 'https://dentona.de/en/optiprint/3d-printing-resins/' → 'https://dentona.de/en/optiprint/3d-printing-resins/optiprint-cast-nf/48400'
+- Notes: 'Residue-free burn-out premium resin for CAD/Cast. ~€128–233 per kg depending on size. Estimates.' → 'Official manufacturer source. Cure: Processing guide: Otoflash G171 with nitrogen, 2 x 500 flashes Processing guide describes residue-free casting and viscosity handling without a flexural, Shore, or ash percentage. Ash is not stored as 0. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### optiprint model align (`dentona-optiprint-model-align`)
+Source: https://dentona.de/en/optiprint/3d-printing-resins/optiprint-model-align/48060.3
+- Flexural strength: 95 → None
+- Flexural modulus: 2600 → None
+- Shore D: 88 → None
+- Price USD/L: 215 → None
+- Datasheet URL: 'https://dentona.de/en/optiprint/3d-printing-resins/' → 'https://dentona.de/en/optiprint/3d-printing-resins/optiprint-model-align/48060.3'
+- Notes: 'High-hardness orthodontic/aligner model resin for thermoforming. ~€177 per kg. Estimates.' → 'Official manufacturer source. Product page says high hardness for aligner models and lists EUR quantity prices for the 1 kg unit (€206.70 up to 3, down to €177.00 from 12). No Shore or flexural number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### CURO Crown (`ackuretta-curo-crown`)
+Source: https://ackuretta.com/blogs/dental-3d-printing-articles/curo-crown-for-3d-printed-dental-crowns
+- Flexural strength: 100 → 90
+- Flexural modulus: 3000 → 2000
+- Shore D: 87 → None
+- Shelf life: 24 → None
+- Post-cure: 'Ackuretta CURIE / CURIE Plus, 5 min' → 'Manufacturer article states cured flexural values; IFU light-cure table is 5 min in CURIE'
+- Datasheet URL: 'https://ackuretta.com/pages/curo-resins-for-dental-3d-printed-applications' → 'https://ackuretta.com/blogs/dental-3d-printing-articles/curo-crown-for-3d-printed-dental-crowns'
+- Notes: 'Class IIa resin for semi-permanent crowns, bridges and denture teeth, rated for up to one year in the mouth. Ackuretta quotes ~$0.20 material cost per crown. Values are class-typical estimates.' → 'Official manufacturer source. Cure: Manufacturer article states cured flexural values; IFU light-cure table is 5 min in CURIE Shared CURO IFU cure table: CURO Crown 5 min. IFU section 8 points technical data to the MSDS, which does not print these flexural numbers. No Shore D or shelf life is printed on the article.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 2
+
+#### CURO Guide (`ackuretta-curo-guide`)
+Source: https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf
+- Elongation at break: 6 → None
+- Flexural strength: 90 → None
+- Flexural modulus: 2300 → None
+- Shore D: 83 → None
+- Shelf life: 24 → None
+- Post-cure: 'Ackuretta CURIE / CURIE Plus, 6 min' → 'CURO instructions for use; section 8 refers technical data to the MSDS'
+- Datasheet URL: 'https://ackuretta.com/pages/curo-resins-for-dental-3d-printed-applications' → 'https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf'
+- Notes: 'Autoclavable transparent guide resin formulated to resist drill forces. 500 g bottle. Values are class-typical estimates.' → 'Official manufacturer source. Cure: CURO instructions for use; section 8 refers technical data to the MSDS IFU names CURO Guide and gives a CURIE cure time, but prints no MPa or Shore value. The 2025 catalog and help center likewise print no mechanical numbers for this resin. ackuretta.com shop pages returned 403. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### CURO IBT (`ackuretta-curo-ibt`)
+Source: https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf
+- Tensile strength: 8 → None
+- Elongation at break: 50 → None
+- Shore A: 85 → None
+- Shelf life: 24 → None
+- Post-cure: 'Ackuretta CURIE / CURIE Plus, 10 min' → 'CURO instructions for use; section 8 refers technical data to the MSDS'
+- Datasheet URL: 'https://ackuretta.com/pages/curo-resins-for-dental-3d-printed-applications' → 'https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf'
+- Notes: 'Transfer templates for bracket positioning. Values are class-typical estimates.' → 'Official manufacturer source. Cure: CURO instructions for use; section 8 refers technical data to the MSDS IFU names CURO I-B-T and gives a CURIE cure time, but prints no MPa or Shore value. The 2025 catalog and help center likewise print no mechanical numbers for this resin. ackuretta.com shop pages returned 403. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### CURO Model (`ackuretta-curo-model`)
+Source: https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf
+- Elongation at break: 5 → None
+- Flexural strength: 80 → None
+- Flexural modulus: 2200 → None
+- Shore D: 84 → None
+- Shelf life: 24 → None
+- Post-cure: 'Ackuretta CURIE / CURIE Plus, 10 min' → 'CURO instructions for use; section 8 refers technical data to the MSDS'
+- Datasheet URL: 'https://ackuretta.com/pages/curo-resins-for-dental-3d-printed-applications' → 'https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf'
+- Notes: 'Rugged, low-shrinkage crown-and-bridge model resin designed with thermoforming in mind; CURO Element Model (beige/white) and CURO Ortho Model are the economy/orthodontic variants. Values are class-typical estimates.' → 'Official manufacturer source. Cure: CURO instructions for use; section 8 refers technical data to the MSDS IFU names CURO Model and gives a CURIE cure time, but prints no MPa or Shore value. The 2025 catalog and help center likewise print no mechanical numbers for this resin. ackuretta.com shop pages returned 403. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### CURO ProDenture (`ackuretta-curo-prodenture`)
+Source: https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf
+- Flexural strength: 85 → None
+- Flexural modulus: 2300 → None
+- Shore D: 80 → None
+- Water absorption: 0.3 → None
+- Shelf life: 24 → None
+- Post-cure: 'Ackuretta CURIE / CURIE Plus, 10 min' → 'CURO instructions for use; section 8 refers technical data to the MSDS'
+- Datasheet URL: 'https://ackuretta.com/pages/curo-resins-for-dental-3d-printed-applications' → 'https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf'
+- Notes: 'Denture base for long-term temporary use (up to one year intraoral), ~$1 material per full denture. Values are ISO 20795-1-class estimates.' → 'Official manufacturer source. Cure: CURO instructions for use; section 8 refers technical data to the MSDS IFU names CURO ProDenture and gives a CURIE cure time, but prints no MPa or Shore value. The 2025 catalog and help center likewise print no mechanical numbers for this resin. ackuretta.com shop pages returned 403. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### CURO ProSplint (`ackuretta-curo-prosplint`)
+Source: https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf
+- Elongation at break: 15 → None
+- Flexural strength: 70 → None
+- Flexural modulus: 1800 → None
+- Shore D: 78 → None
+- Shelf life: 24 → None
+- Post-cure: 'Ackuretta CURIE / CURIE Plus, 15 min' → 'CURO instructions for use; section 8 refers technical data to the MSDS'
+- Datasheet URL: 'https://ackuretta.com/pages/curo-resins-for-dental-3d-printed-applications' → 'https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf'
+- Notes: 'Premium splint resin with more flexibility than CURO Splint; CURO ProSplint Soft is the softer comfort variant (500 g, transparent). Values are class-typical estimates.' → 'Official manufacturer source. Cure: CURO instructions for use; section 8 refers technical data to the MSDS IFU names CURO ProSplint and gives a CURIE cure time, but prints no MPa or Shore value. The 2025 catalog and help center likewise print no mechanical numbers for this resin. ackuretta.com shop pages returned 403. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### CURO Splint (`ackuretta-curo-splint`)
+Source: https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf
+- Elongation at break: 8 → None
+- Flexural strength: 85 → None
+- Flexural modulus: 2200 → None
+- Shore D: 82 → None
+- Shelf life: 24 → None
+- Post-cure: 'Ackuretta CURIE / CURIE Plus, 10 min' → 'CURO instructions for use; section 8 refers technical data to the MSDS'
+- Datasheet URL: 'https://ackuretta.com/pages/curo-resins-for-dental-3d-printed-applications' → 'https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf'
+- Notes: 'Hard splint material that stays hard after oral insertion. Values are class-typical estimates.' → 'Official manufacturer source. Cure: CURO instructions for use; section 8 refers technical data to the MSDS IFU names CURO Splint and gives a CURIE cure time, but prints no MPa or Shore value. The 2025 catalog and help center likewise print no mechanical numbers for this resin. ackuretta.com shop pages returned 403. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### CURO Tray (`ackuretta-curo-tray`)
+Source: https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf
+- Flexural strength: 70 → None
+- Flexural modulus: 1800 → None
+- Shore D: 80 → None
+- Shelf life: 24 → None
+- Post-cure: 'Ackuretta CURIE / CURIE Plus, 7 min' → 'CURO instructions for use; section 8 refers technical data to the MSDS'
+- Datasheet URL: 'https://ackuretta.com/pages/curo-resins-for-dental-3d-printed-applications' → 'https://cdn.ackuretta.com/downloads/curo/Instructions%20for%20Use.pdf'
+- Notes: 'Individual impression trays. Values are class-typical estimates.' → 'Official manufacturer source. Cure: CURO instructions for use; section 8 refers technical data to the MSDS IFU names CURO Tray and gives a CURIE cure time, but prints no MPa or Shore value. The 2025 catalog and help center likewise print no mechanical numbers for this resin. ackuretta.com shop pages returned 403. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### UltraPrint Denture Base UV 2.0 (`heygears-ultraprint-denture-base-uv-2-0`)
+Source: https://www.heygears.com/material/materialDetail/denture-uv-20-307
+- Flexural strength: 85 → None
+- Flexural modulus: 2300 → None
+- Shore D: 80 → None
+- Water absorption: 0.3 → None
+- Post-cure: 'HeyGears UltraCraft cure unit' → 'Denture UV 2.0 material page'
+- Datasheet URL: 'https://www.heygears.com/material' → 'https://www.heygears.com/material/materialDetail/denture-uv-20-307'
+- Notes: 'Denture base for the UltraCraft denture workflow (pairs with Denture Teeth UV 2.0). ISO 20795-1-class estimates.' → 'Official manufacturer source. Cure: Denture UV 2.0 material page Page title Denture UV 2.0 describes full and partial denture bases and prints no property table. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### UltraPrint Denture Try-in UV 2.0 (`heygears-ultraprint-denture-try-in-uv-2-0`)
+Source: https://www.heygears.com/material/materialDetail/denture-uv-20-253
+- Flexural strength: 75 → None
+- Flexural modulus: 2000 → None
+- Shore D: 80 → 85
+- Water absorption: 0.3 → None
+- Price USD/L: 235 → None
+- Post-cure: 'HeyGears UltraCraft cure unit' → 'Basic Performance table on the page titled Denture Try-in UV 2.0'
+- Datasheet URL: 'https://www.heygears.com/material' → 'https://www.heygears.com/material/materialDetail/denture-uv-20-253'
+- Notes: 'MMA-free, low-water-absorption try-in denture resin, ~€215 per kg; Flexible Try-in UV and On-X Try-in UV (~€680) are siblings. Estimates.' → "Official manufacturer source. Cure: Basic Performance table on the page titled Denture Try-in UV 2.0 tensile_strength_mpa is published as | Tensile Strength | ASTM D638 | MPa | 74-80 and is not stored as a single number. flexural_strength_mpa is published as | Flexural Strength | ASTM D790 | MPa | 137-138 and is not stored as a single number. flexural_modulus_mpa is published as | Flexural Modulus | ASTM D790 | MPa | 3180-3210 and is not stored as a single number. izod_impact_notched_j_m is published as | Impact Strength (Notched) | ASTM D256 | J/m | 13-27 and is not stored as a single number. The same URL's application line says Full Denture Base. A second page also titled Denture Try-in UV 2.0 (denture-tryin-uv-2.0-303) prints no property table. No water-absorption percent is on this table."
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 1
+
+#### ShiningDent CB11 Temporary Crown & Bridge (`shining-3d-shiningdent-cb11`)
+Source: https://www.shining3ddental.com/solution/shining-dent-print-materials/
+- Flexural strength: 100 → None
+- Flexural modulus: 2800 → None
+- Shore D: 86 → None
+- Shelf life: 24 → None
+- Notes: 'Temporary C&B and denture-teeth resin, 415–625 crowns per bottle on AccuFab-F1. Values are estimates.' → 'Official manufacturer source. Public ShiningDent page names CB11 and does not print MPa, Shore, or HDT. The support IFU download link opens a reseller login on shining3d.top, so the IFU PDF was not readable. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### ShiningDent CB12 Semi-Permanent Crown (`shining-3d-shiningdent-cb12`)
+Source: https://www.shining3ddental.com/solution/shining-dent-print-materials/
+- Flexural strength: 130 → None
+- Flexural modulus: 4000 → None
+- Shore D: 89 → None
+- Shelf life: 24 → None
+- Notes: 'Long-term/semi-permanent crown resin. Values are estimates.' → 'Official manufacturer source. Public ShiningDent page names CB12 and does not print MPa, Shore, or HDT. The support IFU download link opens a reseller login on shining3d.top, so the IFU PDF was not readable. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### ShiningDent DM12 Dental Model (`shining-3d-shiningdent-dm12`)
+Source: https://www.shining3ddental.com/solution/shining-dent-print-materials/
+- Flexural strength: 70 → None
+- Flexural modulus: 1900 → None
+- Shore D: 82 → None
+- Shelf life: 24 → None
+- Notes: 'Separated-die crown-and-bridge model resin with deliberately lower modulus for die fit; DM03 is the standard model grade. Estimates.' → 'Official manufacturer source. Public ShiningDent page names DM12 and does not print MPa, Shore, or HDT. The support IFU download link opens a reseller login on shining3d.top, so the IFU PDF was not readable. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### ShiningDent DT02 Denture Base (`shining-3d-shiningdent-dt02`)
+Source: https://www.shining3ddental.com/solution/shining-dent-print-materials/
+- Flexural strength: 85 → None
+- Flexural modulus: 2300 → None
+- Shore D: 80 → None
+- Water absorption: 0.3 → None
+- Shelf life: 24 → None
+- Notes: 'High-flexural-strength, low-water-absorption denture base (FDA 510(k)). ISO 20795-1-class estimates.' → 'Official manufacturer source. Public ShiningDent page names DT02 and does not print MPa, Shore, or HDT. The support IFU download link opens a reseller login on shining3d.top, so the IFU PDF was not readable. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### ShiningDent OD02 Ortho Model (`shining-3d-shiningdent-od02`)
+Source: https://www.shining3ddental.com/solution/shining-dent-print-materials/
+- Flexural strength: 85 → None
+- Flexural modulus: 2400 → None
+- Shore D: 85 → None
+- HDT 0.45 MPa: 110 → None
+- Shelf life: 24 → None
+- Notes: 'Heat-resistant orthodontic/aligner model resin, ~16 min per plate on AccuFab-F1. Estimates.' → 'Official manufacturer source. Public ShiningDent page names OD02 and does not print MPa, Shore, or HDT. The support IFU download link opens a reseller login on shining3d.top, so the IFU PDF was not readable. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### ShiningDent SG01 Surgical Guide (`shining-3d-shiningdent-sg01`)
+Source: https://www.shining3ddental.com/solution/shining-dent-print-materials/
+- Flexural strength: 85 → None
+- Flexural modulus: 2100 → None
+- Shore D: 82 → None
+- Shelf life: 24 → None
+- Notes: 'Implant surgical-guide resin. Values are estimates.' → 'Official manufacturer source. Public ShiningDent page names SG01 and does not print MPa, Shore, or HDT. The support IFU download link opens a reseller login on shining3d.top, so the IFU PDF was not readable. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### ShiningDent SH01 Splint Hard (`shining-3d-shiningdent-sh01`)
+Source: https://www.shining3ddental.com/solution/shining-dent-print-materials/
+- Flexural strength: 90 → None
+- Flexural modulus: 2300 → None
+- Shore D: 83 → None
+- Shelf life: 24 → None
+- Notes: 'TPO/MMA/THF-MA-free hard splint and long-term retainer resin (≥1.5 mm splint wall, ≥0.8 mm retainer). SS01 is the soft splint. Estimates.' → 'Official manufacturer source. Public ShiningDent page names SH01 and does not print MPa, Shore, or HDT. The support IFU download link opens a reseller login on shining3d.top, so the IFU PDF was not readable. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### ShiningDent SS01 Splint Soft (`shining-3d-shiningdent-ss01`)
+Source: https://www.shining3ddental.com/solution/shining-dent-print-materials/
+- Elongation at break: 40 → None
+- Flexural strength: 45 → None
+- Flexural modulus: 1000 → None
+- Shore D: 70 → None
+- Shelf life: 24 → None
+- Notes: 'Flexible comfort splint resin, TPO/MMA/THF-MA free. Estimates.' → 'Official manufacturer source. Public ShiningDent page names SS01 and does not print MPa, Shore, or HDT. The support IFU download link opens a reseller login on shining3d.top, so the IFU PDF was not readable. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### Bio Scaffolds1 (`3dresyns-bio-scaffolds1`)
+Source: https://www.3dresyns.com/products/3dresyn-bio-scaffolds1-for-printing-biocompatible-scaffolds
+- Shore D: 70 → 60
+- Price USD/L: 950 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the Bio Scaffolds1 product page'
+- Datasheet URL: 'https://www.3dresyns.com/collections' → 'https://www.3dresyns.com/products/3dresyn-bio-scaffolds1-for-printing-biocompatible-scaffolds'
+- Notes: 'Biocompatible research resin for printed scaffolds (€200/250 g); Scaffolds2–4 and BRS R1 rigid scaffold resin are siblings. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the Bio Scaffolds1 product page density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Page says very low shrinkage without a percent. Sale price is not a stated USD price per litre.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 1
+
+#### BioDeg Corn H Hard Biodegradable (`3dresyns-biodeg-corn-h`)
+Source: https://www.3dresyns.com/products/3dresyn-biodeg-corn-h-bio-based-biodegradable-compostable-hard-resin-with-85-bio-content
+- Shore D: 80 → None
+- Price USD/L: 215 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the BioDeg Corn H product page'
+- Datasheet URL: 'https://www.3dresyns.com/collections' → 'https://www.3dresyns.com/products/3dresyn-biodeg-corn-h-bio-based-biodegradable-compostable-hard-resin-with-85-bio-content'
+- Notes: '85 % bio-based, biodegradable/compostable corn-derived hard resin (€180/kg); F (flexible) and E (elastic) grades, plus Bio Corn and Bio Bamboo (88 % bio). Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the BioDeg Corn H product page shore_hardness_d is published as - Shore hardness: D30–40 (ISO 868) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. About 85% bio-based content is printed. No measurable shrinkage is claimed without a percent. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### Bioflex A10 MF (`3dresyns-bioflex-a10-mf`)
+Source: https://www.3dresyns.com/products/3dresyn-bioflex-a10-mf-monomer-free
+- Price USD/L: 415 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the Bioflex A10 MF product page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/bioflex-resins' → 'https://www.3dresyns.com/products/3dresyn-bioflex-a10-mf-monomer-free'
+- Notes: 'Extra-soft monomer-free (MF) biocompatible elastomer; Shore A 10 is the nominal grade from the product name. €350/kg. MB (monomer-based) version also sold.' → 'Official manufacturer source. Cure: Mechanical properties on the Bioflex A10 MF product page elongation_at_break_pct is published as - Elongation at break: ~ 180–300 % (ISO 527-1 / ISO 527-2) and is not stored as a single number. density_g_cm3 is published as - Density: 1.0–1.2 g/cm³ (ISO 1675) and is not stored as a single number. Flexural strength is listed with ISO 178 and no number. Displayed sale price was not used as USD per litre.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 1
+
+#### Bioflex A50 MF (`3dresyns-bioflex-a50-mf`)
+Source: https://www.3dresyns.com/products/3dresyn-bioflex-a50-mf-monomer-free
+- Price USD/L: 415 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the Bioflex A50 MF product page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/bioflex-resins' → 'https://www.3dresyns.com/products/3dresyn-bioflex-a50-mf-monomer-free'
+- Notes: 'Very soft biocompatible elastomer, Shore A 50 nominal; the Bioflex family spans A10–A90 and D60. €350/kg.' → 'Official manufacturer source. Cure: Mechanical properties on the Bioflex A50 MF product page tensile_strength_mpa is published as - Tensile strength: ~ 2–5 MPa (ISO 527-1 / ISO 527-2) and is not stored as a single number. tensile_modulus_mpa is published as - Young’s modulus: ~ 1–3 MPa (ISO 527-1 / ISO 527-2) and is not stored as a single number. elongation_at_break_pct is published as - Elongation at break: ~ 120–200 % (ISO 527-1 / ISO 527-2) and is not stored as a single number. density_g_cm3 is published as - Density: 1.0–1.2 g/cm³ (ISO 1675) and is not stored as a single number. Flexural strength line cites ISO 178 and prints no number. Bio-content > 60% is printed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 1
+
+#### Bioflex D60 MF (`3dresyns-bioflex-d60-mf`)
+Source: https://www.3dresyns.com/products/3dresyn-bioflex-d60-mf-monomer-free
+- Price USD/L: 355 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the Bioflex D60 MF product page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/bioflex-resins' → 'https://www.3dresyns.com/products/3dresyn-bioflex-d60-mf-monomer-free'
+- Notes: 'Semi-rigid flexible monomer-free biocompatible grade, Shore D 60 nominal. €300/kg.' → 'Official manufacturer source. Cure: Mechanical properties on the Bioflex D60 MF product page density_g_cm3 is published as - Density: 1.0–1.2 g/cm³ (ISO 1675) and is not stored as a single number. No measurable dimensional shrinkage is claimed without a percent.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 1
+
+#### Ceramic Slurry CS YSZ1 (`3dresyns-ceramic-slurry-cs-ysz1`)
+Source: https://www.3dresyns.com/products/ceramic-slurry-cs-ysz1-yttria-stabilized-zirconia
+- Flexural strength: 800 → None
+- Density: 6 → None
+- Price USD/L: 6000 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Flexural strength printed on the Ceramic Slurry CS YSZ1 page'
+- Datasheet URL: 'https://www.3dresyns.com/collections' → 'https://www.3dresyns.com/products/ceramic-slurry-cs-ysz1-yttria-stabilized-zirconia'
+- Notes: 'Yttria-stabilised zirconia slurry for open DLP/LCD printers with debinding and sintering (€500/250 g, converted at slurry density ~2.8). Sintered values class-typical for 3Y-TZP.' → 'Official manufacturer source. Cure: Flexural strength printed on the Ceramic Slurry CS YSZ1 page flexural_strength_mpa is published as - Flexural strength: 900-1100 MPa (ISO 178) and is not stored as a single number. Tensile strength, Young’s modulus, elongation, and Shore lines cite methods and print no numbers. No density figure is printed. The page describes a yttria-stabilized zirconia feedstock for injection, debinding, and sintering. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### CR UT Chemical Resistant Ultra Tough (`3dresyns-cr-ut`)
+Source: https://www.3dresyns.com/products/3dresyn-cr-ut-chemical-resistant-ultra-tough
+- Tensile strength: 50 → None
+- Price USD/L: 355 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the CR UT product page'
+- Datasheet URL: 'https://www.3dresyns.com/collections' → 'https://www.3dresyns.com/products/3dresyn-cr-ut-chemical-resistant-ultra-tough'
+- Notes: 'Chemical-resistant ultra-tough resin; tensile strength stated as >50 MPa (lower bound recorded). €300/kg.' → 'Official manufacturer source. Cure: Mechanical properties on the CR UT product page tensile_modulus_mpa is published as - Young’s modulus: 2000-3000 MPa (ISO 527) and is not stored as a single number. izod_impact_notched_j_m is published as - Notched Izod impact strength: 25-35 J/m (ASTM D256 / ISO 180) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Shore hardness cites ISO 868 and prints no number. Solvent weight-gain percents after 24 h (ISO 175) are chemical resistance, not water absorption. No measurable shrinkage is claimed without a percent. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 0
+
+#### GrapNSEK1-MWCNT Bio Conductive Resin (`3dresyns-grapnsek1-mwcnt-bio`)
+Source: https://www.3dresyns.com/products/3dresyn-grapnsek1-mwcnt-bio-biocompatible-multi-wall-carbon-nanotubes-based-electrically-conductive-non-soluble-3d-resin
+- Shore D: 75 → None
+- Price USD/L: 1190 → None
+- Shelf life: None → 6
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Physical properties on the GrapNSEK1-MWCNT Bio page; no Shore or strength table'
+- Datasheet URL: 'https://www.3dresyns.com/collections' → 'https://www.3dresyns.com/products/3dresyn-grapnsek1-mwcnt-bio-biocompatible-multi-wall-carbon-nanotubes-based-electrically-conductive-non-soluble-3d-resin'
+- Notes: 'Multi-wall carbon-nanotube electrically conductive resin (€250/250 g); SWCNT and graphene-nanoplatelet (GNP) versions and ESDA antistatic additive also sold. Hardness class-typical.' → 'Official manufacturer source. Cure: Physical properties on the GrapNSEK1-MWCNT Bio page; no Shore or strength table density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Electrical resistivity is printed as 1 – 1000 mS/m. No Shore hardness. Sale price is EUR, not USD per litre.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 1
+
+#### MB1 Magnetic Black (`3dresyns-mb1-magnetic-black`)
+Source: https://www.3dresyns.com/products/3dresyn-mb1-magnetic-black-for-direct-3d-printing-of-black-magnetite-jewelry
+- Shore D: 80 → None
+- Price USD/L: 475 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the MB1 Magnetic Black page'
+- Datasheet URL: 'https://www.3dresyns.com/collections' → 'https://www.3dresyns.com/products/3dresyn-mb1-magnetic-black-for-direct-3d-printing-of-black-magnetite-jewelry'
+- Notes: 'Magnetite-loaded resin for directly printed magnetic jewelry and parts (€200/500 g). Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the MB1 Magnetic Black page tensile_modulus_mpa is published as - Young’s modulus: 2500–3500 MPa (ISO 527) and is not stored as a single number. shore_hardness_d is published as - Hardness: Shore D85–90 (ISO 868) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Magnetite-filled; attracted by external magnets, not a permanent magnet. Very low shrinkage is claimed without a percent. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### Microfluidic MF UR-ULV1 Clear (`3dresyns-mf-ur-ulv1-clear`)
+Source: https://www.3dresyns.com/products/microfluidic-3dresyn-mf-ur-ulv1-clear-ultra-rigid-with-ultra-low-viscosity-for-ultra-thin-microchannels
+- Shore D: 85 → None
+- Price USD/L: 1190 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the MF UR-ULV1 Clear page'
+- Datasheet URL: 'https://www.3dresyns.com/collections' → 'https://www.3dresyns.com/products/microfluidic-3dresyn-mf-ur-ulv1-clear-ultra-rigid-with-ultra-low-viscosity-for-ultra-thin-microchannels'
+- Notes: 'Ultra-rigid, ultra-low-viscosity clear resin for ultra-thin microchannels (€500/500 g); MF F-ULV1 is the flexible version. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the MF UR-ULV1 Clear page tensile_modulus_mpa is published as - Young’s modulus: 2000–3000 MPa (ISO 527) and is not stored as a single number. shore_hardness_d is published as - Shore hardness: D80–90 (ISO 868) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. HDT is printed as ~110°C at 0.45 MPa and is not stored as an exact temperature. Elongation at yield <2% (ISO 527) is printed and was not stored as elongation at break. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### OD C&B MF Crown & Bridge (`3dresyns-od-c-b-mf`)
+Source: https://www.3dresyns.com/products/3dresyn-od-c-b-mf-monomer-free-high-strength-dental-photopolymer-for-professional-laboratory-workflows
+- Shore D: 88 → None
+- Price USD/L: 535 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the OD C&B MF page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/dental-resins' → 'https://www.3dresyns.com/products/3dresyn-od-c-b-mf-monomer-free-high-strength-dental-photopolymer-for-professional-laboratory-workflows'
+- Notes: 'High-strength monomer-free C&B resin in Vita shades (€225/500 g); OD C&B Ceramic is the ceramic-filled version. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the OD C&B MF page tensile_modulus_mpa is published as - Young’s modulus: 2500–3000 MPa (ISO 527-1 / ISO 527-2) and is not stored as a single number. shore_hardness_d is published as - Shore hardness: D85–90 (ISO 868) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Water sorption ≤ 32 µg/mm³ and water solubility ≤ 1.6 µg/mm³ (ISO 10477). Residual monomer <0.1%. Very low shrinkage without a percent. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### OD RDB MF Rigid Denture Base (`3dresyns-od-rdb-mf`)
+Source: https://www.3dresyns.com/products/od-rdb-mf-monomer-free-rigid-denture-base-resin
+- Shore D: 85 → None
+- Price USD/L: 415 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the OD RDB MF page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/dental-resins' → 'https://www.3dresyns.com/products/od-rdb-mf-monomer-free-rigid-denture-base-resin'
+- Notes: 'Monomer-free rigid denture-base resin (€350/kg); OD FDB is the flexible base. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the OD RDB MF page tensile_modulus_mpa is published as - Young’s modulus: 2000–3000 MPa (ISO 527-1 / ISO 527-2) and is not stored as a single number. shore_hardness_d is published as - Shore hardness: D85–90 (ISO 868) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Water sorption 25 µg/mm³ (ISO 20795-1 requirement ≤ 35 µg/mm³) and water solubility <1 µg/mm³. Not stored as water-absorption percent. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### OD-Clear MF BIO Rigid Night Guard & Surgical Guide (`3dresyns-od-clear-mf-bio`)
+Source: https://www.3dresyns.com/products/od-clear-mf-bio-monomer-free-rigid-night-guard-guide-resin
+- Price USD/L: 240 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the OD-Clear MF BIO page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/dental-resins' → 'https://www.3dresyns.com/products/od-clear-mf-bio-monomer-free-rigid-night-guard-guide-resin'
+- Notes: 'Monomer-free biocompatible rigid clear resin for surgical guides and night guards (€200/kg); OD-Clear BIO is the monomer-based version at €160/kg. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the OD-Clear MF BIO page tensile_modulus_mpa is published as - Young’s modulus: 2000–2500 MPa (ISO 527-1 / ISO 527-2) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Two viscosity grades: HV <10000 mPas and LV <5000 mPas at 23°C ± 2°C (ISO 3219); neither was stored as the single product viscosity. Water sorption ≤32 µg/mm³ (ISO 20795-2).'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 1
+
+#### OD-Clear T&C Tough Night Guard & Splint (`3dresyns-od-clear-t-c`)
+Source: https://www.3dresyns.com/products/od-clear-tc-tough-night-guard-splint-resin
+- Shore D: 80 → None
+- Price USD/L: 355 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the OD-Clear T&C page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/dental-resins' → 'https://www.3dresyns.com/products/od-clear-tc-tough-night-guard-splint-resin'
+- Notes: 'Tough clear splint resin (rigid and flexible versions; OD-Clear F and R are the flexible/rubber-like siblings). €300/kg. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the OD-Clear T&C page tensile_modulus_mpa is published as - Young’s modulus: ~600–1200 MPa (ISO 527-1 / ISO 527-2) and is not stored as a single number. shore_hardness_d is published as - Shore hardness: D60–70 (ISO 868) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### OD-Clear TF LTP Foldable Clear Aligner (`3dresyns-od-clear-tf-ltp`)
+Source: https://www.3dresyns.com/products/od-clear-tf-ltp-foldable-aligner-resin
+- Shore D: 65 → None
+- Price USD/L: 715 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the OD-Clear TF LTP page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/dental-resins' → 'https://www.3dresyns.com/products/od-clear-tf-ltp-foldable-aligner-resin'
+- Notes: 'Directly printed, foldable clear-aligner resin (low-temperature-processing grade; ULTP variant also sold). €300/500 g. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the OD-Clear TF LTP page tensile_modulus_mpa is published as - Young’s modulus: 600–1200 MPa (ISO 527-1 / ISO 527-2) and is not stored as a single number. shore_hardness_d is published as - Shore hardness: D60–70 (ISO 868) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### OD-UHR Ultra-Hard Rigid Dental Model (`3dresyns-od-uhr`)
+Source: https://www.3dresyns.com/products/od-uhr-ultra-hard-rigid-dental-model-resin
+- Shore D: 88 → None
+- Price USD/L: 120 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical properties on the OD-UHR page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/dental-resins' → 'https://www.3dresyns.com/products/od-uhr-ultra-hard-rigid-dental-model-resin'
+- Notes: 'Low-cost ultra-rigid dental model resin (€100/kg); Soya1 bio-based model resin is a sibling. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical properties on the OD-UHR page tensile_modulus_mpa is published as - Young’s modulus: 2000–2500 MPa (ISO 527) and is not stored as a single number. shore_hardness_d is published as - Shore hardness: D85–90 (ISO 868) and is not stored as a single number. density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. The elongation line is printed as Elongation at break: <2.5 MPa, which is not a percent, so it was not stored. Price line is €100.00 EUR, not USD per litre. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### Perfect Cast MF Bio (`3dresyns-perfect-cast-mf-bio`)
+Source: https://www.3dresyns.com/products/perfect-cast-mf-bio-castable-metal-casting-resin
+- Shore D: 75 → None
+- Price USD/L: 475 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Physical properties on the Perfect Cast MF Bio page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/castable-3d-printing-resins' → 'https://www.3dresyns.com/products/perfect-cast-mf-bio-castable-metal-casting-resin'
+- Notes: 'Monomer-free bio-based castable for dental and jewelry metal casting (€200/500 g). Hardness class-typical.' → 'Official manufacturer source. Cure: Physical properties on the Perfect Cast MF Bio page density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number. No Shore hardness is printed. No measurable shrinkage is claimed without a percent. Sale price is not a stated USD price per litre. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### Perfect Cast WS1 Water Soluble (`3dresyns-perfect-cast-ws1`)
+Source: https://www.3dresyns.com/products/3dresyn-perfect-cast-ws1-water-soluble-for-sla-dlp-lcd-printers
+- Shore D: 70 → 80
+- Price USD/L: 355 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Mechanical and physical properties on the Perfect Cast WS1 page'
+- Datasheet URL: 'https://www.3dresyns.com/collections/castable-3d-printing-resins' → 'https://www.3dresyns.com/products/3dresyn-perfect-cast-ws1-water-soluble-for-sla-dlp-lcd-printers'
+- Notes: 'Water-soluble castable/sacrificial resin that dissolves out instead of burning; €300/kg. Hardness class-typical.' → 'Official manufacturer source. Cure: Mechanical and physical properties on the Perfect Cast WS1 page density_g_cm3 is published as - Density: 0.90–1.20 g/cm³, depending on formulation and, where applicable, selected version (ISO 1675) and is not stored as a single number.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 1
+
+#### Research HydroGel SLA1 (`3dresyns-research-hydrogel-sla1`)
+Source: https://www.3dresyns.com/products/3dresyn-research-hydrogel-sla1-is-a-photocurable-hydrogel-resin-system-for-sla-dlp-and-lcd-additive-manufacturing-in-pharmaceutical-and-biomedical-research-environments
+- Shore A: 20 → None
+- Post-cure: 'UV post-cure per 3Dresyns Curing Rate Tables (printer/wavelength specific)' → 'Research HydroGel SLA1 product page'
+- Datasheet URL: 'https://www.3dresyns.com/collections' → 'https://www.3dresyns.com/products/3dresyn-research-hydrogel-sla1-is-a-photocurable-hydrogel-resin-system-for-sla-dlp-and-lcd-additive-manufacturing-in-pharmaceutical-and-biomedical-research-environments'
+- Notes: 'Photocurable hydrogel resin system for SLA/DLP/LCD; NS1 (non-swellable) and ETR35 (electro-thermo-responsive, €700/500 g) are siblings. Hardness class-typical.' → 'Official manufacturer source. Cure: Research HydroGel SLA1 product page Page describes hydrated 10/20/30 variants as water-content grades, not a Shore hardness. No Shore, tensile, or flexural number is printed. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 1 → 0
+
+### Liqcreate official product pages
+
+#### UltraPrint Hard Splint UV (`heygears-ultraprint-hard-splint-uv`)
+Source: https://www.heygears.com/material/materialDetail/hard-splint-uv-196
+- Elongation at break: None → 9
+- Notes: 'Official HeyGears Hard Splint UV page. Shore D 89 and notched impact 29 J/m. Flexural strength 100–110 MPa and flexural modulus 2300–2400 MPa are ranges and are not stored.' → 'Official HeyGears Hard Splint UV page. Shore D 89 and notched impact 29 J/m. Flexural strength 100–110 MPa and flexural modulus 2300–2400 MPa are ranges and are not stored. Elongation at break is 9% (ASTM D638).'
+- Property count: 2 → 3
+
+#### A100 Alumina (`tethon-a100-alumina`)
+Source: https://tethon3d.com/product/a100-alumina-1-liter-405-nm/
+- Price USD/L: None → 695
+- Notes: 'Official Tethon 3D A100 Alumina product page does not print flexural strength or density. No USD per litre price. Previously stored estimates were removed.' → 'Official Tethon 3D A100 Alumina product page does not print flexural strength or density. No USD per litre price. Previously stored estimates were removed. The official shop lists this 1 L bottle at $695.'
+- Property count: 0 → 1
+
+#### Cordierite (`tethon-cordierite`)
+Source: https://tethon3d.com/product/cordierite-liter/
+- Price USD/L: None → 995
+- Notes: 'Official Tethon 3D Cordierite product page does not print flexural strength or density. No USD per litre price. Previously stored estimates were removed.' → 'Official Tethon 3D Cordierite product page does not print flexural strength or density. No USD per litre price. Previously stored estimates were removed. The official shop lists this 1 L bottle at $995.'
+- Property count: 0 → 1
+
+#### Genesis Development Resin (`tethon-genesis-development-resin`)
+Source: https://tethon3d.com/product/genesis/
+- Price USD/L: None → 450
+- Notes: 'Official Tethon 3D Genesis development resin product page does not print tensile strength or Shore D. No USD per litre price. Previously stored estimates were removed.' → 'Official Tethon 3D Genesis development resin product page does not print tensile strength or Shore D. No USD per litre price. Previously stored estimates were removed. The official shop lists this 1 L bottle at $450 (previous list price $695).'
+- Property count: 0 → 1
+
+#### Vitrolite (`tethon-vitrolite`)
+Source: https://tethon3d.com/product/vitrolite/
+- Price USD/L: None → 895
+- Notes: 'Official Tethon 3D Vitrolite product page. Shrinkage is published as approximately 11% in X, Y, and Z after kiln firing. No USD per litre price is on the page.' → 'Official Tethon 3D Vitrolite product page. Shrinkage is published as approximately 11% in X, Y, and Z after kiln firing. No USD per litre price is on the page. The official shop lists this 1 L bottle at $895.'
+- Property count: 1 → 2
+
