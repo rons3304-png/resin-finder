@@ -1195,3 +1195,32 @@ Second pass, 2026-12-07. New rows only. No existing value was overwritten. Range
   - data_confidence: (new row) datasheet
   - notes: (new row) Typical values from the Forward AM properties overview. Post-cure schedule is not printed in that table. Ranges were not stored. SLA column, 355 nm. Shore D 80 and HDT 51 °C are the single figures. Left null as ranges: modulus 2250–2550 MPa, tensile strength 46–51 MPa, elongation 5–15%, flexural modulus 2200–2450 MPa, flexural strength 85–90 MPa.
   - category_group: (new row) Engineering
+
+Third pass, 2026-12-07. One new row. No existing value was overwritten.
+
+- **B9Creations — HD Clear** (added). Source: https://www.b9c.com/hubfs/Material%20Data%20Sheets/B9Creations%20HD%20Clear%20Material%20Properties.pdf
+  - name: (new row) HD Clear
+  - manufacturer: (new row) B9Creations
+  - family: (new row) B9 Core Series
+  - category: (new row) Clear / Optical
+  - special_properties: (new row) ["Transparent","High-precision","High-resolution"]
+  - applications: (new row) ["Visual prototypes","Functional prototypes","Microfluidics"]
+  - technologies: (new row) ["DLP"]
+  - wavelength_nm: (new row) [385]
+  - material_system: (new row) Validated + Open
+  - validated_printers: (new row) ["B9Creations B9 Core 5 Series XL","B9Creations B9 Elite Micro"]
+  - status: (new row) Active
+  - colors: (new row) ["Clear"]
+  - transparency: (new row) Translucent
+  - tensile_strength_mpa: (new row) 30.1
+  - tensile_modulus_mpa: (new row) 1350
+  - elongation_at_break_pct: (new row) 5.18
+  - flexural_strength_mpa: (new row) 41.8
+  - flexural_modulus_mpa: (new row) 1430
+  - hdt_0_45_mpa_c: (new row) 50
+  - hdt_1_82_mpa_c: (new row) 41
+  - post_cure: (new row) 5 min cure. The property sheet says all results were from models cured for 5 minutes.
+  - datasheet_url: (new row) https://www.b9c.com/hubfs/Material%20Data%20Sheets/B9Creations%20HD%20Clear%20Material%20Properties.pdf
+  - data_confidence: (new row) datasheet
+  - notes: (new row) Property sheet prepared 2024-04-26. Tensile ASTM D638-22. Flexural ISO 178 (2019). HDT at 0.45 MPa is 50 °C (ISO 75, 2013). The 41 °C figure is HDT at 1.80 MPa (ISO 75, 2020) and is stored in the 1.82 MPa field. The materials page lists HD Clear on the 385 nm B9 Core Series XL vat. Parts can be polished or coated to look transparent.
+  - category_group: (new row) Prototyping
