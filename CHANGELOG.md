@@ -774,3 +774,249 @@ Source: https://blog.prusa3d.com/how-and-what-to-print-with-prusament-resin-flex
 - Notes: '80 Shore A flexible resin that washes in IPA without special handling; Anatomic Red and Gingiva Mask colours target medical and dental soft-tissue models. Tensile strength (9 MPa after 60 min cure) from the TDS; elongation not captured.' → 'Official Prusa blog article for Prusament Resin Flex80. Mechanical figures are after 60 min curing in the CW1S: tensile modulus 17 MPa, tensile strength 9 MPa, elongation 60%, measured on 1 mm specimens at 50 mm/min. Shore hardness is published only as 70–80A and is not stored. No USD per litre price is on the page.'
 - Data confidence: 'approximate' → 'datasheet'
 
+### Liqcreate official product pages
+
+#### Figure 4 High Temp 150C FR Black (`3d-systems-figure-4-high-temp-150c-fr-black`)
+Source: https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-figure-4-high-temp-150c-fr-black-datasheet-usa4-2025-04-04-web.pdf
+- Tensile strength: 51 → 58
+- Tensile modulus: None → 2600
+- Elongation at break: 5 → 4
+- Flexural strength: None → 100
+- Notched Izod: None → 10
+- Shore D: None → 85
+- HDT 0.45 MPa: 150 → None
+- HDT 1.8/1.82 MPa: None → 89
+- Viscosity: None → 1700
+- Density: None → 1.29
+- Water absorption: None → 0.26
+- Post-cure: 'UV post-cure in LC-3DPrint Box per material IFU (some grades add a thermal stage)' → 'UV cure 90 minutes in LC-3DPrint Box or Figure 4 UV Cure Unit 350'
+- Datasheet URL: 'https://www.3dsystems.com/materials/figure-4-high-temp-150c-fr-black' → 'https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-figure-4-high-temp-150c-fr-black-datasheet-usa4-2025-04-04-web.pdf'
+- Notes: 'Halogen-free flame-retardant black, UL94 V-0 at 2 and 3 mm, passes FAR 25.853/23.853. HDT given as >150 °C and flexural modulus 2900 MPa on the page; tensile/elongation recalled.' → 'Official Figure 4 High Temp 150C FR Black datasheet, ASTM column, UV cure 90 minutes. HDT at 0.455 MPa is published only as >150°C, so it is not stored. HDT at 1.82 MPa is 89°C (ISO column 104°C). ISO 527 ultimate tensile is 43 MPa; the stored tensile is ASTM D638 58 MPa. No USD per litre price is on the datasheet.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 11
+
+#### Figure 4 PRO-BLK 10 (`3d-systems-figure-4-pro-blk-10`)
+Source: https://www.3dsystems.com/sites/default/files/2020-03/3d-systems-figure-4-PRO-BLK-10-datasheet-usen-2020-03-13-web.pdf
+- Tensile modulus: 2300 → 2320
+- Flexural strength: None → 92
+- Flexural modulus: 2600 → 2290
+- Notched Izod: 23 → 24
+- Shore D: None → 79
+- HDT 1.8/1.82 MPa: None → 56
+- Viscosity: None → 293
+- Density: None → 1.16
+- Water absorption: None → 1.16
+- Post-cure: 'UV post-cure in LC-3DPrint Box per material IFU (some grades add a thermal stage)' → 'UV cure 90 minutes in LC-3DPrint Box or Figure 4 UV Cure Unit 350'
+- Datasheet URL: 'https://www.3dsystems.com/materials/figure-4-pro-blk-10' → 'https://www.3dsystems.com/sites/default/files/2020-03/3d-systems-figure-4-PRO-BLK-10-datasheet-usen-2020-03-13-web.pdf'
+- Notes: 'Flagship production-grade rigid black plastic (up to 62 mm/h at 50 µm). HDT 70 °C and 12 % elongation confirmed; other values recalled from the TDS.' → 'Official Figure 4 PRO-BLK 10 datasheet, ASTM column. UV cure 90 minutes; the sheet says no secondary thermal cure is required. ISO 527 ultimate tensile is 58 MPa and ISO flexural modulus is 2783 MPa; stored values are ASTM. No USD per litre price is on the datasheet.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 12
+
+#### Figure 4 Tough 60C White (`3d-systems-figure-4-tough-60c-white`)
+Source: https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-figure-4-tough-60c-white-datasheet-usa4-2025-04-04-web.pdf
+- Tensile strength: 46 → 35
+- Flexural strength: None → 52
+- Flexural modulus: None → 1500
+- Shore D: None → 79
+- HDT 1.8/1.82 MPa: None → 48
+- Viscosity: None → 1800
+- Density: None → 1.23
+- Water absorption: None → 0.61
+- Post-cure: 'UV post-cure in LC-3DPrint Box per material IFU (some grades add a thermal stage)' → 'Figure 4 UV Cure Unit 350 for 90 minutes'
+- Datasheet URL: 'https://www.3dsystems.com/materials/figure-4-tough-60c-white' → 'https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-figure-4-tough-60c-white-datasheet-usa4-2025-04-04-web.pdf'
+- Notes: 'Production-grade tough white plastic. Modulus, elongation, Izod and HDT read from the product page; tensile strength recalled from the TDS.' → "Official Figure 4 Tough 60C White datasheet, ASTM column. Figure 4 UV Cure Unit 350 for 90 minutes; no secondary thermal cure. Elongation at yield is 7.1%. ISO 180-A notched impact is 3.1 kJ/m² and is not the stored Izod. Tg 50°C by DMA E''. No USD per litre price is on the datasheet."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 12
+
+#### Figure 4 TOUGH-GRY 10 (`3d-systems-figure-4-tough-gry-10`)
+Source: https://www.3dsystems.com/sites/default/files/2018-07/3d-systems-figure-4-tough-gry-10-datasheet-usen-2018-07-26-print.pdf
+- Tensile strength: 44 → 50
+- Tensile modulus: 1800 → 2180
+- Flexural strength: None → 75
+- Flexural modulus: None → 2070
+- Notched Izod: 25 → 29
+- Shore D: None → 81
+- HDT 0.45 MPa: 60 → 59
+- HDT 1.8/1.82 MPa: None → 51
+- Tg: None → 58
+- Viscosity: None → 490
+- Density: None → 1.11
+- Water absorption: None → 0.34
+- Post-cure: 'UV post-cure in LC-3DPrint Box per material IFU (some grades add a thermal stage)' → 'Post-cured material table; cure time is not printed on this 2018 sheet'
+- Datasheet URL: 'https://www.3dsystems.com/materials/figure-4-tough-gry-10' → 'https://www.3dsystems.com/sites/default/files/2018-07/3d-systems-figure-4-tough-gry-10-datasheet-usen-2018-07-26-print.pdf'
+- Notes: 'Fast (up to 100 mm/h) tough grey prototyping plastic. Only the 25 % elongation was confirmed on the product page; other values recalled and rounded.' → 'Official 2018 Figure 4 TOUGH-GRY 10 datasheet, post-cured ASTM table. The sheet does not print a cure time. Unnotched Izod is 598 J/m. Liquid density is 1.04 g/cm³; stored density is the solid value 1.11 g/cm³. No USD per litre price is on the datasheet.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 13
+
+#### Figure 4 TOUGH-GRY 15 (`3d-systems-figure-4-tough-gry-15`)
+Source: https://www.3dsystems.com/sites/default/files/2018-07/3d-systems-figure-4-tough-gry-15-datasheet-usen-2018-07-26-print.pdf
+- Tensile strength: 42 → 48
+- Tensile modulus: 1500 → 2120
+- Flexural strength: None → 73
+- Flexural modulus: None → 1960
+- Notched Izod: 28 → 32
+- Shore D: None → 82
+- HDT 0.45 MPa: 57 → 59
+- HDT 1.8/1.82 MPa: None → 51
+- Tg: None → 55
+- Viscosity: None → 780
+- Density: None → 1.12
+- Water absorption: None → 0.37
+- Post-cure: 'UV post-cure in LC-3DPrint Box per material IFU (some grades add a thermal stage)' → 'Post-cured material table; cure time is not printed on this 2018 sheet'
+- Datasheet URL: 'https://www.3dsystems.com/materials/figure-4-tough-gry-15' → 'https://www.3dsystems.com/sites/default/files/2018-07/3d-systems-figure-4-tough-gry-15-datasheet-usen-2018-07-26-print.pdf'
+- Notes: 'Higher-elongation sibling of TOUGH-GRY 10 for durable, accurate components. 35 % elongation confirmed; remaining values recalled.' → 'Official 2018 Figure 4 TOUGH-GRY 15 datasheet, post-cured ASTM table. The sheet does not print a cure time. Unnotched Izod is 599 J/m. Liquid density is 1.04 g/cm³; stored density is the solid value 1.12 g/cm³. No USD per litre price is on the datasheet.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 13
+
+#### 3D 3820 Ultra Clear (`loctite-3d-3820`)
+Source: https://loctiteam.com/wp-content/uploads/2020/03/3D-3820-EN.pdf
+- Tensile strength: 50 → None
+- Tensile modulus: 2200 → None
+- Elongation at break: 10 → None
+- Shore D: None → 60
+- HDT 0.45 MPa: 55 → None
+- Density: None → 1.1
+- Shrinkage: None → 2.6
+- Shelf life: 12 → None
+- Post-cure: 'Wash in IPA or Loctite Cleaner, 60 min rest, then UV post-cure (e.g. Loctite CL36 405 nm, 30 min)' → '100 seconds per side at 100% intensity in a Loctite CL36 cure chamber'
+- Datasheet URL: 'https://www.loctiteam.com/data-sheets/' → 'https://loctiteam.com/wp-content/uploads/2020/03/3D-3820-EN.pdf'
+- Notes: "Rigid ultra-clear prototyping resin with low warpage and high accuracy; not in Henkel's 2023 portfolio overview. Mechanical values are class-typical estimates — verify against the TDS before use." → 'Official Loctite 3D 3820 TDS, February 2020, post-processed column (100 seconds per side at 100% in a Loctite CL36). Tensile strength 18–28 MPa, tensile modulus 520–840 MPa, elongation 26–46%, and notched Izod 31–37 J/m are ranges and are not stored. As-printed tensile is 17–19 MPa. Volume shrinkage is 7.5%; linear shrinkage 2.6% is stored. Viscosity is 600–1400 mPa·s at 25°C. No HDT and no USD per litre price are on this TDS.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 3
+
+#### Resin Model (`prusa-prusament-resin-model`)
+Source: https://prusament.com/wp-content/uploads/2023/03/Prusament_Resin_Model_TDS_EN.pdf
+- Tensile strength: 50 → 59.4
+- Tensile modulus: 1900 → 2300
+- Elongation at break: 5 → 3.7
+- Flexural strength: 70 → 51.3
+- Flexural modulus: 1900 → 1600
+- Shore D: 83 → 89
+- HDT 0.45 MPa: 55 → None
+- Viscosity: 160 → None
+- Price USD/L: 69 → None
+- Post-cure: '3 min in CW1S after 5 min IPA wash' → 'Optimal cure on the sheet is 10 min; stored mechanicals are the published Cured XY/YZ 60 min column (minimal cure is 3 min)'
+- Datasheet URL: 'https://prusament.com/resin-material/prusament-resin-model/' → 'https://prusament.com/wp-content/uploads/2023/03/Prusament_Resin_Model_TDS_EN.pdf'
+- Notes: 'Stiff, low-shrinkage general purpose resin with 2 s layer exposures on SL1S; Solid Grey is the model resin bundled with the Prusa Medical One for orthodontic models. Cured parts are non-cytotoxic and non-irritant. Numbers are class-typical estimates recalled from the 2021 TDS; verify.' → "Official Prusament Resin Model TDS (23 Mar 2023). The sheet's optimal cure time is 10 minutes, and the mechanical table prints 3 min (minimal) and 60 min columns. Stored tensile, elongation, modulus, and Shore D are Cured XY at 60 min. Flexural strength and modulus are published only for YZ at 60 min. The 3 min XY column is tensile 26.1 MPa, elongation 7.3%, modulus 1.0 GPa, Shore D 84.5. Viscosity is 200–350 mPa·s at 20°C. Impact is Charpy (kJ/m²), not notched Izod. No USD per litre price and no HDT are on the TDS."
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 9 → 6
+
+#### Figure 4 JCAST-GRN 10 (`3d-systems-figure-4-jcast-grn-10`)
+Source: https://www.3dsystems.com/sites/default/files/2022-02/3d-systems-figure-4-materials-guide-usen-2021-11-10-web.pdf
+- Shore D: 80 → None
+- Datasheet URL: 'https://www.3dsystems.com/materials/figure-4-jcast-grn-10' → 'https://www.3dsystems.com/sites/default/files/2022-02/3d-systems-figure-4-materials-guide-usen-2021-11-10-web.pdf'
+- Notes: 'Jewelry casting pattern resin for Figure 4 Jewelry, formulated for clean burnout with gypsum investments. Shore D is a class-typical estimate; TDS not read.' → 'Official November 2021 Figure 4 materials guide names JCAST-GRN 10 and gives no Shore or other mechanical number. The product URL redirects to the materials index. The previous Shore D 80 was a class-typical estimate and is removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 1 → 0
+
+#### Resin BioBased60 (`prusa-prusament-resin-biobased60`)
+Source: https://prusament.com/resin-material/prusament-resin-biobased/
+- Tensile strength: 29.7 → None
+- Price USD/L: 72 → None
+- Notes: '60 % bio-based (soy-derived) general purpose resin with low odour and a mildly ductile cured part. Cured XY tensile strength 29.7 MPa from the TDS; other values not captured.' → 'Official Prusament Resin BioBased product page. It states that 60% of the composition is plant-derived and lists low temperature resistance of 50°C, which is not a tensile result. No mechanical table and no USD price. The previous tensile strength and price are removed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 0
+
+#### INFINAM FR 4100 L (`evonik-infinam-fr-4100-l`)
+Source: https://www.evonik.com/en/news/press-releases/2024/02/evonik-s-new-infinam--fr-4100l-3d-printing-resin-designed-for-ma.html
+- Tensile modulus: 1900 → None
+- Elongation at break: 20 → None
+- Flexural strength: 61 → None
+- Flexural modulus: 1800 → None
+- Shore D: 84 → None
+- Datasheet URL: 'https://production-to-go.com/en/manufacturers/evonik/infinam-photopolymers/infinam-fr-4100-l' → 'https://www.evonik.com/en/news/press-releases/2024/02/evonik-s-new-infinam--fr-4100l-3d-printing-resin-designed-for-ma.html'
+- Notes: 'Flame-retardant DLP resin with unusually high elongation (20 %) for an FR grade; UL 94 V-0 at 3 mm, tested for smoke and toxicity. Flexural strength is stress at 5 % strain.' → 'Official Evonik press release for INFINAM FR 4100 L. It states UL 94 V-0 at 3 mm and high elongation without a number. No TDS PDF was found on evonik.com. The previous mechanical estimates are removed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### Origin DM200 (`stratasys-origin-dm200`)
+Source: https://www.stratasys.com/contentassets/1d851a4353294758981b36e68b2690fb/br_p3_origin-one-dental_0123a.pdf?v=48d86e
+- Datasheet URL: 'https://www.goengineer.com/3d-printing/stratasys-materials/origin-dm200' → 'https://www.stratasys.com/contentassets/1d851a4353294758981b36e68b2690fb/br_p3_origin-one-dental_0123a.pdf?v=48d86e'
+- Notes: 'Faster successor to DM100 for high-throughput dental labs (up to 33 % shorter print times); no public TDS values found, so numeric fields are left empty.' → 'Official Stratasys Origin One Dental brochure. It describes Origin DM200 as a low-viscosity beige material for models, trays, surgical guides, and try-ins, supplied as 2 × 1 kg, and prints no mechanical table.'
+- Data confidence: 'estimated' → 'datasheet'
+
+#### INFINAM TI 3100 L (`evonik-infinam-ti-3100-l`)
+Source: https://publications.evonik.com/de/presse/pressemitteilungen/products/neue-produktlinie-photopolymere-fuer-3d-druck-157118.html
+- Notched Izod: 30 → None
+- Datasheet URL: 'https://manufactur3dmag.com/evonik-unveils-two-new-photopolymer-resins-for-industrial-3d-printing-applications/' → 'https://publications.evonik.com/de/presse/pressemitteilungen/products/neue-produktlinie-photopolymere-fuer-3d-druck-157118.html'
+- Notes: "Evonik's first INFINAM toughness resin (TCT Asia 2021) withstanding strong impact and permanent pressing; superseded by TI 5400 L and RG 7100 L in current literature. Only launch figures (120 % elongation, ~30 J/m) available." → 'Official Evonik press release (German). Printed parts of INFINAM TI 3100 L are given 120% elongation at break. Impact is printed as 30 J/m³, which is not notched Izod in J/m, so that cell is empty. The 89 MPa, 145 MPa, and 120°C figures in the same release are for INFINAM ST 6100 L, not this resin. No cure schedule and no USD per litre price.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 1
+
+#### P3 Stretch IND475 (`stratasys-p3-stretch-ind475`)
+Source: https://www.stratasys.com/contentassets/ca51eee92cfe47448c68c3cb23cda0ae/mds_p3_p3stretchind475_0325a.pdf?v=4a528b
+- Tensile strength: 3.2 → 2.4
+- Elongation at break: 140 → 122
+- Tear strength: None → 7.5
+- Density: None → 1.04
+- Water absorption: None → 3.2
+- Post-cure: 'Wash in IPA, then UV post-cure in Stratasys/Origin cure unit per material processing guide' → 'Post processed; the sheet says P3 Stretch IND475 requires post curing in water'
+- Datasheet URL: 'https://www.goengineer.com/3d-printing/stratasys-materials/p3-stretch-ind475' → 'https://www.stratasys.com/contentassets/ca51eee92cfe47448c68c3cb23cda0ae/mds_p3_p3stretchind475_0325a.pdf?v=4a528b'
+- Notes: "Stratasys branding of Henkel LOCTITE 3D IND475 A60 for Origin printers. Values taken from the Henkel overview (Black); Stratasys' page quotes 49 A and 77 % energy return." → 'Official Stratasys P3 Stretch IND475 material data sheet, 28 Mar 2025, post-processed ASTM column. Stored centrals are the printed means; the sheet also prints a spread (tensile 2.4 ± 0.6 MPa, elongation 122 ± 11%, tear 7.5 + 1.2 kN/m). ASTM D412 post-processed stress at break is 3.2 MPa and strain at break is 140.5%, which are a different method and are not stored. A summary graphic on the sheet shows tear 8 kN/m and strain 140%. Viscosity is 1000–1800 mPa·s. 72 h water absorption is 5.4%. Liquid density is 1.01 g/cm³; stored density is the cured solid 1.04 g/cm³. No USD per litre price.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 7
+
+#### TrueSilX50 (`axtra3d-truesilx50`)
+Source: https://axtra3d.com/wp-content/uploads/2025/05/AX.WP-00224_Silicone_EN_v1.1_H.pdf
+- Tensile strength: None → 6.3
+- Tensile modulus: None → 0.74
+- Datasheet URL: 'https://axtra3d.com/axtra3d-announces-general-availability-of-finalized-true-silicone-solution/' → 'https://axtra3d.com/wp-content/uploads/2025/05/AX.WP-00224_Silicone_EN_v1.1_H.pdf'
+- Notes: 'Pure photo-curable silicone (Spectroplast chemistry) sold by Axtra3D exclusively for the Lumia X1 Hybrid PhotoSynthesis (laser + DLP) platform: Shore 48A, 330 % elongation, 22 N/mm tear, 55 % rebound resilience; moulded-silicone-like biocompatibility claimed. Values from launch material, not a full TDS.' → "Official Axtra3D TrueSil-X50 white paper key-features block. Shore 48A, elongation 330%, tensile strength 6.3 MPa, Young's modulus 0.74 MPa, tear strength 22 N/mm (stored as 22 kN/m), rebound resilience 55%. No cure schedule and no USD per litre price are printed. A launch post on the same domain prints tear as 22 N/m; the white paper prints 22 N/mm."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 5
+
+#### COR Black (`polyspectra-cor-black`)
+Source: https://docs.polyspectra.com/material-properties/cor-black/
+- Tensile strength: 69 → 70
+- Tensile modulus: 2400 → 2600
+- Elongation at break: 20 → None
+- Flexural strength: None → 51
+- Flexural modulus: None → 1900
+- Shore D: None → 84
+- HDT 0.45 MPa: 139 → 138
+- HDT 1.8/1.82 MPa: None → 129
+- Tg: 164 → 151
+- Datasheet URL: 'https://docs.polyspectra.com/material-properties/cor-alpha/' → 'https://docs.polyspectra.com/material-properties/cor-black/'
+- Notes: 'Black-pigmented COR resin formulated for 405 nm DLP/LCD printers; mechanicals assumed equal to COR Alpha pending a dedicated TDS.' → 'Official polySpectra COR Black properties page. Stored figures are the printed central values (for example tensile strength 70 ± 1 MPa). Elongation is published only as >7% and is not stored. Un-notched Izod is >800 J/m. Tg by the loss-modulus peak is 150°C; stored Tg is the DSC value 151°C. No cure schedule and no USD per litre price are on the table.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 9
+
+#### COR Bio (`polyspectra-cor-bio`)
+Source: https://polyspectra.com/blog/cor-bio-announcement/
+- Tensile strength: 69 → None
+- Tensile modulus: 2400 → None
+- Elongation at break: 20 → 100
+- Notched Izod: 34 → None
+- HDT 0.45 MPa: 139 → None
+- Tg: 164 → 135
+- Datasheet URL: 'https://docs.polyspectra.com/material-properties/cor-alpha/' → 'https://polyspectra.com/blog/cor-bio-announcement/'
+- Notes: 'Biocompatibility-tested grade of the COR Alpha cyclic-olefin chemistry for medical and life-science parts; mechanicals assumed equal to COR Alpha pending a dedicated TDS.' → 'Official polySpectra COR Bio announcement: 100% elongation at break and Tg 135°C. The docs.polyspectra.com property page did not return a table. Previously stored tensile, modulus, Izod, and HDT matched the old COR Black estimates and are removed. No cure schedule and no USD per litre price are in the announcement.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 2
+
+#### PP-Like Engineering Resin (`peopoly-pp-like-engineering-resin`)
+Source: https://peopoly.net/products/pp-like-engineering-resin-by-peopoly
+- Tensile strength: 25 → 32
+- Tensile modulus: 800 → 820
+- Elongation at break: 60 → 72
+- Shore D: 70 → 66
+- Viscosity: 600 → 470
+- Shrinkage: None → 1
+- Price USD/L: 80 → None
+- Notes: 'Polypropylene-like semi-flexible resin for living hinges and durable, bendable prototypes. Peopoly publishes limited numbers; class-typical values.' → 'Official Peopoly shop page for PP-Like Engineering Resin. Heat deflection temperature is printed as 60°C with no test load, so it is not stored as HDT at 0.45 or 1.82 MPa. The shop price is $42.50 (regular $85) per 1 kg, not USD per litre. No post-cure is printed.'
+- Data confidence: 'estimated' → 'datasheet'
+
+#### Figure 4 Rigid 140C Black (`3d-systems-figure-4-rigid-140c-black`)
+Source: https://www.3dsystems.com/press-releases/3d-systems-advances-production-applications-new-additive-manufacturing-solutions
+- Post-cure: 'UV post-cure in LC-3DPrint Box per material IFU (some grades add a thermal stage)' → 'Three-hour thermal post-cure at 135°C'
+- Datasheet URL: 'https://www.3dsystems.com/materials/figure-4-rigid-140c-black' → 'https://www.3dsystems.com/press-releases/3d-systems-advances-production-applications-new-additive-manufacturing-solutions'
+- Notes: 'Two-part epoxy/acrylate hybrid; rigid heat-resistant production plastic with long-term stability. HDT 124 °C at 1.82 MPa confirmed; other values recalled.' → '3D Systems press release confirms Figure 4 Rigid 140C Black HDT of 124°C at 1.82 MPa after a three-hour thermal post-cure at 135°C. The product page returns 404 and the datasheet PDF was not retrieved, so tensile strength, modulus, elongation, and HDT at 0.45 MPa on this row are still unverified.'
+
+### Liqcreate official product pages
+
+#### Ultracur3D RG 35 (`basf-ultracur3d-rg-35`)
+Source: https://forward-am.com/wp-content/uploads/2021/02/TDS_Ultracur3D_RG-35_V4.2.pdf
+- Water absorption: None → 0.33
+- Notes: 'Official Forward AM Ultracur3D RG 35 TDS V4.2. Notched Izod stored is the 23°C value (11 J/m at -30°C is also printed). Viscosity stored is at 30°C (150 mPa·s at 50°C is also printed). Density is the liquid resin value; printed-part density is 1.2 g/cm³. No USD per litre price is on the TDS.' → 'Official Forward AM Ultracur3D RG 35 TDS V4.2. Notched Izod stored is the 23°C value (11 J/m at -30°C is also printed). Viscosity stored is at 30°C (150 mPa·s at 50°C is also printed). Density is the liquid resin value; printed-part density is 1.2 g/cm³. No USD per litre price is on the TDS. Short-term water absorption is 0.33% (ASTM D570).'
+- Property count: 11 → 12
+
