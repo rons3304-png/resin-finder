@@ -184,3 +184,328 @@ Source: https://www.liqcreate.com/liqcreate-introduces-liqcreate-tray-a-ce-class
 - Data confidence: 'approximate' → 'datasheet'
 - Property count: 10 → 8
 
+### Liqcreate official product pages
+
+#### Castable LCD Series - Castable Wax (`formfutura-castable-lcd-castable-wax`)
+Source: https://www.formfutura.com/web/content/272027?download=true
+- Tensile strength: 10 → None
+- Elongation at break: 8 → None
+- Flexural strength: None → 33
+- Flexural modulus: None → 1100
+- Viscosity: None → 700
+- Density: None → 1.18
+- Water absorption: None → 0.28
+- Price USD/L: 140 → None
+- Datasheet URL: 'https://www.formfutura.com/castable-lcd-resin-castable-wax' → 'https://www.formfutura.com/web/content/272027?download=true'
+- Notes: 'Wax-based direct-casting resin with ash-free burnout for jewelry and dental patterns; listed as not available for sale at compilation time. Mechanical values are class-typical estimates.' → 'Official FormFutura Castable LCD Resin TDS (15 Aug 2025). Flexural modulus is printed as 1.1 GPa; the method cell on that row says D2240. Shore hardness is printed as 77 with method D2240 but the A/D scale is not stated, so it is not stored. Tensile strength and elongation are not in this TDS. No USD per litre price is published.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 5
+
+#### Engineering LCD Series - Flex 63A (`formfutura-engineering-lcd-flex-63a`)
+Source: https://www.formfutura.com/web/content/256527?download=true
+- Tensile strength: None → 1.7
+- Elongation at break: 80 → None
+- Tear strength: None → 4.3
+- Density: None → 1.18
+- Water absorption: None → 1.6
+- Price USD/L: 140 → None
+- Post-cure: '20-30 min at 65 °C, 300-410 nm' → '30 min high-power LED post-cure'
+- Datasheet URL: 'https://www.formfutura.com/engineering-lcd-resin-flex-63a' → 'https://www.formfutura.com/web/content/256527?download=true'
+- Notes: "Very flexible, highly transparent 63 Shore A resin rated for heat resistance up to 120 °C; elongation quoted as 'up to 80 %'." → 'Official FormFutura Engineering LCD Flex 63A TDS. Post-cure: 30 min high-power LED. Elongation is published only as 50–80% and is not stored as a single number. Water figure is ASTM D570-98 (labeled water sorption). No USD per litre price is published.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 5
+
+#### Engineering LCD Series - Impact 71D (`formfutura-engineering-lcd-impact-71d`)
+Source: https://www.formfutura.com/web/content/256531?download=true
+- Tensile strength: 35 → 41.5
+- Tensile modulus: None → 1300
+- Elongation at break: 25 → 19
+- HDT 0.45 MPa: None → 42
+- Density: None → 1.18
+- Price USD/L: 100 → None
+- Post-cure: '20-30 min at 65 °C, 300-410 nm' → '30 min post-cure with 200 W 405 nm UV LED, then 72 h at 23°C'
+- Datasheet URL: 'https://www.formfutura.com/engineering-lcd-resin-impact-71d' → 'https://www.formfutura.com/web/content/256531?download=true'
+- Notes: 'Machinable ABS-like clear resin with improved impact strength for snap-fits and short-run parts; 71 Shore D from the product page, tensile and elongation are estimates.' → 'Official FormFutura Engineering LCD Impact 71D TDS. Specimens printed on a Phrozen Sonic Mini 4K and post-cured 30 min with a 200 W 405 nm UV LED, then conditioned 72 h at 23°C. Charpy impact 51.3 kJ/m² is a different test from notched Izod and is not stored. No USD per litre price is published.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 6
+
+#### Engineering LCD Series - Strong (`formfutura-engineering-lcd-strong`)
+Source: https://www.formfutura.com/web/content/256533?download=true
+- Tensile strength: 60 → 72
+- Elongation at break: None → 6
+- Flexural strength: 120 → None
+- Notched Izod: None → 18
+- Shore D: 84 → 86
+- Viscosity: None → 500
+- Density: None → 1.18
+- Water absorption: None → 0.4
+- Price USD/L: 140 → None
+- Post-cure: '20-30 min at 65 °C, 300-410 nm' → 'UV cured 30 minutes via high-power LED'
+- Datasheet URL: 'https://www.formfutura.com/engineering-lcd-resin-strong' → 'https://www.formfutura.com/web/content/256533?download=true'
+- Notes: 'Black resin balancing high flexural strength (up to 120 MPa per Formfutura) with high tensile strength; tensile and hardness are class-typical estimates.' → 'Official FormFutura Engineering LCD Strong TDS. Post-cure: 30 min high-power LED. Tensile modulus 1.5–2.5 GPa, flexural strength 110–120 MPa and flexural modulus 2.5–3.0 GPa are ranges and are not stored. The flexural-modulus method cell says D2240. Tg is printed as ~113°C and is not stored. Liquid density is printed as 1.18 g/cm². Water figure is ASTM D570-98 (labeled water sorption). No USD per litre price is published.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 7
+
+#### Engineering LCD Series - Tough (`formfutura-engineering-lcd-tough`)
+Source: https://www.formfutura.com/web/content/256535?download=true
+- Tensile strength: 40 → 28
+- Tensile modulus: None → 1000
+- Elongation at break: 25 → None
+- Notched Izod: None → 43
+- Shore D: 78 → 69
+- HDT 0.45 MPa: None → 48.6
+- Viscosity: None → 800
+- Density: None → 1.18
+- Water absorption: None → 0.6
+- Price USD/L: 140 → None
+- Post-cure: '20-30 min at 65 °C, 300-410 nm' → 'UV cured 30 minutes via high-power LED'
+- Datasheet URL: 'https://formfutura.com/product/engineering-lcd-series-tough-resin/' → 'https://www.formfutura.com/web/content/256535?download=true'
+- Notes: 'Extremely impact-resistant resin combining toughness with scratch resistance; listed as not available for sale at compilation time. Values are class-typical estimates pending the TDS.' → 'Official FormFutura Engineering LCD Tough TDS. Post-cure: 30 min high-power LED. Elongation is published only as 15–25% and is not stored. The TDS says the resin is technically stable for at least 18 months; that minimum is not stored as a shelf-life figure. Liquid density is printed as 1.18 g/cm². Water figure is ASTM D570-98 (labeled water sorption). No USD per litre price is published.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 8
+
+#### Engineering LCD Series - Ultimate 2TW (`formfutura-engineering-lcd-ultimate-2tw`)
+Source: https://www.formfutura.com/web/content/256537?download=true
+- Tensile strength: 30 → 51
+- Tensile modulus: 1200 → 1700
+- Elongation at break: 40 → 90
+- Shore A: None → 80
+- Tg: None → 109
+- Density: None → 1.18
+- Price USD/L: 115 → None
+- Post-cure: '20-30 min at 65 °C, 300-410 nm' → '30 min post-cure with 200 W 405 nm UV LED, then 72 h at 23°C'
+- Datasheet URL: 'https://www.formfutura.com/engineering-lcd-resin-ultimate-2tw' → 'https://www.formfutura.com/web/content/256537?download=true'
+- Notes: "'2TW' = Tough, Temperature resistant, Weather resistant: PP-like modulus with shape-memory recovery above 70 °C. Numbers are class-typical estimates pending the TDS." → 'Official FormFutura Engineering LCD Ultimate 2TW TDS. Specimens printed in ZXY orientation on an Elegoo Mars 2 Pro and post-cured 30 min with a 200 W 405 nm UV LED, then conditioned 72 h at 23°C. No USD per litre price is published.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 6
+
+#### Economy LCD Resin (`formfutura-economy-lcd`)
+Source: https://www.formfutura.com/economy-lcd-resin
+- Tensile strength: 40 → None
+- Elongation at break: 8 → None
+- Shore D: 80 → None
+- Price USD/L: 32 → None
+- Post-cure: '20-30 min at 65 °C, 300-410 nm' → '30 min with 200 W 405 nm UV LED, conditioned 72 h at 23°C; a later note also says 20–30 min at 65°C'
+- Notes: 'Budget matte general purpose resin for beginners (about EUR 25 per kg). Formfutura publishes no property table on the product page; values are class-typical estimates.' → "Official FormFutura Economy LCD Resin product page. The 'physical properties after post curing' section states a specimen cure (30 min, 200 W, 405 nm, then 72 h at 23°C) but does not print tensile, elongation or Shore numbers; the only download on the page is a safety data sheet. Previously stored class-typical figures were removed. Shop price shown is EUR 24.75 per kg, not USD per litre."
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+### Liqcreate official product pages
+
+#### Ultracur3D RG 35 (`basf-ultracur3d-rg-35`)
+Source: https://forward-am.com/wp-content/uploads/2021/02/TDS_Ultracur3D_RG-35_V4.2.pdf
+- Flexural strength: None → 110
+- Flexural modulus: None → 2400
+- Notched Izod: None → 23
+- HDT 1.8/1.82 MPa: None → 64
+- Viscosity: None → 600
+- Density: None → 1.12
+- Datasheet URL: 'https://forward-am.com/material-portfolio/ultracur3d-photopolymers/rigid-line/ultracur3d-rg-35/' → 'https://forward-am.com/wp-content/uploads/2021/02/TDS_Ultracur3D_RG-35_V4.2.pdf'
+- Notes: 'Medium-viscosity, highly reactive rigid urethane photopolymer with low water uptake; RG 35 B is the black grade. Elongation is an approximate recalled TDS value; other figures from the product page.' → 'Official Forward AM Ultracur3D RG 35 TDS V4.2. Notched Izod stored is the 23°C value (11 J/m at -30°C is also printed). Viscosity stored is at 30°C (150 mPa·s at 50°C is also printed). Density is the liquid resin value; printed-part density is 1.2 g/cm³. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 11
+
+#### Ultracur3D ST 45 B (`basf-ultracur3d-st-45-b`)
+Source: https://forward-am.com/wp-content/uploads/2021/02/TDS_Ultracur3D_ST-45-B_V5.3.pdf
+- Tensile strength: 60 → 53
+- Tensile modulus: 2300 → 2000
+- Elongation at break: 25 → 21
+- Flexural strength: None → 95
+- Flexural modulus: 2430 → 2100
+- Notched Izod: 20 → 30
+- HDT 0.45 MPa: 73 → 63
+- HDT 1.8/1.82 MPa: 61 → 52
+- Viscosity: 215 → 230
+- Density: None → 1.12
+- Datasheet URL: 'https://forward-am.com/material-portfolio/ultracur3d-photopolymers/tough-line/ultracur3d-st-45/' → 'https://forward-am.com/wp-content/uploads/2021/02/TDS_Ultracur3D_ST-45-B_V5.3.pdf'
+- Notes: 'Black pigmented grade of ST 45; Forward AM lists 60 MPa / 2300 MPa / 73 °C / 80 D headline values. Remaining figures carried over from the ST 45 TDS.' → 'Official Forward AM Ultracur3D ST 45 B TDS V5.3 (black). These are not the unpigmented ST 45 figures. Notched Izod stored is at 23°C (20 J/m at -30°C is also printed). Viscosity stored is at 30°C (80 mPa·s at 50°C). Density is the liquid value; printed-part density is 1.2 g/cm³. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 11
+
+#### Ultracur3D ST 45 M (`basf-ultracur3d-st-45-m`)
+Source: https://forward-am.com/wp-content/uploads/2021/02/TDS_Ultracur3D_ST-45-M_V4.3.pdf
+- Tensile strength: 60 → 58
+- Tensile modulus: 2000 → 2300
+- Elongation at break: 25 → 20
+- Flexural strength: None → 100
+- Flexural modulus: None → 2200
+- Notched Izod: 20 → 19
+- HDT 0.45 MPa: 61 → 67
+- HDT 1.8/1.82 MPa: None → 57
+- Viscosity: None → 230
+- Density: None → 1.12
+- Datasheet URL: 'https://www.goengineer.com/3d-printing/stratasys-materials/ultracur3d-st-45' → 'https://forward-am.com/wp-content/uploads/2021/02/TDS_Ultracur3D_ST-45-M_V4.3.pdf'
+- Notes: 'Medical-grade ST 45 variant tested to ISO 10993 (cytotoxicity, irritation, sensitization) and UL 94 HB; values from the Stratasys Origin listing of the biocompatible ST 45 grade.' → 'Official Forward AM Ultracur3D ST 45 M TDS V4.3 on forward-am.com, replacing the earlier reseller listing. Notched Izod is 19 J/m at both -30°C and 23°C. Viscosity stored is at 30°C (85 mPa·s at 50°C). Density is the liquid value; printed-part density is 1.2 g/cm³. No USD per litre price is on the TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 11
+
+#### eResin-Flex (`esun-eresin-flex`)
+Source: https://www.esunchina.net/uploads/eSUN_eResin-Flex-Resin_TDS_V4.0.pdf
+- Tensile strength: 7 → None
+- Elongation at break: 225 → None
+- Shore A: 75 → None
+- Viscosity: 1000 → None
+- Density: 1.035 → None
+- Price USD/L: 60 → None
+- Datasheet URL: 'https://www.esun3d.com/uploads/eSUN_eResin-Flex-Resin_TDS_V4.0.pdf' → 'https://www.esunchina.net/uploads/eSUN_eResin-Flex-Resin_TDS_V4.0.pdf'
+- Notes: 'Rubbery flex resin with quick rebound; TDS V4.0 ranges tensile 4-10 MPa, elongation 100-350 %, 60-90 Shore A, 600-1400 mPa.s, 1.02-1.05 g/cm3 (midpoints shown).' → "Official eSUN TDS on esunchina.net. Every mechanical and liquid property is published as a range, and this catalog has no min/max fields, so those values are not stored: Density 1.02-1.05 g/cm; Viscosity 600-1400 mPa; Hardness 60-90A Shore D; Tensile strength 4-10 MPa; Elongation 100-350 %. The flex TDS labels hardness '60-90A Shore D'. No USD per litre price is on the TDS."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### Hard-Tough Resin (`esun-hard-tough-resin`)
+Source: https://www.esunchina.net/uploads/eSUN_Hard-Tough-Resin_TDS_V4.0.pdf
+- Tensile strength: 45 → None
+- Elongation at break: 43.5 → None
+- Flexural strength: 52.5 → None
+- Notched Izod: 75 → None
+- Shore D: 78 → None
+- Viscosity: 250 → None
+- Density: 1.1 → None
+- Price USD/L: 35 → None
+- Datasheet URL: 'https://www.esun3d.com/uploads/eSUN_Hard-Tough-Resin_TDS_V4.0.pdf' → 'https://www.esunchina.net/uploads/eSUN_Hard-Tough-Resin_TDS_V4.0.pdf'
+- Notes: "eSun's ABS-like (TDS V4.0 ranges: tensile 30-60 MPa, elongation 35-52 %, flexural 30-75 MPa, impact 40-110 J/m, 75-81D, 200-300 mPa.s); midpoints shown." → "Official eSUN TDS on esunchina.net. Every mechanical and liquid property is published as a range, and this catalog has no min/max fields, so those values are not stored: Density 1.08-1.12 g/cm3; Viscosity 200-300 mPa; Hardness 75-81 Shore D; Tensile strength 30-60 MPa; Elongation 35-52 %; Flexural strength 30-75 MPa; Izod 40-110 J/m. The flex TDS labels hardness '60-90A Shore D'. No USD per litre price is on the TDS."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### ePlant PLA Bio-Based Resin (`esun-pla-bio-based-resin`)
+Source: https://www.esunchina.net/uploads/eSUN_eResin-PLA_TDS_V4.0.pdf
+- Tensile strength: 42.5 → None
+- Elongation at break: 35 → None
+- Shore D: 77.5 → None
+- Viscosity: 250 → None
+- Density: 1.1 → None
+- Price USD/L: 30 → None
+- Datasheet URL: 'https://www.esun3d.com/pla-resin-product/' → 'https://www.esunchina.net/uploads/eSUN_eResin-PLA_TDS_V4.0.pdf'
+- Notes: "Lactic-acid (corn) derived 'PLA resin'; eSun ranges tensile 35-50 MPa, elongation 20-50 %, 75-80D, 200-300 mPa.s. Not biodegradable once cured despite marketing." → "Official eSUN TDS on esunchina.net. Every mechanical and liquid property is published as a range, and this catalog has no min/max fields, so those values are not stored: Density 1.07-1.10 g/cm; Viscosity 100-270 mPa; Hardness 75-82 Shore D; Tensile strength 24-55 MPa; Elongation 24-37 %; Flexural strength 25-61 MPa; Izod 27-40 J/m. The flex TDS labels hardness '60-90A Shore D'. No USD per litre price is on the TDS."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### Standard Resin (`esun-standard-resin`)
+Source: https://www.esunchina.net/uploads/eSUN_Standard-Resin_TDS_V4.0.pdf
+- Tensile strength: 56.5 → None
+- Elongation at break: 31.5 → None
+- Flexural strength: 59 → None
+- Shore D: 81 → None
+- Viscosity: 185 → None
+- Density: 1.105 → None
+- Price USD/L: 25 → None
+- Datasheet URL: 'https://www.esun3d.com/standard-resin-product/' → 'https://www.esunchina.net/uploads/eSUN_Standard-Resin_TDS_V4.0.pdf'
+- Notes: 'eSun TDS ranges: tensile 46-67 MPa, elongation 28-35 %, flexural 46-72 MPa, 80-82D, 170-200 mPa.s, 1.08-1.13 g/cm3; midpoints shown. Sold for 395-405 nm.' → "Official eSUN TDS on esunchina.net. Every mechanical and liquid property is published as a range, and this catalog has no min/max fields, so those values are not stored: Density 1.08-1.13 g/cm; Viscosity 170-200 mPa; Hardness 78-82 Shore D; Tensile strength 46-67 MPa; Elongation 28-36 %; Flexural strength 46-72 MPa; Izod 14-42 J/m. The flex TDS labels hardness '60-90A Shore D'. No USD per litre price is on the TDS."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 0
+
+#### Water Washable Resin (`esun-water-washable-resin`)
+Source: https://www.esunchina.net/uploads/eSUN_Water-Washable-Resin_TDS_V4.0.pdf
+- Tensile strength: 32.5 → None
+- Elongation at break: 23.5 → None
+- Shore D: 78 → None
+- Viscosity: 145 → None
+- Density: 1.1 → None
+- Price USD/L: 28 → None
+- Datasheet URL: 'https://www.esun3d.com/water-washable-resin-product/' → 'https://www.esunchina.net/uploads/eSUN_Water-Washable-Resin_TDS_V4.0.pdf'
+- Notes: 'eSun TDS ranges: tensile 19-46 MPa, elongation 17-30 %, 74-82D, 110-180 mPa.s; midpoints shown.' → "Official eSUN TDS on esunchina.net. Every mechanical and liquid property is published as a range, and this catalog has no min/max fields, so those values are not stored: Density 1.10-1.14 g/cm; Viscosity 110-180 mPa; Hardness 74-82 Shore D; Tensile strength 19-46 MPa; Elongation 17-30 %; Flexural strength 15-50 MPa; Izod 37-97 J/m. The flex TDS labels hardness '60-90A Shore D'. No USD per litre price is on the TDS."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### Rock-Black Stiff Resin (`phrozen-rock-black-stiff`)
+Source: https://www.phrozen3d.com/uploads/Blogs/shopify/Rock-Black_Stiff_EN_20260610.pdf
+- Tensile strength: 45 → 46.3
+- Tensile modulus: 2500 → 3105
+- Elongation at break: 4 → 16.7
+- Flexural strength: None → 85.7
+- Flexural modulus: 2600 → 2498.7
+- Notched Izod: None → 40.9
+- Shore D: 86 → None
+- HDT 0.45 MPa: None → 56.1
+- Density: None → 1.1
+- Price USD/L: 55 → None
+- Datasheet URL: 'https://global.phrozen3d.com/collections/all' → 'https://www.phrozen3d.com/uploads/Blogs/shopify/Rock-Black_Stiff_EN_20260610.pdf'
+- Notes: 'Hard, stiff matte-black resin with low flex, marketed for rigid functional parts and precise fits. Brittle in thin sections. Class-typical values.' → 'Official Phrozen Rock-Black Stiff user guide, UV post-cured typical values. Shore D 75–80 and viscosity 100–150 cps are ranges and are not stored. No USD per litre price is on the guide.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 8
+
+#### Speed Resin (`phrozen-speed`)
+Source: https://phrozen3d.com/uploads/Blogs/shopify/Speed_Gray_EN_20260729.pdf
+- Tensile strength: 35 → 45.5
+- Tensile modulus: None → 3019.7
+- Elongation at break: 10 → 12.9
+- Notched Izod: None → 34.1
+- Shore D: 80 → None
+- HDT 0.45 MPa: None → 59.3
+- Viscosity: 150 → None
+- Density: None → 1.13
+- Price USD/L: 40 → None
+- Datasheet URL: 'https://global.phrozen3d.com/collections/all' → 'https://phrozen3d.com/uploads/Blogs/shopify/Speed_Gray_EN_20260729.pdf'
+- Notes: 'Fast-exposure resin launched with the first mono-LCD Sonic printers (sub-1 s layers). Largely superseded by Aqua 8K. Class-typical values.' → 'Official Phrozen Speed resin user guide, UV post-cured typical values. Shore D 75–80 and viscosity 165–250 cps are ranges and are not stored. No USD per litre price is on the guide.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 6
+
+#### TR250LV High Temp Resin (`phrozen-tr250lv-high-temp`)
+Source: https://phrozen3d.com/uploads/Blogs/shopify/TR250LV_EN_20251205.pdf
+- Tensile strength: 25 → 50.8
+- Tensile modulus: 900 → 2784.5
+- Elongation at break: 20 → 7.4
+- Notched Izod: None → 38.7
+- Shore D: 79 → None
+- HDT 0.45 MPa: 80 → 62.8
+- Viscosity: 230 → None
+- Density: None → 1.1
+- Price USD/L: 70 → None
+- Datasheet URL: 'https://global.phrozen3d.com/collections/all' → 'https://phrozen3d.com/uploads/Blogs/shopify/TR250LV_EN_20251205.pdf'
+- Notes: 'Low-viscosity heat-resistant resin rated by Phrozen for short-term service up to ~120 C; the 80 C figure is the TDS softening/HDT value. Impact given as 6.31 kJ/m2 (not Izod).' → 'Official Phrozen TR250LV user guide. Stored mechanical values are the UV post-cured column. The UV+thermal column (additional 2 h at 100°C in the table footnote; the post-cure section also mentions 30 min UV plus 1 h at 100°C) is tensile 66.2 MPa, modulus 3217 MPa, elongation 4.9%, Izod 23.5 J/m, HDT 80°C, flexural strength 105.3 MPa, flexural modulus 2886.6 MPa, 24 h water absorption 2.98%. Flexural values are printed only for the thermal column. The Shore D row repeats the HDT temperatures and does not give a hardness number, so Shore D is not stored. Viscosity is 200–250 cps. No USD per litre price is on the guide.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 6
+
+#### ABS-Like Resin (`phrozen-abs-like`)
+Source: https://phrozen3d.com/uploads/Blogs/shopify/ABS-like_Series_EN_user_guide.pdf
+- Tensile strength: 40 → None
+- Elongation at break: 15 → None
+- Flexural strength: 55 → None
+- Shore D: 80 → None
+- Viscosity: 300 → None
+- Density: None → 1.1
+- Price USD/L: 45 → None
+- Post-cure: '5 min, 405 nm UV' → 'UV post-cured (Phrozen user guide)'
+- Datasheet URL: 'https://global.phrozen3d.com/collections/all' → 'https://phrozen3d.com/uploads/Blogs/shopify/ABS-like_Series_EN_user_guide.pdf'
+- Notes: 'Entry-level tough resin positioned between Aqua and the Onyx engineering line. Class-typical values.' → 'Official Phrozen user guide, UV post-cured. Properties published only as ranges are not stored: 50 - 100 cps, 29.6 - 33.3 MPa, 1644.2 - 1742 MPa, 5.6 - 5.8 %, 42.3 - 46.5 J/m, 55 - 60 °C, 75 - 80D. No USD per litre price is on the guide.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 1
+
+#### Aqua-Gray 4K Resin (`phrozen-aqua-gray-4k`)
+Source: https://phrozen3d.com/uploads/Blogs/shopify/Aqua_4K_Series_EH_20260408.pdf
+- Tensile strength: 30 → None
+- Elongation at break: 12 → None
+- Shore D: 80 → None
+- Viscosity: 300 → None
+- Price USD/L: 35 → None
+- Post-cure: '3-5 min, 405 nm UV' → 'UV post-cured (Phrozen user guide)'
+- Datasheet URL: 'https://global.phrozen3d.com/collections/all' → 'https://phrozen3d.com/uploads/Blogs/shopify/Aqua_4K_Series_EH_20260408.pdf'
+- Notes: 'Earlier Aqua generation tuned for 4K mono LCDs; largely superseded by Aqua 8K but still sold. Class-typical values, verify before use.' → 'Official Phrozen user guide, UV post-cured. Properties published only as ranges are not stored: 230 - 330 cps, 1.1-1.11 g/cm³, 26 - 28 MPa, 1260 - 1520 MPa, 15.6 - 18.3 %, 47.9 - 49.4 J/m, 49 - 54 °C, 75 - 80D. No USD per litre price is on the guide.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### Aqua-Gray 8K Resin (`phrozen-aqua-gray-8k`)
+Source: https://phrozen3d.com/uploads/Blogs/shopify/Aqua_8K_Series_EH_20260408.pdf
+- Tensile strength: 28 → None
+- Elongation at break: 16 → None
+- Shore D: 78 → None
+- Price USD/L: 42 → None
+- Post-cure: '3-5 min, 405 nm UV (Phrozen Cure)' → 'UV post-cured (Phrozen user guide)'
+- Datasheet URL: 'https://global.phrozen3d.com/products/aqua-gray-8k-resin' → 'https://phrozen3d.com/uploads/Blogs/shopify/Aqua_8K_Series_EH_20260408.pdf'
+- Notes: "Phrozen's flagship detail resin for 8K-class LCDs. TDS gives ranges (tensile 21-35 MPa, elongation 12-20 %, 75-82 Shore D); midpoints shown." → 'Official Phrozen user guide, UV post-cured. Properties published only as ranges are not stored: 280 - 350 cps, 1.1-1.11 g/cm³, 35 - 46 MPa, 2433 - 2848 MPa, 4.8 - 7.6 %, 28 - 48 J/m, 60.3 - 62.7 °C, 80 - 86D. No USD per litre price is on the guide.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 0
+
+#### Water-Washable Resin (`phrozen-water-washable`)
+Source: https://www.phrozen3d.com/uploads/Blogs/shopify/Water-Washable_Series_EH_20251104.pdf
+- Tensile strength: 32 → None
+- Elongation at break: 8 → None
+- Shore D: 80 → None
+- Viscosity: 200 → None
+- Price USD/L: 38 → None
+- Post-cure: '3-5 min, 405 nm UV after drying' → 'UV post-cured (Phrozen user guide)'
+- Datasheet URL: 'https://global.phrozen3d.com/collections/all' → 'https://www.phrozen3d.com/uploads/Blogs/shopify/Water-Washable_Series_EH_20251104.pdf'
+- Notes: 'Rinses in tap water instead of IPA. Like most water-washables it is more brittle than Aqua and absorbs moisture; dry fully before curing.' → 'Official Phrozen user guide, UV post-cured. Properties published only as ranges are not stored: 70 - 145 cps, 1.1-1.11 g/cm³, 11 - 25.5 MPa, 486.2 - 1383 MPa, 3.5 - 8.3 %, 30.7 - 41 J/m, 48.9 - 53.2 °C, 72 - 75D. No USD per litre price is on the guide.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
