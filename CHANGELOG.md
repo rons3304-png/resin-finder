@@ -3131,3 +3131,308 @@ Source: https://tethon3d.com/product/vitrolite/
 - Notes: 'Official Tethon 3D Vitrolite product page. Shrinkage is published as approximately 11% in X, Y, and Z after kiln firing. No USD per litre price is on the page.' → 'Official Tethon 3D Vitrolite product page. Shrinkage is published as approximately 11% in X, Y, and Z after kiln firing. No USD per litre price is on the page. The official shop lists this 1 L bottle at $895.'
 - Property count: 1 → 2
 
+### Liqcreate official product pages
+
+#### 8K Standard Resin (`elegoo-8k-standard-resin`)
+Source: https://www.elegoo.com/products/elegoo-8k-standard-resin
+- Tensile strength: 39.1 → None
+- Elongation at break: 9.4 → None
+- Shore D: 83 → None
+- Viscosity: 400 → None
+- Price USD/L: 35 → None
+- Datasheet URL: 'https://us.elegoo.com/collections/resin' → 'https://www.elegoo.com/products/elegoo-8k-standard-resin'
+- Notes: 'Higher-pigment, lower-shrinkage standard tuned for 8K/12K pixel pitches; crisper detail but more brittle than Standard V2.0. TDS values +/-10 %.' → 'Official manufacturer source. Product page describes low shrinkage and low viscosity without absolute mechanical numbers. Price is per kilogram, not per litre. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### 8K Water-Washable Resin V2.0 (`elegoo-8k-water-washable-resin-v2`)
+Source: https://eu.elegoo.com/products/elegoo-8k-water-washable-resin-v2-0
+- Tensile strength: 32.1 → None
+- Elongation at break: 12.8 → None
+- Flexural strength: 63 → None
+- Shore D: 82 → None
+- Viscosity: 200 → None
+- Price USD/L: 38 → None
+- Datasheet URL: 'https://us.elegoo.com/products/elegoo-8k-water-washable-resin-v2-0' → 'https://eu.elegoo.com/products/elegoo-8k-water-washable-resin-v2-0'
+- Notes: 'Elegoo quotes 25 % higher tensile strength and elongation than the first 8K water-washable; TDS values carry +/-10 %.' → 'Official manufacturer source. EU product page describes low viscosity and water-washable cleanup without absolute mechanical numbers. Listed price is EUR, not USD per litre. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### ABS-Like Photopolymer Resin V3.0 (`elegoo-abs-like-resin-3-0`)
+Source: https://www.elegoo.com/products/elegoo-abs-like-resin-v-3-0
+- Tensile strength: 40 → None
+- Tensile modulus: 480 → None
+- Elongation at break: 24 → None
+- Flexural strength: 50 → None
+- Flexural modulus: 1200 → None
+- Shore D: 84 → None
+- Viscosity: 195 → None
+- Price USD/L: 35 → None
+- Datasheet URL: 'https://us.elegoo.com/products/elegoo-abs-like-resin-v-3-0' → 'https://www.elegoo.com/products/elegoo-abs-like-resin-v-3-0'
+- Notes: 'Most popular hobby ABS-like; 25-47 % lower viscosity than V1/V2. TDS values +/-10 %; impact given as 72.4 kJ/m2 (unnotched, not Izod).' → 'Official manufacturer source. Product page describes high strength, low shrinkage, and low viscosity without absolute mechanical numbers. Price is per kilogram. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### ABS-Like Resin 3.0+ (`elegoo-abs-like-resin-3-0-plus`)
+Source: https://www.elegoo.com/products/elegoo-abs-like-resin-v-3-0-plus
+- Tensile strength: 42 → None
+- Elongation at break: 22 → None
+- Flexural strength: 55 → None
+- Flexural modulus: 1300 → None
+- Shore D: 84 → None
+- Viscosity: 200 → None
+- Price USD/L: 38 → None
+- Datasheet URL: 'https://us.elegoo.com/collections/resin' → 'https://www.elegoo.com/products/elegoo-abs-like-resin-v-3-0-plus'
+- Notes: 'Upgraded V3.0 marketed with higher heat resistance and faster curing; Elegoo has not published a distinct TDS, values extrapolated from V3.0.' → 'Official manufacturer source. Page states a 10% higher heat deformation temperature than 3.0 and a 25% viscosity reduction compared with 3.0, without absolute MPa, Shore, or viscosity figures. Price is per kilogram. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 7 → 0
+
+#### Rapid Standard Resin (`elegoo-rapid-standard-resin`)
+Source: https://www.elegoo.com/products/elegoo-rapid-standard-resin
+- Tensile strength: 40 → None
+- Elongation at break: 12 → None
+- Shore D: 82 → None
+- Viscosity: 60 → None
+- Price USD/L: 35 → None
+- Datasheet URL: 'https://us.elegoo.com/products/elegoo-rapid-standard-resin' → 'https://www.elegoo.com/products/elegoo-rapid-standard-resin'
+- Notes: 'Very low viscosity (~60 cP) fast-curing standard for ACF-film printers: 0.5-1.8 s layer exposures, ~3x speed. Mechanical values class-typical; viscosity from Elegoo.' → "Official manufacturer source. Viscosity is printed only as 'as low as 60' with no unit. No tensile, elongation, or Shore numbers are on the page. Viscosity is printed only as 'as low as 60' with no unit, so it is not stored. Previously stored estimates were removed because this official page does not print them as single values."
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### Standard Photopolymer Resin V2.0 (`elegoo-standard-resin`)
+Source: https://www.elegoo.com/products/elegoo-standard-resin-v-2-0
+- Tensile strength: 44.7 → None
+- Elongation at break: 14.6 → None
+- Flexural strength: 65 → None
+- Shore D: 83 → None
+- Viscosity: 200 → None
+- Density: 1.1 → None
+- Shrinkage: 7.1 → None
+- Price USD/L: 30 → None
+- Notes: "Elegoo's bread-and-butter grey resin, now V2.0 (TDS tensile 44.72 +/-10 %, elongation 14.58 +/-10 %, 80-86 Shore D). Clear and translucent colours are the same base formulation." → 'Official manufacturer source. Standard Resin V2.0 product page describes low shrinkage and low viscosity without absolute mechanical numbers. Price is per kilogram. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### Standard Plant-Based Resin (`elegoo-standard-plant-based-resin`)
+Source: https://www.elegoo.com/products/elegoo-standard-plant-based-resin
+- Tensile strength: 27.5 → None
+- Elongation at break: 21.8 → None
+- Shore D: 82 → None
+- Viscosity: 300 → None
+- Density: 1.1 → None
+- Price USD/L: 33 → None
+- Datasheet URL: 'https://us.elegoo.com/products/elegoo-standard-plant-based-resin' → 'https://www.elegoo.com/products/elegoo-standard-plant-based-resin'
+- Notes: 'Soybean-oil-derived monomer blend with low odour; softer and more ductile than Standard. Not water washable despite the eco branding. TDS values +/-10 %.' → "Official manufacturer source. Shrinkage is stated only as 'as low as 3.72%'. No tensile, elongation, Shore, viscosity, or density numbers are on the page. Shrinkage is printed only as 'as low as 3.72%', so it is not stored as a typical value. Previously stored estimates were removed because this official page does not print them as single values."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### Tough Resin (`elegoo-tough-resin`)
+Source: https://www.elegoo.com/products/elegoo-tough-resin
+- Tensile strength: 46 → None
+- Elongation at break: 25 → None
+- Flexural strength: 45 → None
+- Shore D: 85 → None
+- Viscosity: 300 → None
+- Price USD/L: 45 → None
+- Datasheet URL: 'https://us.elegoo.com/products/tough-resin-colored-12kg' → 'https://www.elegoo.com/products/elegoo-tough-resin'
+- Notes: "2024 engineering-grade tough resin sold in 1-12 kg packs; listed values are Elegoo's approximate figures (Shore ~85D, tensile ~46 MPa, elongation ~25 %)." → 'Official manufacturer source. Product page describes strength, impact resistance, and toughness without absolute mechanical numbers. Price is per kilogram. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### Water Washable Resin (`elegoo-water-washable-resin`)
+Source: https://www.elegoo.com/products/elegoo-water-washable-resin
+- Tensile strength: 30 → None
+- Elongation at break: 10 → None
+- Flexural strength: 55 → None
+- Shore D: 82 → None
+- Viscosity: 250 → None
+- Price USD/L: 32 → None
+- Datasheet URL: 'https://www.elegoo.com/collections/resin' → 'https://www.elegoo.com/products/elegoo-water-washable-resin'
+- Notes: 'Original water-washable line; more brittle than Standard and prone to cracking if left wet. Superseded for 8K printers by 8K Water Washable V2.0.' → 'Official manufacturer source. Product page describes low shrinkage and water-washable cleanup without absolute mechanical numbers. Price is per kilogram. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### ABS-Like Resin 2.0 (`anycubic-abs-like-resin-2-0`)
+Source: https://store.anycubic.com/products/abs-like-resin-2-0
+- Tensile strength: 40 → None
+- Elongation at break: 15 → None
+- Flexural strength: 55 → None
+- Shore D: 82 → None
+- Viscosity: 250 → None
+- Price USD/L: 30 → None
+- Shelf life: None → 18
+- Post-cure: '2-5 min, 405 nm UV' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Notes: 'Previous-generation ABS-like (high fluidity, low shrinkage), replaced by V2 and Pro 2. Class-typical values.' → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 109 J/m; it is not stored as notched Izod because the method line is GB/T1843/U.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 1
+
+#### ABS-Like Resin Pro 2 (`anycubic-abs-like-resin-pro-2`)
+Source: https://store.anycubic.com/products/abs-like-resin-pro-2
+- Tensile strength: 40 → None
+- Elongation at break: 37.5 → None
+- Flexural strength: 42.5 → None
+- Flexural modulus: 1600 → None
+- Notched Izod: 212 → None
+- Shore D: 83 → None
+- Viscosity: 250 → None
+- Price USD/L: 35 → None
+- Shelf life: None → 18
+- Post-cure: '2-5 min, 405 nm UV' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Notes: 'Current flagship hobby ABS-like; Anycubic ranges tensile 35-45 MPa, elongation 35-40 %, 82-84 HD, flexural 40-45 MPa / 1400-1800 MPa, Izod 212 J/m (midpoints shown).' → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 126 J/m; it is not stored as notched Izod because the method line is GB/T1843/U. The storefront mechanical block also prints Izod Impact Strength 212 J/m, which is not the TDS figure.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 1
+
+#### ABS-Like Resin V2 (`anycubic-abs-like-resin-v2`)
+Source: https://store.anycubic.com/products/abs-like-resin-v2-sale-for-resin-3d-printer
+- Tensile strength: 40 → None
+- Tensile modulus: 1000 → None
+- Elongation at break: 35 → None
+- Flexural strength: 45 → None
+- Flexural modulus: 1100 → None
+- Notched Izod: 118 → None
+- Shore D: 82.5 → None
+- Viscosity: 250 → None
+- Price USD/L: 33 → None
+- Shelf life: None → 18
+- Post-cure: '2-5 min, 405 nm UV' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Datasheet URL: 'https://store.anycubic.com/products/abs-like-resin-v2' → 'https://store.anycubic.com/products/abs-like-resin-v2-sale-for-resin-3d-printer'
+- Notes: 'Lower-cost ABS-like sitting below Pro 2; Anycubic ranges tensile 35-45 MPa, modulus 900-1100 MPa, elongation 30-40 %, 80-85D, Izod 118 J/m.' → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 130 J/m; it is not stored as notched Izod because the method line is GB/T1843/U. The 1 kg product URL currently returns 404. Values are from the ABS-Like Resin V2 TDS linked on the multi-bottle product page. TDS product name: Anycubic ABS-Like Resin V2, water-washable.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 1
+
+#### DLP Craftsman Resin (`anycubic-dlp-craftsman-resin`)
+Source: https://store.anycubic.com/products/dlp-craftsman-resin
+- Tensile strength: 40 → None
+- Elongation at break: 12 → None
+- Shore D: 82 → None
+- Viscosity: 200 → None
+- Price USD/L: 40 → None
+- Shelf life: None → 18
+- Post-cure: '2-5 min, 405 nm UV' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Datasheet URL: 'https://store.anycubic.com/pages/resin-user-manual' → 'https://store.anycubic.com/products/dlp-craftsman-resin'
+- Notes: 'Craftsman variant with photoinitiator package tuned for the lower-irradiance TI DLP engine in Photon Ultra / D2; prints on any 405 nm DLP. Class-typical values.' → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 100 J/m; it is not stored as notched Izod because the method line is GB/T1843/U. The product page prose also says Shore Hardness of 83D, Flexural Strength of 70 MPa, and 20% Elongation at Break. Those sentences are not the TDS table; this record uses the TDS.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 1
+
+#### High Clear Resin (`anycubic-high-clear-resin`)
+Source: https://store.anycubic.com/products/high-clear-resin
+- Tensile strength: 40 → None
+- Elongation at break: 10 → None
+- Flexural strength: 60 → None
+- Shore D: 82 → None
+- Viscosity: 250 → None
+- Price USD/L: 35 → None
+- Shelf life: None → 18
+- Post-cure: 'Short UV cure (1-2 min) to limit yellowing; polish or clear-coat for transparency' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Datasheet URL: 'https://store.anycubic.com/collections/uv-resin' → 'https://store.anycubic.com/products/high-clear-resin'
+- Notes: 'Low-yellowing transparent resin; becomes glass-clear after sanding and coating. Class-typical values.' → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 102 J/m; it is not stored as notched Izod because the method line is GB/T1843/U.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 1
+
+#### Standard Resin (`anycubic-standard-resin`)
+Source: https://store.anycubic.com/products/colored-uv-resin
+- Tensile strength: 23.4 → None
+- Elongation at break: 14.2 → None
+- Flexural strength: 59 → None
+- Shore D: 79 → None
+- Viscosity: 250 → None
+- Density: 1.1 → None
+- Price USD/L: 25 → None
+- Shelf life: None → 18
+- Post-cure: '2-5 min, 405 nm UV (Wash & Cure)' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Datasheet URL: 'https://store.anycubic.com/pages/resin-user-manual' → 'https://store.anycubic.com/products/colored-uv-resin'
+- Notes: "Original Photon-era 'Basic' colored UV resin; superseded by Standard Resin V2 but still widely sold. Values recalled from the old Anycubic TDS." → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 103 J/m; it is not stored as notched Izod because the method line is GB/T1843/U. Store page title is Standard Resin (colored UV resin).'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 1
+
+#### Standard Resin V2 (`anycubic-standard-resin-v2`)
+Source: https://store.anycubic.com/products/standard-resin-v2
+- Tensile strength: 38 → None
+- Elongation at break: 22.5 → None
+- Notched Izod: 109 → None
+- Shore D: 84 → None
+- Viscosity: 200 → None
+- Price USD/L: 28 → None
+- Shelf life: None → 18
+- Post-cure: '2-5 min, 405 nm UV' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Notes: 'Tougher reformulation of the standard (Anycubic: tensile 34-42 MPa, elongation 20-25 %, 83-85 HD, Izod 109 J/m); midpoints shown.' → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 102 J/m; it is not stored as notched Izod because the method line is GB/T1843/U.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 1
+
+#### Tough Resin 2.0 (`anycubic-tough-resin-2-0`)
+Source: https://store.anycubic.com/products/tough-resin-2
+- Tensile strength: 36 → None
+- Elongation at break: 66 → None
+- Notched Izod: 245 → None
+- Shore D: 78 → None
+- Viscosity: 400 → None
+- Price USD/L: 40 → None
+- Shelf life: None → 18
+- Post-cure: '5 min, 405 nm UV' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Notes: 'Impact-resistant engineering resin (Anycubic: tensile 30-42 MPa, elongation 60-72 %, Izod 245 J/m); hardness and viscosity class-typical.' → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 143 J/m; it is not stored as notched Izod because the method line is GB/T1843/U.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 1
+
+#### Tough Resin Ultra (`anycubic-tough-resin-ultra`)
+Source: https://store.anycubic.com/products/tough-resin-ultra
+- Tensile strength: 24 → None
+- Elongation at break: 75 → None
+- Shore D: 70 → None
+- Viscosity: 500 → None
+- Price USD/L: 50 → None
+- Shelf life: None → 18
+- Post-cure: '5 min, 405 nm UV' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Notes: "Softest of the Tough line, trading strength for ~80 % elongation (Anycubic: 20-28 MPa, 70-80 %). Hardness/viscosity class-typical; Anycubic's '15-25 MPa bending modulus' is omitted as unclear." → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 150 J/m; it is not stored as notched Izod because the method line is GB/T1843/U.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 1
+
+#### Water-Wash Resin+ (`anycubic-water-wash-plus-resin`)
+Source: https://store.anycubic.com/products/water-wash-resin
+- Tensile strength: 38 → None
+- Elongation at break: 15 → None
+- Flexural strength: 58 → None
+- Shore D: 82 → None
+- Viscosity: 200 → None
+- Price USD/L: 33 → None
+- Shelf life: None → 18
+- Post-cure: '2-5 min, 405 nm UV after drying' → 'UV Curing Method: 3 minutes (in wash & cure)'
+- Datasheet URL: 'https://store.anycubic.com/collections/uv-resin' → 'https://store.anycubic.com/products/water-wash-resin'
+- Notes: 'Upgraded water-washable with improved toughness and lower brittleness than the original. Class-typical values.' → 'Official manufacturer source. The TDS labels the smaller ASTM D790 number Bending Modulus and the larger number Bending Strength. Izod impact is printed as Izod Impact GB/T1843/U 108 J/m; it is not stored as notched Izod because the method line is GB/T1843/U. The page document title is Water-Wash Resin+ and the on-page name and TDS product name are Anycubic Water-Wash Resin 2.0. Recorded values are that TDS.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 1
+
+#### Aqua Blue Resin (`phrozen-aqua-blue`)
+Source: https://phrozen3d.com/en/blogs/guides/a-beginners-guide-to-choosing-resin-for-lcd-3d-printing
+- Tensile strength: 30 → 24
+- Elongation at break: 12 → 21
+- Shore D: 80 → 86
+- Tg: None → 82
+- Viscosity: 300 → 130
+- Density: None → 1.12
+- Price USD/L: 40 → None
+- Post-cure: '3-5 min, 405 nm UV' → 'Features (Aqua-Blue), guide dated 8 Mar 2021; cure state not stated'
+- Datasheet URL: 'https://global.phrozen3d.com/collections/all' → 'https://phrozen3d.com/en/blogs/guides/a-beginners-guide-to-choosing-resin-for-lcd-3d-printing'
+- Notes: 'Blue general-purpose Aqua resin with good surface detail. Phrozen does not publish a full TDS; class-typical values.' → 'Official manufacturer source. Guide date: Buying Guides 8 Mar 2021. The same block prints I-Zod Impact: 1.81KJ/m2, which is not stored as notched Izod in J/m. No newer Aqua-Blue user-guide TDS was found.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 6
+
+#### Castable Violet Resin (`phrozen-castable-violet`)
+Source: https://us.phrozen3d.com/products/castable-resin
+- Tensile strength: 20 → None
+- Elongation at break: 8 → None
+- Shore D: 70 → None
+- Viscosity: 300 → None
+- Density: None → 1.08
+- Ash content: 0.1 → None
+- Price USD/L: 75 → None
+- Datasheet URL: 'https://global.phrozen3d.com/collections/all' → 'https://us.phrozen3d.com/products/castable-resin'
+- Notes: 'Acrylate castable for direct investment casting of jewellery. Class-typical values; ash content is a typical upper bound, not a TDS figure.' → 'Official manufacturer source. SDS product name is printed Catable Violet. Section 9 density is the only physical number extracted. The product page says Zero ash content; that marketing phrase is not stored as a measured ash content of 0. No tensile, elongation, Shore, or viscosity numbers were in the SDS.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 1
+
+#### Rock-Black Stiff Resin (`phrozen-rock-black-stiff`)
+Source: https://www.phrozen3d.com/uploads/Blogs/shopify/Rock-Black_Stiff_EN_20260610.pdf
+- Water absorption: None → 3.4
+- Notes: 'Official Phrozen Rock-Black Stiff user guide, UV post-cured typical values. Shore D 75–80 and viscosity 100–150 cps are ranges and are not stored. No USD per litre price is on the guide.' → 'Official Phrozen Rock-Black Stiff user guide, UV post-cured typical values. Shore D 75–80 and viscosity 100–150 cps are ranges and are not stored. No USD per litre price is on the guide. Short-term water absorption on the same user guide is 3.40%.'
+- Property count: 8 → 9
+
