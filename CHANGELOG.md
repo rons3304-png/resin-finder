@@ -2239,3 +2239,307 @@ Source: https://zortrax.com/wp-content/uploads/2021/03/Zortrax_Resin_Tough_Techn
 - Notes: 'Official Zortrax Resin Tough page. Elongation 16.8% (ASTM D638-14) and notched Izod 58.4 J/m (ASTM D256-10). Shore hardness is printed as 82 by ASTM D2240-05 without an A or D scale, so it is not stored. Tensile strength is not on this page. No USD per litre price is on the page.' → 'Official Zortrax Resin Tough technical data sheet (19 Oct 2021), primary table. Tensile strength 52.5 MPa, elastic modulus 674.8 MPa, elongation 16.8%, flexural strength 60.8 MPa, flexural modulus 1586.8 MPa, notched Izod 58.4 J/m, Shore D 82. Liquid density 1.115 g/cm³; solid density 1.211 g/cm³. Viscosity is printed as 307 MPa·s at 25°C, which is not a usable viscosity unit, so it is not stored. No USD per litre price is on the TDS.'
 - Property count: 2 → 8
 
+### Liqcreate official product pages
+
+#### VarseoSmile Crown plus (`bego-varseosmile-crown-plus`)
+Source: https://www.bego.com/3d-printing/materials/varseosmile-crown-plus/
+- Flexural strength: 133 → None
+- Shore D: 90 → None
+- Viscosity: 4250 → None
+- Density: 1.45 → None
+- Notes: 'Ceramic-filled (30-50 wt%, 0.7 um) hybrid for permanent single crowns, inlays, onlays and veneers: flexural 116-150 MPa (midpoint), modulus 4090 MPa, Shore D >=90, sorption <12, solubility <1 ug/mm3, viscosity 2500-6000 mPa*s, density 1.4-1.5. 500 g (250 g for Varseo XS).' → 'Official BEGO VarseoSmile Crown plus page. Flexural modulus is 4,090 MPa. Flexural strength is only 116–150 MPa, viscosity only 2,500–6,000 mPa·s, and Shore D only ≥90, so those are not stored. Density is not on the page.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 1
+
+#### VarseoSmile Temp (`bego-varseosmile-temp`)
+Source: https://www.bego.com/3d-printing/materials/varseosmile-temp/
+- Flexural strength: 100 → None
+- Viscosity: 4250 → None
+- Density: 1.45 → None
+- Notes: 'Tooth-coloured temporary C&B resin for up to 12 months wear and bridges up to 7 units: flexural >=100 MPa, viscosity 2500-6000 mPa*s, density 1.4-1.5 (midpoints used). Modulus and hardness not published.' → 'Official BEGO VarseoSmile Temp page. Flexural strength is only ≥100 MPa and viscosity only 2,500–6,000 mPa·s. Density is not on the page. Previously stored single numbers were removed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 0
+
+#### VarseoSmile Teeth (`bego-varseosmile-teeth`)
+Source: https://www.bego.com/3d-printing/materials/varseowax-cadcast/varseosmile-teeth/
+- Flexural strength: 100 → None
+- Density: 1.45 → None
+- Notes: 'Ceramic-filled denture-tooth resin, physically stabilised (no vat remixing): flexural >=100 MPa, max dimensional deviation <0.7 %, density 1.4-1.5. Modulus/hardness not published. 1 kg and 250 g.' → 'Official BEGO VarseoSmile Teeth page. Flexural strength is only ≥100 MPa. Density is not on the page. Previously stored single numbers were removed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 0
+
+#### VarseoWax Model (`bego-varseowax-model`)
+Source: https://www.bego.com/3d-printing/materials/varseowax-model/
+- Flexural strength: 80 → None
+- Flexural modulus: 2500 → None
+- Shore D: 84 → None
+- Viscosity: 1550 → None
+- Density: 1.12 → None
+- Notes: 'Model resin for full/partial models and removable dies: flexural >=80 MPa, modulus >=2500 MPa, Shore D >=84, viscosity 1300-1800 mPa*s (midpoint used), density ~1.12. 1 kg and 250 g bottles.' → 'Official BEGO VarseoWax Model page. Flexural modulus ≥2,500 MPa, flexural strength ≥80 MPa, Shore D ≥84, and viscosity 1,300–1,800 mPa·s are minimums or a range. Previously stored single numbers were removed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### VarseoWax CAD/Cast (`bego-varseowax-cad-cast`)
+Source: https://www.bego.com/3d-printing/materials/varseowax-cadcast/
+- Flexural strength: 50 → None
+- Shore D: 81 → None
+- Viscosity: 1350 → None
+- Density: 1.1 → None
+- Ash content: 0.1 → None
+- Price USD/L: 300 → None
+- Notes: 'Burn-out resin for RPD frames, crowns and bridges, tuned for VarseoVest investments: flexural >50 MPa, Shore D 79-83, viscosity 700-2000 mPa*s (midpoints used), residual ash <0.1 % at 700 C. EU list ~EUR 249/kg.' → 'Official BEGO VarseoWax CAD/Cast page. Flexural strength is only >50 MPa and viscosity only 700–2,000 mPa·s. Shore, density, ash, and a USD price are not on the page. Previously stored single numbers were removed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### optiprint guide (`dentona-optiprint-guide`)
+Source: https://dentona.de/media/78/60/68/1783420880/Technische%20Daten%20optiprint%20guide%20405-DE-EN.pdf?ts=1783420880
+- Flexural strength: 85 → None
+- Flexural modulus: 2100 → None
+- Shore D: 82 → None
+- Viscosity: None → 160
+- Price USD/L: 160 → None
+- Datasheet URL: 'https://dentona.de/en/optiprint/3d-printing-resins/' → 'https://dentona.de/media/78/60/68/1783420880/Technische%20Daten%20optiprint%20guide%20405-DE-EN.pdf?ts=1783420880'
+- Notes: 'Clear, steam-sterilisable (meth)acrylate guide resin. ~€128.50 per kg. Estimates.' → 'Official dentona optiprint guide technical data sheet. Viscosity is 160 mPa·s at 25°C. Flexural modulus >1600 MPa, flexural strength >60 MPa, and Shore D >75 are minimums and are not stored.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
+#### optiprint model (`dentona-optiprint-model`)
+Source: https://dentona.de/media/2f/a4/97/1710501809/2022-01_Technisches-Datenblatt_model_LAYOUT.pdf?ts=1710501809
+- Flexural strength: 80 → None
+- Flexural modulus: 2200 → None
+- Shore D: 84 → None
+- Viscosity: None → 1300
+- Price USD/L: 120 → None
+- Datasheet URL: 'https://dentona.de/en/optiprint/3d-printing-resins/' → 'https://dentona.de/media/2f/a4/97/1710501809/2022-01_Technisches-Datenblatt_model_LAYOUT.pdf?ts=1710501809'
+- Notes: 'Opaque gold-brown model resin, light and moisture stable, margin line clearly visible. ~€97.60 per kg. Estimates.' → 'Official dentona optiprint model technical data sheet. Viscosity is 1300 mPa·s at 25°C. Flexural modulus >1600 MPa, flexural strength >60 MPa, and Shore D >80 are minimums and are not stored.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
+#### optiprint gingiva 2.0 (`dentona-optiprint-gingiva-2-0`)
+Source: https://dentona.de/media/2c/4b/05/1783421782/Technische%20Daten%20optiprint%20gingiva%202.0-DE-EN.pdf?ts=1783421782
+- Tensile strength: 4 → None
+- Elongation at break: 80 → None
+- Shore A: 65 → None
+- Viscosity: None → 1880
+- Price USD/L: 190 → None
+- Datasheet URL: 'https://dentona.de/en/optiprint/3d-printing-resins/' → 'https://dentona.de/media/2c/4b/05/1783421782/Technische%20Daten%20optiprint%20gingiva%202.0-DE-EN.pdf?ts=1783421782'
+- Notes: 'Flexible special-purpose resin for gingival masks. ~€154.20 per kg. Estimates.' → 'Official dentona optiprint gingiva 2.0 technical data sheet. Viscosity is 1880 mPa·s at 25°C. Shore A is only >55. Tensile strength and elongation are not on the sheet.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
+#### optiprint laviva (`dentona-optiprint-laviva`)
+Source: https://dentona.de/media/e7/b7/7c/1783431601/Technische%20Daten%20optiprint%20laviva-DE-EN.pdf?ts=1783431601
+- Flexural strength: 85 → None
+- Flexural modulus: 2300 → None
+- Shore D: 80 → None
+- Water absorption: 0.3 → None
+- Price USD/L: 170 → None
+- Datasheet URL: 'https://dentona.de/en/optiprint/3d-printing-resins/optiprint-laviva/48230' → 'https://dentona.de/media/e7/b7/7c/1783431601/Technische%20Daten%20optiprint%20laviva-DE-EN.pdf?ts=1783431601'
+- Notes: 'Denture-base resin with natural translucent colouring and high strength. ~€138.90 per kg. ISO 20795-1-class estimates.' → 'Official dentona optiprint laviva technical data sheet. Flexural modulus and strength and Shore D are published only as minimums (>5000 MPa, >100 MPa, >80 Shore D, plus the ISO 20795-1 thresholds). Viscosity is only 8000–10000 mPa·s. Previously stored single numbers were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### optiprint lumina (`dentona-optiprint-lumina`)
+Source: https://dentona.de/media/de/e2/ed/1783424087/Technische%20Daten%20optiprint%20lumina-DE-EN.pdf?ts=1783424087
+- Flexural strength: 100 → None
+- Flexural modulus: 2800 → None
+- Shore D: 86 → None
+- Price USD/L: 190 → None
+- Datasheet URL: 'https://dentona.de/en/optiprint/3d-printing-resins/' → 'https://dentona.de/media/de/e2/ed/1783424087/Technische%20Daten%20optiprint%20lumina-DE-EN.pdf?ts=1783424087'
+- Notes: 'Translucent tooth-coloured resin for temporary crowns and bridges. ~€153.10 per kg. Estimates.' → 'Official dentona optiprint lumina technical data sheet. Flexural modulus and strength and Shore D are published only as minimums (>5000 MPa, >100 MPa, >85 Shore D, plus the ISO 20795-1 thresholds). Viscosity is only 8000–10000 mPa·s. Previously stored single numbers were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### UltraPrint Hard Splint UV (`heygears-ultraprint-hard-splint-uv`)
+Source: https://www.heygears.com/material/materialDetail/hard-splint-uv-196
+- Flexural strength: 105 → None
+- Flexural modulus: 2500 → None
+- Notched Izod: None → 29
+- Shore D: 84 → 89
+- Datasheet URL: 'https://www.heygears.com/material' → 'https://www.heygears.com/material/materialDetail/hard-splint-uv-196'
+- Notes: 'HeyGears lists flexural strength 100–110 MPa for Hard Splint UV and 47 MPa for the Soft Splint UV sibling. Modulus/Shore D estimated.' → 'Official HeyGears Hard Splint UV page. Shore D 89 and notched impact 29 J/m. Flexural strength 100–110 MPa and flexural modulus 2300–2400 MPa are ranges and are not stored.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 2
+
+#### UltraPrint Dental Model WW UV (`heygears-ultraprint-dental-model-ww-uv`)
+Source: https://www.heygears.com/material/materialDetail/model-ww-uv-104
+- Flexural strength: 70 → None
+- Flexural modulus: 2000 → None
+- Shore D: 82 → 80
+- Price USD/L: 100 → None
+- Datasheet URL: 'https://www.heygears.com/material' → 'https://www.heygears.com/material/materialDetail/model-ww-uv-104'
+- Notes: 'Water-washable model resin with high surface hardness and low viscosity, ~€92 per kg. Estimates.' → 'Official HeyGears Dental Model WW UV page. Shore D 80. Flexural strength 73.8–79.1 MPa and flexural modulus 1893–1909 MPa are ranges and are not stored.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
+#### UltraPrint Denture Teeth UV 2.0 (`heygears-ultraprint-denture-teeth-uv-2-0`)
+Source: https://www.heygears.com/material/materialDetail/denture-teeth-uv-188
+- Flexural strength: 110 → None
+- Flexural modulus: 3000 → None
+- Shore D: 87 → 80
+- Datasheet URL: 'https://www.heygears.com/material' → 'https://www.heygears.com/material/materialDetail/denture-teeth-uv-188'
+- Notes: "Denture-tooth resin; 'Tough Teeth for Try-in UV' (~€340) is the higher-strength try-in tooth grade. Estimates." → 'Official HeyGears Denture Teeth UV 2.0 page. Shore D 80. Flexural strength, flexural modulus, and notched impact are published only as ranges.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 1
+
+#### UltraPrint Model HP UV 3.0 (`heygears-ultraprint-model-hp-uv-3-0`)
+Source: https://www.heygears.com/material/materialDetail/model-hp-uv-30-219
+- Flexural strength: 80 → None
+- Flexural modulus: 2200 → None
+- Shore D: 84 → 83
+- Price USD/L: 100 → None
+- Datasheet URL: 'https://www.heygears.com/material' → 'https://www.heygears.com/material/materialDetail/model-hp-uv-30-219'
+- Notes: 'High-precision crown-and-bridge model resin for the UltraCraft ecosystem; Model E/M/ES/GP are the other model grades. Estimates.' → 'Official HeyGears Model HP UV 3.0 page. Shore D 83. Flexural strength, flexural modulus, and notched impact are published only as ranges.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
+#### UltraPrint Surgical Guide UV (`heygears-ultraprint-surgical-guide-uv`)
+Source: https://www.heygears.com/material/materialDetail/surgical-guide-uv-262
+- Flexural strength: 85 → None
+- Flexural modulus: 2100 → None
+- Shore D: 82 → None
+- Price USD/L: 155 → None
+- Datasheet URL: 'https://www.heygears.com/material' → 'https://www.heygears.com/material/materialDetail/surgical-guide-uv-262'
+- Notes: 'FDA/CE/ANVISA-certified guide resin, ~€140 per kg. Estimates.' → 'Official HeyGears Surgical Guide UV page. Flexural strength 75.4–83.6 MPa, flexural modulus 1660–1830 MPa, and notched impact 20.3–23.7 J/m are ranges. Shore D is not on the table. Previously stored single numbers were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### UltraPrint Temp C&B UV 2.0 (`heygears-ultraprint-temp-cb-uv-2-0`)
+Source: https://www.heygears.com/material/materialDetail/temp-cb-uv-2.0-195
+- Flexural strength: 100 → None
+- Flexural modulus: 2800 → None
+- Shore D: 86 → 84
+- Price USD/L: 250 → None
+- Datasheet URL: 'https://www.heygears.com/material' → 'https://www.heygears.com/material/materialDetail/temp-cb-uv-2.0-195'
+- Notes: 'Temporary crown and bridge resin (FDA/CE/MDA listed), ~€225 per kg. Permanent crowns use CROWNTEC for HeyGears (Saremco). Estimates.' → 'Official HeyGears Temp CB UV 2.0 page. Shore D 84. Tensile, flexural, and notched impact values are published only as ranges. Separate ≥50 MPa and ≥5 MPa lines are minimums.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
+#### LuxaPrint Model (`dmg-luxaprint-model`)
+Source: https://medien.dmg-dental.com/CIP/asset/download/TYPO3/15666
+- Elongation at break: 5 → None
+- Flexural strength: 80 → None
+- Flexural modulus: 2200 → None
+- Shore D: 85 → None
+- Datasheet URL: 'https://www.dentamile.com/en/resins/luxaprint-model' → 'https://medien.dmg-dental.com/CIP/asset/download/TYPO3/15666'
+- Notes: 'Fine-surface model resin in four colours, 200 g to 5 kg bottles, 385/405 nm. DMG emphasises maximum surface hardness; values are class-typical estimates.' → 'Official DMG LuxaPrint Model instructions for use. Cured flexural strength ≥60 MPa, transverse modulus ≥1 GPa, and Shore D ≥50 are minimums. Previously stored single numbers were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### LuxaPrint Ortho Plus (`dmg-luxaprint-ortho-plus`)
+Source: https://medien.dmg-dental.com/CIP/asset/download/TYPO3/15669
+- Flexural strength: 70 → None
+- Flexural modulus: 1000 → None
+- Shore D: 60 → None
+- Datasheet URL: 'https://www.dmg-america.com/solutions/digital-workflow/resins/luxaprint-ortho-plus' → 'https://medien.dmg-dental.com/CIP/asset/download/TYPO3/15669'
+- Notes: 'Splint/mouthguard/nightguard resin with high impact strength without brittleness; integrated in 3Shape Splint Studio. TDS minimums: flexural strength ≥70 MPa, modulus ≥1 GPa, Shore D ≥60. 500 g–5 kg bottles; NX version available.' → 'Official DMG LuxaPrint Ortho Plus instructions for use. Cured flexural strength ≥70 MPa, transverse modulus ≥1 GPa, and Shore D ≥60 are minimums. Previously stored single numbers were removed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 0
+
+#### LuxaPrint Ortho Flex (`dmg-luxaprint-ortho-flex`)
+Source: https://medien.dmg-dental.com/CIP/asset/download/TYPO3/26388
+- Tensile strength: 10 → None
+- Elongation at break: 60 → None
+- Shore A: 85 → None
+- Datasheet URL: 'https://www.dmg-america.com/en/products/product/luxaprint-ortho-flex/' → 'https://medien.dmg-dental.com/CIP/asset/download/TYPO3/26388'
+- Notes: 'Flexible resin for bleaching trays and indirect bonding trays, 385 or 405 nm DLP, 500 g and 1 kg bottles. Values are class-typical estimates.' → 'Official DMG LuxaPrint Ortho Flex instructions for use. Cured Shore D is only ≤80. Tensile strength and elongation are not printed. Previously stored single numbers were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### Vitrolite (`tethon-vitrolite`)
+Source: https://tethon3d.com/product/vitrolite/
+- Shrinkage: 14 → 11
+- Price USD/L: 895 → None
+- Datasheet URL: 'https://tethon3d.com/shop/' → 'https://tethon3d.com/product/vitrolite/'
+- Notes: 'Glass-ceramic resin; after sintering 99 % dense, ~14 % shrinkage, thermal-shock tolerant, electrically insulating.' → 'Official Tethon 3D Vitrolite product page. Shrinkage is published as approximately 11% in X, Y, and Z after kiln firing. No USD per litre price is on the page.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 1
+
+#### Porcelite (`tethon-porcelite`)
+Source: https://tethon3d.com/product/bison-porcelite-ceramic-resin/
+- Shrinkage: 5 → None
+- Price USD/L: 895 → None
+- Datasheet URL: 'https://tethon3d.com/shop/' → 'https://tethon3d.com/product/bison-porcelite-ceramic-resin/'
+- Notes: 'Aluminium-silicate porcelain resin for 350–405 nm printers; fires at ~1200 °C with under 5 % shrinkage (upper bound recorded), prints at 25 µm. List $895/L (on sale $695).' → 'Official Tethon 3D Porcelite product page. Shrinkage is only under 5% at 1200°C. No mechanical table and no USD per litre price. Previously stored numbers were removed.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 0
+
+#### Zirconia Resin (5Y) (`tethon-zirconia-5y`)
+Source: https://tethon3d.com/product/3y-zirconia-resin-385-405-nm/
+- Flexural strength: 600 → None
+- Density: 6 → None
+- Price USD/L: 850 → None
+- Datasheet URL: 'https://tethon3d.com/shop/' → 'https://tethon3d.com/product/3y-zirconia-resin-385-405-nm/'
+- Notes: '5 mol% yttria zirconia resin (new formula); sintered values are class-typical for 5Y-PSZ, not a Tethon TDS. $850 per 1 L (larger sizes to $3000).' → 'Official Tethon 3D 5Y Zirconia product page does not print flexural strength or density. No USD per litre price. Previously stored estimates were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### A100 Alumina (`tethon-a100-alumina`)
+Source: https://tethon3d.com/product/a100-alumina-1-liter-405-nm/
+- Flexural strength: 300 → None
+- Density: 3.9 → None
+- Price USD/L: 995 → None
+- Datasheet URL: 'https://tethon3d.com/shop/' → 'https://tethon3d.com/product/a100-alumina-1-liter-405-nm/'
+- Notes: '405 nm alumina resin; Tethon also sells 99.5 % Universal Low-Viscosity Alumina ($795/L) and 97 % High Alumina ($495). Sintered values class-typical.' → 'Official Tethon 3D A100 Alumina product page does not print flexural strength or density. No USD per litre price. Previously stored estimates were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### Cordierite (`tethon-cordierite`)
+Source: https://tethon3d.com/product/cordierite-liter/
+- Flexural strength: 100 → None
+- Density: 2.5 → None
+- Price USD/L: 995 → None
+- Datasheet URL: 'https://tethon3d.com/shop/' → 'https://tethon3d.com/product/cordierite-liter/'
+- Notes: 'Magnesium aluminosilicate with very low thermal expansion for thermal-shock parts. Sintered values class-typical; Mullite was a related legacy resin.' → 'Official Tethon 3D Cordierite product page does not print flexural strength or density. No USD per litre price. Previously stored estimates were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### Genesis Development Resin (`tethon-genesis-development-resin`)
+Source: https://tethon3d.com/product/genesis/
+- Tensile strength: 40 → None
+- Shore D: 80 → None
+- Price USD/L: 695 → None
+- Datasheet URL: 'https://tethon3d.com/shop/' → 'https://tethon3d.com/product/genesis/'
+- Notes: 'Fast-curing base resin designed to accept user-added ceramic/metal powders; Genesis High Load, High Speed Cure and Flexible bases are siblings. Mechanical values class-typical. List $695/L (on sale $450).' → 'Official Tethon 3D Genesis development resin product page does not print tensile strength or Shore D. No USD per litre price. Previously stored estimates were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### Osteolite Hydroxyapatite (`tethon-osteolite-hydroxyapatite`)
+Source: https://tethon3d.com/product/osteolite-500ml/
+- Density: 3.1 → None
+- Price USD/L: 5500 → None
+- Datasheet URL: 'https://tethon3d.com/shop/' → 'https://tethon3d.com/product/osteolite-500ml/'
+- Notes: 'Hydroxyapatite bioceramic resin sold in 500 ml ($2750); density class-typical for sintered HA.' → 'Official Tethon 3D Osteolite product page does not print density. No USD per litre price. Previously stored estimates were removed.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+### Liqcreate official product pages
+
+#### BIORES INX (`bioinx-biores-inx`)
+Source: https://bioinx.com/products/biores-inx
+- Viscosity: 12.5 → None
+- Notes: 'Ready-to-print gelatin-methacrylamide (GelMA) resin that stays liquid at room temperature; cures to a 20-40 kPa biodegradable hydrogel; 200-300 um XY resolution. EUR 285 per 10-20 ml (per-litre price exceeds the schema range). Viscosity 5-20 mPa.s.' → 'Official BIO INX BIORES INX product page. Viscosity is only 5–20 mPa·s and storage modulus after crosslinking only 20–40 kPa. The previous 12.5 mPa·s figure was the midpoint of that range and is removed. Shop prices are in EUR per 10 or 20 ml, not USD per litre.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 1 → 0
+
+#### DEGRES INX X100 (`bioinx-degres-inx-x100`)
+Source: https://bioinx.com/products/degres-inx
+- Tensile strength: 2.5 → None
+- Tensile modulus: 1.5 → None
+- Elongation at break: 275 → None
+- Viscosity: 325 → None
+- Notes: 'Polyester-based biodegradable, biocompatible DLP resin with shape-memory behaviour (shape transition at body temperature); 100 um resolution; storage modulus 50-500 kPa. Ranges on the sheet (1-2 MPa modulus, 1-4 MPa strength, 250-300 % elongation, 0.05-0.60 Pa.s) recorded as midpoints. EUR 350 per 10-20 ml.' → "Official BIO INX DEGRES INX X100 product page. Young's modulus is only 1–2 MPa, ultimate strength only 1–4 MPa, elongation only 250–300%, and viscosity only 0.05–0.60 Pa·s. Previously stored single numbers were midpoints of those ranges and are removed. Shop prices are in EUR, not USD per litre."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 0
+
+#### optiprint durotec (`dentona-optiprint-durotec`)
+Source: https://dentona.de/media/9b/9f/ca/1783083672/IFU%20optiprint%20durotec-DE.pdf?ts=1783083672
+- Flexural strength: 90 → None
+- Flexural modulus: 2300 → None
+- Shore D: 83 → 70
+- Price USD/L: 165 → None
+- Datasheet URL: 'https://dentona.de/en/optiprint/3d-printing-resins/' → 'https://dentona.de/media/9b/9f/ca/1783083672/IFU%20optiprint%20durotec-DE.pdf?ts=1783083672'
+- Notes: "High-strength bite-splint/nightguard resin replacing optiprint splint; 'durotec 405' is the purple-transparent 405 nm LCD variant with optimised fracture resistance. ~€134.70 per kg. Estimates." → 'Official dentona optiprint durotec instructions for use. Shore D is 70 ± 10%. Elastic modulus is only ≥800 MPa and flexural strength only ≥30 MPa, so those are not stored. No USD per litre price is on the IFU.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
