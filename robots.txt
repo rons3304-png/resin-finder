@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rons3304-png.github.io/resin-finder/sitemap.xml
