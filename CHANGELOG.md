@@ -1020,3 +1020,1222 @@ Source: https://forward-am.com/wp-content/uploads/2021/02/TDS_Ultracur3D_RG-35_V
 - Notes: 'Official Forward AM Ultracur3D RG 35 TDS V4.2. Notched Izod stored is the 23°C value (11 J/m at -30°C is also printed). Viscosity stored is at 30°C (150 mPa·s at 50°C is also printed). Density is the liquid resin value; printed-part density is 1.2 g/cm³. No USD per litre price is on the TDS.' → 'Official Forward AM Ultracur3D RG 35 TDS V4.2. Notched Izod stored is the 23°C value (11 J/m at -30°C is also printed). Viscosity stored is at 30°C (150 mPa·s at 50°C is also printed). Density is the liquid resin value; printed-part density is 1.2 g/cm³. No USD per litre price is on the TDS. Short-term water absorption is 0.33% (ASTM D570).'
 - Property count: 11 → 12
 
+### Liqcreate official product pages
+
+#### Aligner Model Resin (Model X+) (`structo-model-x-plus`)
+Source: https://structo3d.net/wp-content/uploads/2025/12/Structo-Model-x-Plus-resin-TDS.pdf
+- Tensile strength: 55 → None
+- Tensile modulus: 300 → None
+- Elongation at break: 35.5 → None
+- Flexural strength: 70 → None
+- Flexural modulus: 1650 → None
+- Shore D: 87.5 → None
+- Viscosity: 400 → None
+- Density: 1.1 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2025/12/Structo-Model-x-Plus-resin-TDS.pdf'
+- Notes: 'High-throughput aligner model resin (Model X+). Midpoints of TDS ranges; tensile modulus on the sheet (250-350 MPa) looks low relative to flexural modulus.' → 'Official manufacturer source. tensile_strength_mpa is published as 50 - 60 and is not stored as a single number. tensile_modulus_mpa is published as 250 -350 and is not stored as a single number. elongation_at_break_pct is published as 33 - 38 and is not stored as a single number. shore_hardness_d is published as 85 - 90 and is not stored as a single number. flexural_strength_mpa is published as 60- 80 and is not stored as a single number. flexural_modulus_mpa is published as 1600 - 1700 and is not stored as a single number. viscosity_mpa_s is published as 200 - 600 and is not stored as a single number. density_g_cm3 is published as 1.05- 1.2 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### Flexible Denture Base Resin (`structo-denture-base-soft`)
+Source: https://structo3d.net/wp-content/uploads/2026/04/Structo-Denture-Base-Resin-TDS.pdf
+- Tensile strength: 3 → None
+- Tensile modulus: 195 → None
+- Elongation at break: 105 → None
+- Flexural modulus: 228 → None
+- Viscosity: 750 → None
+- Density: 1.07 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2026/04/Structo-Denture-Base-Resin-TDS.pdf'
+- Notes: 'Soft pink denture-base grade (Shore A 45, 80-130 % elongation) for flexible denture applications. Midpoints of TDS ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as 2-4 and is not stored as a single number. tensile_modulus_mpa is published as 190 – 200 and is not stored as a single number. elongation_at_break_pct is published as 80 -130 and is not stored as a single number. flexural_modulus_mpa is published as 205 - 250 and is not stored as a single number. viscosity_mpa_s is published as 600 -900 and is not stored as a single number. density_g_cm3 is published as 1.06 -1.08 and is not stored as a single number. Flexural strength for the soft column is printed NA. IFU (separate file) storage up to 12 months in bottle; post-cure Formcure 5 min at 60 C then final 10 min at 60 C.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 1
+
+#### Hawley Retainer Resin (`structo-hawley-retainer-model`)
+Source: https://structo3d.net/wp-content/uploads/2025/12/Structo-Hawley-Retainer-Resin-TDS.pdf
+- Tensile strength: 27.5 → None
+- Tensile modulus: 90 → None
+- Elongation at break: 31 → None
+- Flexural strength: 25 → None
+- Flexural modulus: 550 → None
+- Shore D: 87.5 → None
+- Viscosity: 550 → None
+- Density: 1.075 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2025/12/Structo-Hawley-Retainer-Resin-TDS.pdf'
+- Notes: 'Blue resin for Hawley retainer fabrication; ISO 10993-5 tested. Midpoints of TDS ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as 25 - 30 and is not stored as a single number. tensile_modulus_mpa is published as 80 - 100 and is not stored as a single number. elongation_at_break_pct is published as 30 - 32 and is not stored as a single number. shore_hardness_d is published as 85 - 90 and is not stored as a single number. flexural_strength_mpa is published as 24 - 26 and is not stored as a single number. flexural_modulus_mpa is published as 500 - 600 and is not stored as a single number. viscosity_mpa_s is published as 450 - 650 and is not stored as a single number. density_g_cm3 is published as 1.05 - 1.1 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### Indirect Bonding Tray Resin (`structo-ibt`)
+Source: https://structo3d.net/wp-content/uploads/2025/12/Structo-IBT-resin-TDS.pdf
+- Tensile strength: 50 → None
+- Tensile modulus: 950 → None
+- Elongation at break: 25 → None
+- Flexural strength: 85 → None
+- Flexural modulus: 1900 → None
+- Shore D: 87.5 → None
+- Viscosity: 350 → None
+- Density: 1.1 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2025/12/Structo-IBT-resin-TDS.pdf'
+- Notes: 'Transparent resin for orthodontic bracket-placement trays (PN28042). Midpoints of TDS ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as 45 - 55 and is not stored as a single number. tensile_modulus_mpa is published as 900 - 1000 and is not stored as a single number. elongation_at_break_pct is published as 20 - 30 and is not stored as a single number. shore_hardness_d is published as 85 - 90 and is not stored as a single number. flexural_strength_mpa is published as 80 - 90 and is not stored as a single number. flexural_modulus_mpa is published as 1800 - 2000 and is not stored as a single number. viscosity_mpa_s is published as 300 - 400 and is not stored as a single number. density_g_cm3 is published as 1.05- 1.2 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### Precision Study Model Resin (Model X Rev C) (`structo-precision-study-model`)
+Source: https://structo3d.net/wp-content/uploads/2025/12/Structo-Precision-Study-Model-TDS.pdf
+- Tensile strength: 52.5 → None
+- Tensile modulus: 225 → None
+- Elongation at break: 21 → None
+- Flexural strength: 85 → None
+- Flexural modulus: 1950 → None
+- Shore D: 92.5 → None
+- Viscosity: 550 → None
+- Density: 1.08 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2025/12/Structo-Precision-Study-Model-TDS.pdf'
+- Notes: 'Study-model resin for clear-aligner workflows on DentaForm/ST-32 printers. TDS ranges recorded as midpoints; the 200-250 MPa tensile modulus on the sheet is inconsistent with the 1.9-2.0 GPa flexural modulus and is likely a typo.' → 'Official manufacturer source. tensile_strength_mpa is published as 50 - 55 and is not stored as a single number. tensile_modulus_mpa is published as 200 - 250 and is not stored as a single number. elongation_at_break_pct is published as 20 - 22 and is not stored as a single number. shore_hardness_d is published as 90- 95 and is not stored as a single number. flexural_strength_mpa is published as 80 - 90 and is not stored as a single number. flexural_modulus_mpa is published as 1900 - 2000 and is not stored as a single number. viscosity_mpa_s is published as 500 - 600 and is not stored as a single number. density_g_cm3 is published as 1.05 - 1.1 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### Rigid Denture Base Resin (`structo-denture-base-hard`)
+Source: https://structo3d.net/wp-content/uploads/2026/04/Structo-Denture-Base-Resin-TDS.pdf
+- Tensile strength: 47.5 → None
+- Tensile modulus: 350 → None
+- Elongation at break: 40 → None
+- Flexural strength: 55 → None
+- Flexural modulus: 1400 → None
+- Shore D: 82.5 → None
+- Viscosity: 575 → None
+- Density: 1.1 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2026/04/Structo-Denture-Base-Resin-TDS.pdf'
+- Notes: 'Pink denture-base resin (hard grade, PN80001); a high-impact variant is also offered. Midpoints of TDS ranges.' → "Official manufacturer source. tensile_strength_mpa is published as 45 - 50 and is not stored as a single number. tensile_modulus_mpa is published as 300 - 400 and is not stored as a single number. shore_hardness_d is published as 80 - 85 and is not stored as a single number. flexural_strength_mpa is published as 50 - 60 and is not stored as a single number. flexural_modulus_mpa is published as 1300 - 1500 and is not stored as a single number. viscosity_mpa_s is published as 500 - 650 and is not stored as a single number. density_g_cm3 is published as 1.05- 1.2 and is not stored as a single number. Same TDS also lists Denture Base (soft): tensile 2-4 MPa, modulus 190–200 MPa, elongation 80-130%, Shore 45 A, flexural strength NA, flexural modulus 205-250 MPa. Elongation text '40 80 -130' is not a single official value and is not stored. Previously stored estimates were removed because this official page does not print them as single values."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### Structomer Hard Splint (`structo-hard-splint`)
+Source: https://structo3d.net/wp-content/uploads/2026/05/Structomer-Hard-Splint-TDS.pdf
+- Tensile strength: 50 → None
+- Tensile modulus: 950 → None
+- Elongation at break: 22.5 → None
+- Flexural strength: 85 → None
+- Flexural modulus: 1800 → None
+- Shore D: 92.5 → None
+- Viscosity: 375 → None
+- Density: 1.1 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2026/05/Structomer-Hard-Splint-TDS.pdf'
+- Notes: 'Clear hard-splint resin (PN60007) for occlusal splints and nightguards; CE certified. Midpoints of TDS ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as 45 - 55 and is not stored as a single number. tensile_modulus_mpa is published as 900- 1000 and is not stored as a single number. elongation_at_break_pct is published as 20 - 25 and is not stored as a single number. shore_hardness_d is published as 90 - 95 and is not stored as a single number. flexural_strength_mpa is published as 80 - 90 and is not stored as a single number. flexural_modulus_mpa is published as 1700 - 1900 and is not stored as a single number. viscosity_mpa_s is published as 250 - 500 and is not stored as a single number. density_g_cm3 is published as 1.05- 1.2 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### Structomer Permanent Crown & Bridge (`structo-permanent-crown-bridge`)
+Source: https://structo3d.net/wp-content/uploads/2026/05/Permanent_CB-TDS.pdf
+- Tensile strength: 87.5 → None
+- Elongation at break: 5 → None
+- Flexural strength: 194 → None
+- Flexural modulus: 7900 → None
+- Shore D: 93 → None
+- Viscosity: 700 → None
+- Density: 1.65 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2026/05/Permanent_CB-TDS.pdf'
+- Notes: 'Highly filled (1.6-1.7 g/cm3) resin for long-term crowns, bridges, inlays, onlays, veneers and denture teeth; 180-208 MPa flexural strength. Midpoints of TDS ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as 85 -90 and is not stored as a single number. elongation_at_break_pct is published as 4 – 6.5 and is not stored as a single number. shore_hardness_d is published as 90 - 96 and is not stored as a single number. flexural_strength_mpa is published as 180 - 208 and is not stored as a single number. flexural_modulus_mpa is published as 7000 - 8800 and is not stored as a single number. viscosity_mpa_s is published as 500 - 900 and is not stored as a single number. density_g_cm3 is published as 1.6 - 1.7 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 0
+
+#### Surgical Guide Resin (`structo-surgical-guide`)
+Source: https://structo3d.net/wp-content/uploads/2025/12/Structo-Surgical-Guide-TDS.pdf
+- Tensile strength: 65 → None
+- Elongation at break: 35 → None
+- Flexural strength: 105 → None
+- Notched Izod: 17.5 → None
+- Shore D: 82.5 → None
+- Viscosity: 750 → None
+- Density: 1.15 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2025/12/Structo-Surgical-Guide-TDS.pdf'
+- Notes: 'Transparent implant drilling-template resin described as FDA and CE compliant. Midpoints of TDS ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as 60 - 70 and is not stored as a single number. elongation_at_break_pct is published as 30 - 40 and is not stored as a single number. shore_hardness_d is published as 80 - 85 and is not stored as a single number. flexural_strength_mpa is published as 100 - 110 and is not stored as a single number. izod_impact_notched_j_m is published as 15 - 20 and is not stored as a single number. viscosity_mpa_s is published as 500 - 1000 and is not stored as a single number. density_g_cm3 is published as 1.05- 1.25 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 0
+
+#### Temporary Crown & Bridge Resin (`structo-temporary-crown`)
+Source: https://structo3d.net/wp-content/uploads/2025/12/Structo-Temporary-CB-TDS.pdf
+- Tensile strength: 30 → None
+- Tensile modulus: 490 → None
+- Elongation at break: 6.5 → None
+- Flexural strength: 31 → None
+- Flexural modulus: 930 → None
+- Notched Izod: 32 → None
+- Shore D: 85 → None
+- Viscosity: 200 → None
+- Density: 1.1 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2025/12/Structo-Temporary-CB-TDS.pdf'
+- Notes: 'Shaded temporary restoration resin (PN60001). Midpoints of TDS ranges; the published 28-34 MPa flexural strength is far below the usual ISO 10477 requirement, so verify before use.' → 'Official manufacturer source. tensile_strength_mpa is published as 27 -33 and is not stored as a single number. tensile_modulus_mpa is published as 440 -540 and is not stored as a single number. elongation_at_break_pct is published as 6–7 and is not stored as a single number. shore_hardness_d is published as 80 - 90 and is not stored as a single number. flexural_strength_mpa is published as 28 - 34 and is not stored as a single number. flexural_modulus_mpa is published as 837 - 1020 and is not stored as a single number. izod_impact_notched_j_m is published as 29 -35 and is not stored as a single number. viscosity_mpa_s is published as 150 - 250 and is not stored as a single number. density_g_cm3 is published as 1.05- 1.2 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 0
+
+#### Tray Resin (`structo-tray`)
+Source: https://structo3d.net/wp-content/uploads/2025/12/Structo-Tray-Resin-TDS.pdf
+- Tensile strength: 35 → None
+- Elongation at break: 30 → None
+- Flexural strength: 42.5 → None
+- Notched Izod: 37.5 → None
+- Shore D: 84 → None
+- Viscosity: 500 → None
+- Density: 1.15 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2025/12/Structo-Tray-Resin-TDS.pdf'
+- Notes: 'Custom impression tray resin (5 kg only). Midpoints of TDS ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as 30 - 40 and is not stored as a single number. elongation_at_break_pct is published as 25- 35 and is not stored as a single number. shore_hardness_d is published as 80 - 88 and is not stored as a single number. flexural_strength_mpa is published as 40 - 45 and is not stored as a single number. izod_impact_notched_j_m is published as 35 - 40 and is not stored as a single number. viscosity_mpa_s is published as 350 - 650 and is not stored as a single number. density_g_cm3 is published as 1.05- 1.25 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 0
+
+#### Water Washable Resin (`structo-water-washable`)
+Source: https://structo3d.net/wp-content/uploads/2025/12/Structo-Water-washable-resin-TDS.pdf
+- Tensile strength: 23 → None
+- Tensile modulus: 232 → None
+- Elongation at break: 14 → None
+- Flexural strength: 19 → None
+- Flexural modulus: 330 → None
+- Shore D: 82.5 → None
+- Viscosity: 325 → None
+- Density: 1.1 → None
+- Datasheet URL: 'https://structo3d.net/dental-digital-dentistry/' → 'https://structo3d.net/wp-content/uploads/2025/12/Structo-Water-washable-resin-TDS.pdf'
+- Notes: 'Water-washable, thermoform-ready aligner model resin (no IPA). Midpoints of TDS ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as 20 - 26 and is not stored as a single number. tensile_modulus_mpa is published as 205- 260 and is not stored as a single number. elongation_at_break_pct is published as 12 - 16 and is not stored as a single number. shore_hardness_d is published as 80 - 85 and is not stored as a single number. flexural_strength_mpa is published as 18 - 20 and is not stored as a single number. flexural_modulus_mpa is published as 300 - 360 and is not stored as a single number. viscosity_mpa_s is published as 200 - 450 and is not stored as a single number. density_g_cm3 is published as 1.05- 1.2 and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### audioprint GR-1 (`pro3dure-audioprint-gr-1`)
+Source: https://www.pro3dure.com/media/50/36/6b/1728950937/POLY-EN_GR-1%20Gebrauchsanweisung_rev10.pdf?ts=1779279688
+- Tensile strength: 45 → None
+- Elongation at break: 12 → None
+- Flexural strength: 75 → None
+- Flexural modulus: 2000 → None
+- Shore D: 82 → None
+- Density: None → 1.1
+- Post-cure: 'UV flash unit' → 'Post curing (4 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/audiology/polymers/3d-print-resins/' → 'https://www.pro3dure.com/media/50/36/6b/1728950937/POLY-EN_GR-1%20Gebrauchsanweisung_rev10.pdf?ts=1779279688'
+- Notes: 'Lower-viscosity, UV-stabilised resin for hard earmolds and ITE shells on laser-SLA and 365–385 nm DLP systems; GR-1 | MSI adds biofilm-reducing surface technology. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Post curing (4 min.): inert atmosphere recommended'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 1
+
+#### audioprint GR-10 (`pro3dure-audioprint-gr-10`)
+Source: https://www.pro3dure.com/media/22/60/59/1728313895/poly-en_gr-10-gebrauchsanweisung_rev9.pdf?ts=1769439243
+- Tensile strength: 45 → None
+- Elongation at break: 10 → None
+- Flexural strength: 75 → None
+- Flexural modulus: 2000 → None
+- Shore D: 82 → None
+- Density: None → 1.1
+- Post-cure: 'UV flash unit' → 'Post curing (4 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/audiology/polymers/3d-print-resins/' → 'https://www.pro3dure.com/media/22/60/59/1728313895/poly-en_gr-10-gebrauchsanweisung_rev9.pdf?ts=1769439243'
+- Notes: '405 nm sibling of GR-1 for hard earmolds and IE shells, beige-opaque and many signal colours; GR-10 | MSI variant. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Post curing (4 min.): inert atmosphere recommended'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 1
+
+#### audioprint GR-10.2 (`pro3dure-audioprint-gr-10-2`)
+Source: https://www.pro3dure.com/media/5b/d7/30/1769439120/GR-10.2%20Gebrauchsanweisung_rev1.pdf?ts=1769440753
+- Elongation at break: 15 → None
+- Flexural strength: 70 → None
+- Flexural modulus: 1900 → None
+- Shore D: 80 → None
+- Density: None → 1.1
+- Post-cure: 'UV flash unit' → 'Post curing (2 x 4000 flashes - Otoflash G171)'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/audiology/polymers/3d-print-resins/' → 'https://www.pro3dure.com/media/5b/d7/30/1769439120/GR-10.2%20Gebrauchsanweisung_rev1.pdf?ts=1769440753'
+- Notes: 'TPO-free hard-shell resin for thin-walled earmolds; pro3dure claims up to 60× the crack resistance of established hard shell materials. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Post curing (2 x 4000 flashes - Otoflash G171)'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
+#### audioprint GR-11.1 (`pro3dure-audioprint-gr-11-1`)
+Source: https://www.pro3dure.com/media/8c/51/c6/1769510938/POLY-EN_GR-11.1%20Gebrauchsanweisung_rev4_(1).pdf?ts=1769510952
+- Elongation at break: 25 → None
+- Flexural strength: 65 → None
+- Flexural modulus: 1700 → None
+- Shore D: 78 → 80
+- Density: None → 1.1
+- Post-cure: 'UV flash unit' → 'Post curing (5 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/audiology/polymers/3d-print-resins/' → 'https://www.pro3dure.com/media/8c/51/c6/1769510938/POLY-EN_GR-11.1%20Gebrauchsanweisung_rev4_(1).pdf?ts=1769510952'
+- Notes: 'Fracture-tough earmold resin: ~10× total work of fracture, 5× elongation and 3× impact strength vs. classic hard shells, survives 100 torsional load cycles; TPO-free, MSI variant available. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Post curing (5 min.): inert atmosphere recommended Flexural strain at break ≥ 15 % (ISO 178) is printed; not stored as tensile elongation.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 2
+
+#### printodent GR-10 guide (`pro3dure-printodent-gr-10-guide`)
+Source: https://www.pro3dure.com/media/ac/d5/86/1780399294/Modul%201-EN-printodent%20GR-10%20guide%20Gebrauchsanweisung_rev19.pdf?ts=1780399304
+- Elongation at break: 10 → None
+- Flexural strength: 85 → None
+- Flexural modulus: 2000 → None
+- Shore D: 82 → None
+- Post-cure: 'Otoflash / UV box 2 × 2000 flashes' → 'Post curing (4 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/dental/polymers/3d-printing-resins/' → 'https://www.pro3dure.com/media/ac/d5/86/1780399294/Modul%201-EN-printodent%20GR-10%20guide%20Gebrauchsanweisung_rev19.pdf?ts=1780399304'
+- Notes: "pro3dure's flagship guide/splint resin: exceptional elongation and transparency for its class, steam-sterilisable. Also sold as GR-10 guide | MSI with biofilm-reducing surface technology. Numbers are class-typical estimates." → 'Official manufacturer source. Cure state: Post curing (4 min.): inert atmosphere recommended Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### printodent GR-13 model (`pro3dure-printodent-gr-13-model`)
+Source: https://www.pro3dure.com/media/9e/6a/da/1782125712/POLY-EN-printodent%20GR-13_model%20Gebrauchsanweisung_rev9.pdf?ts=1782125718
+- Elongation at break: 5 → None
+- Flexural strength: 80 → None
+- Flexural modulus: 2200 → None
+- Shore D: 84 → 80
+- Viscosity: None → 1000
+- Post-cure: 'UV box 10 min' → 'Post curing (4 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/dental/polymers/3d-printing-resins/' → 'https://www.pro3dure.com/media/9e/6a/da/1782125712/POLY-EN-printodent%20GR-13_model%20Gebrauchsanweisung_rev9.pdf?ts=1782125718'
+- Notes: "Dimensionally stable model resin in three colour variants with thermal stability for thermoforming; GR-13.1/13.2 are orthodontic look-and-feel variants, GR-13.3 'model release' has an integrated separating effect. Estimates." → 'Official manufacturer source. Cure state: Post curing (4 min.): inert atmosphere recommended Flexural strain at break 10 % (ISO 178) is printed; not stored as tensile elongation.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 2
+
+#### printodent GR-14.2 denture HI (`pro3dure-printodent-gr-14-2-denture-hi`)
+Source: https://www.pro3dure.com/media/67/81/65/1782137577/Modul%201-EN-printodent%20GR-14.2%20denture%20HI%20Gebrauchsanweisung_rev16.pdf?ts=1782137582
+- Flexural strength: 85 → None
+- Flexural modulus: 2300 → None
+- Shore D: 80 → None
+- Water absorption: 0.25 → None
+- Shrinkage: 1 → None
+- Post-cure: 'UV box 10–15 min' → 'Post curing (10 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/dental/polymers/3d-printing-resins/' → 'https://www.pro3dure.com/media/67/81/65/1782137577/Modul%201-EN-printodent%20GR-14.2%20denture%20HI%20Gebrauchsanweisung_rev16.pdf?ts=1782137582'
+- Notes: 'High-impact denture base meeting ISO 20795-1:2013; pro3dure states water absorption <25 µg/mm³ and shrinkage <1 %. Flexural values are ISO 20795-1-class estimates. GR-14.3 HI | MSI adds a thermo effect and biofilm reduction.' → 'Official manufacturer source. Cure state: Post curing (10 min.): inert atmosphere recommended Water absorption ≤ 32 µg/mm3 and solubility ≤ 1.6 µg/mm3 (ISO 20795-1), not a percent. Fracture toughness ≥ 1.9 MPa·m^1/2; total work of fracture ≥ 900 J/m2. Shrinkage is not printed on this IFU. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### printodent GR-15 gingiva (`pro3dure-printodent-gr-15-gingiva`)
+Source: https://www.pro3dure.com/media/8f/b5/96/1782137540/GR-15%20gingiva%20Gebrauchsanweisung%20(D_E)_rev9.pdf?ts=1782137546
+- Tensile strength: 5 → None
+- Elongation at break: 80 → None
+- Shore A: 70 → 60
+- Density: None → 1.1
+- Post-cure: 'UV box 10 min' → 'Postcured 3-4 min in CD-1 or CD-2 in a protective gas atmosphere'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/dental/polymers/3d-printing-resins/' → 'https://www.pro3dure.com/media/8f/b5/96/1782137540/GR-15%20gingiva%20Gebrauchsanweisung%20(D_E)_rev9.pdf?ts=1782137546'
+- Notes: 'Flexible gingiva-mask resin with natural gingival colour, printed directly onto implant models. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Postcured 3-4 min in CD-1 or CD-2 in a protective gas atmosphere Viscosity ca. 2,5 Pa·s is printed; not converted into viscosity_mpa_s because the quote check cannot show 2500.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 2
+
+#### printodent GR-17.1 temporary lt (`pro3dure-printodent-gr-17-1-temporary-lt`)
+Source: https://www.pro3dure.com/media/15/c3/dc/1793006132/Modul%201-EN-printodent%20GR-17.1%20temporary%20lt%20Gebrauchsanweisung_rev11.pdf?ts=1793006137
+- Flexural strength: 112 → None
+- Flexural modulus: 5000 → None
+- Shore D: 88 → None
+- Post-cure: 'UV box 10 min' → 'Post curing (10 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/dental/polymers/3d-printing-resins/' → 'https://www.pro3dure.com/media/15/c3/dc/1793006132/Modul%201-EN-printodent%20GR-17.1%20temporary%20lt%20Gebrauchsanweisung_rev11.pdf?ts=1793006137'
+- Notes: 'Long-term temporary C&B resin in 7 shades: pro3dure quotes flexural strength 112 MPa (ISO 4049) and flexural modulus >5000 MPa; combines with the GR-14 denture series for printed full dentures. Shore D estimated.' → 'Official manufacturer source. Cure state: Post curing (10 min.): inert atmosphere recommended Inorganic filler 40.0 m-%. Water absorption and solubility are marked complies with DIN EN ISO 10477, no microgram value. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 0
+
+#### printodent GR-18.1 IB (`pro3dure-printodent-gr-18-1-ib`)
+Source: https://www.pro3dure.com/media/2a/16/12/1782137670/GR-18.1%20Gebrauchsanweisung_rev7.pdf?ts=1782137695
+- Tensile strength: 8 → 6.2
+- Elongation at break: 60 → 50
+- Shore A: 85 → None
+- Shore D: None → 40
+- Post-cure: 'UV box 10 min' → 'Post curing (10 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/dental/polymers/3d-printing-resins/' → 'https://www.pro3dure.com/media/2a/16/12/1782137670/GR-18.1%20Gebrauchsanweisung_rev7.pdf?ts=1782137695'
+- Notes: 'Flexible transparent indirect-bonding-tray resin with high tear strength. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Post curing (10 min.): inert atmosphere recommended Viscosity ca. 2.5 Pa·s at 23°C (DIN 53019-1). Shore value on the IFU is Shore D, not Shore A.'
+- Data confidence: 'estimated' → 'datasheet'
+
+#### printodent GR-19.1 OA (`pro3dure-printodent-gr-19-1-oa`)
+Source: https://www.pro3dure.com/media/d6/00/ed/1782126191/Modul%201-EN-printodent%20GR-19.1%20OA%20Gebrauchsanweisung_rev5.pdf?ts=1782126196
+- Elongation at break: 20 → None
+- Flexural strength: 60 → None
+- Flexural modulus: 1500 → None
+- Shore D: 75 → 80
+- Post-cure: 'UV box 10 min' → 'Post curing (4 min.): inert atmosphere recommended'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/dental/polymers/3d-printing-resins/' → 'https://www.pro3dure.com/media/d6/00/ed/1782126191/Modul%201-EN-printodent%20GR-19.1%20OA%20Gebrauchsanweisung_rev5.pdf?ts=1782126196'
+- Notes: 'Hard-elastic orthodontic splint resin with a thermo effect (softens in warm water for comfortable insertion); MSI variant available. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Post curing (4 min.): inert atmosphere recommended Water absorption ≤ 32 µg/mm3 (ISO 20795-2).'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 1
+
+#### printodent GR-22 flex (`pro3dure-printodent-gr-22-flex`)
+Source: https://www.pro3dure.com/media/70/0a/3d/1785134981/POLY-EN-printodent%20GR-22%20flex%20Gebrauchsanweisung_rev10.pdf?ts=1785134986
+- Elongation at break: 40 → None
+- Flexural strength: 45 → None
+- Flexural modulus: 1000 → None
+- Shore D: 70 → None
+- Post-cure: 'UV box 10 min' → 'Post curing (2 x 2500 flashes – otoflash G171)'
+- Datasheet URL: 'https://www.pro3dure.com/en/products/dental/polymers/3d-printing-resins/' → 'https://www.pro3dure.com/media/70/0a/3d/1785134981/POLY-EN-printodent%20GR-22%20flex%20Gebrauchsanweisung_rev10.pdf?ts=1785134986'
+- Notes: 'Flexible splint resin with unique impact resistance and high elongation at break, thermo effect and optional snap-on capability. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Post curing (2 x 2500 flashes – otoflash G171) Water absorption ≤ 32 µg/mm3 and solubility ≤ 5 µg/mm3 (ISO 20795-2). Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 0
+
+#### DentaBASE (`asiga-dentabase`)
+Source: https://myaccount.asiga.com/media/public/Materials/DentaBASE/IFU/Asiga-DentaBASE-IFU-en-Rev11-EffectiveDate10072025.pdf
+- Flexural strength: 85 → None
+- Flexural modulus: 2200 → None
+- Datasheet URL: 'https://www.asiga.com/materials-dental/' → 'https://myaccount.asiga.com/media/public/Materials/DentaBASE/IFU/Asiga-DentaBASE-IFU-en-Rev11-EffectiveDate10072025.pdf'
+- Notes: 'Class IIa stain-resistant denture-base resin. Class-typical values; TDS not read.' → 'Official manufacturer source. IFU says the resin meets ISO 20795-1:2013 mechanical requirements and does not print flexural numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### DentaCAST (`asiga-dentacast`)
+Source: https://www.asiga.com/materials-dental/
+- Shore D: 80 → None
+- Notes: 'Ash-free dental casting resin for partial frameworks and copings. Hardness class-typical.' → 'Official manufacturer source. Materials page calls DentaCAST an Ash-Free direct-cast material without a measured ash number or Shore value. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 1 → 0
+
+#### DentaGUIDE (`asiga-dentaguide`)
+Source: https://myaccount.asiga.com/media/public/Materials/DentaGUIDE/IFU/Asiga-DentaGUIDE-IFU-en-Rev10-EffectiveDate30012024.pdf
+- Flexural strength: 85 → None
+- Flexural modulus: 2200 → None
+- Shore D: 85 → None
+- Datasheet URL: 'https://www.asiga.com/materials-dental/' → 'https://myaccount.asiga.com/media/public/Materials/DentaGUIDE/IFU/Asiga-DentaGUIDE-IFU-en-Rev10-EffectiveDate30012024.pdf'
+- Notes: 'Class I clear surgical-guide resin, autoclavable at 121 °C, optimised for 385 nm. Mechanical values are class-typical estimates.' → 'Official manufacturer source. IFU describes surgical-guide use and Otoflash post-cure and prints no flexural or Shore numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### DentaMODEL (`asiga-dentamodel`)
+Source: https://myaccount.asiga.com/media/public/Materials/DentaMODEL/IFU/Asiga-DentaMODEL-IFU-en-Rev09-EffectiveDate30012024.pdf
+- Flexural modulus: 2000 → None
+- Shore D: 85 → None
+- Datasheet URL: 'https://www.asiga.com/materials-dental/' → 'https://myaccount.asiga.com/media/public/Materials/DentaMODEL/IFU/Asiga-DentaMODEL-IFU-en-Rev09-EffectiveDate30012024.pdf'
+- Notes: 'Stone-coloured model resin for fixed and removable prosthetic models; DentaSTUDY (white) and DentaFORM (thermoforming) are siblings. Class-typical values.' → 'Official manufacturer source. IFU prints no flexural modulus or Shore number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### DentaTOOTH (`asiga-dentatooth`)
+Source: https://www.asiga.com/materials-dental/
+- Flexural strength: 110 → None
+- Flexural modulus: 2800 → None
+- Notes: 'Class IIa wear- and stain-resistant denture-teeth resin in Vita shades; pairs with DentaBASE. Class-typical values.' → 'Official manufacturer source. Dental materials page describes DentaTOOTH and prints no flexural numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### DentaTRAY (`asiga-dentatray`)
+Source: https://www.asiga.com/materials-dental/
+- Flexural strength: 80 → None
+- Flexural modulus: 2000 → None
+- Shore D: 84 → None
+- Notes: 'Class I rigid impression-tray resin in turquoise or orange. Class-typical values.' → 'Official manufacturer source. Dental materials page describes DentaTRAY and prints no flexural or Shore numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 3 → 0
+
+#### FusionGRAY (`asiga-fusiongray`)
+Source: https://myaccount.asiga.com/media/public/Materials/FusionGRAY/IFU/Asiga-FusionGRAY-IFU-en-Rev09-EffectiveDate30012024.pdf
+- Tensile strength: 65 → None
+- Tensile modulus: 3500 → None
+- Elongation at break: 3 → None
+- Shore D: 88 → None
+- HDT 0.45 MPa: 150 → None
+- Datasheet URL: 'https://www.asiga.com/materials-industrial/' → 'https://myaccount.asiga.com/media/public/Materials/FusionGRAY/IFU/Asiga-FusionGRAY-IFU-en-Rev09-EffectiveDate30012024.pdf'
+- Notes: 'Heat-resistant tooling resin stated stable at 160 °C for injection-mould inserts. Mechanical values are class-typical estimates.' → 'Official manufacturer source. IFU prints no tensile, elongation, Shore, or HDT numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### PlasGRAY V2 (`asiga-plasgray-v2`)
+Source: https://myaccount.asiga.com/media/public/Materials/PlasGRAY/IFU/Asiga-PlasGRAY-IFU-en-Rev09-EffectiveDate30012024.pdf
+- Tensile strength: 48 → None
+- Elongation at break: 8 → None
+- Flexural strength: 75 → None
+- Flexural modulus: 1850 → None
+- Shore D: 82 → None
+- Datasheet URL: 'https://www.asiga.com/materials-industrial/' → 'https://myaccount.asiga.com/media/public/Materials/PlasGRAY/IFU/Asiga-PlasGRAY-IFU-en-Rev09-EffectiveDate30012024.pdf'
+- Notes: 'General-purpose grey with smooth matte finish; PlasWHITE (ABS/PP-like) and PlasPINK are siblings. Class-typical values; TDS not read.' → 'Official manufacturer source. PlasGRAY IFU prints no tensile, flexural, elongation, or Shore numbers. The file is the PlasGRAY IFU, not a separate V2 datasheet. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### SuperWAX (`asiga-superwax`)
+Source: https://www.asiga.com/materials-jewellery/
+- Shore D: 55 → None
+- Notes: "Asiga's wax 3D printing material; melts out like conventional wax before burnout. Hardness is a class-typical estimate." → 'Official manufacturer source. Jewellery page describes SuperWAX as melting like conventional wax and prints no Shore number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 1 → 0
+
+#### Rodin BioArch RPD (`pac-dent-rodin-bioarch-rpd`)
+Source: https://cdn.prod.website-files.com/6658caa04adfae7600225370/699e36b2d0f1b2da4dbdfd30_TDS%20-%20BioArch.pdf
+- Elongation at break: 20 → None
+- Flexural strength: 70 → None
+- Flexural modulus: 1500 → None
+- Shore D: 75 → None
+- Shelf life: 36 → None
+- Post-cure: 'Rodin Chroma Flash' → 'post-processing in Otoflash for 5000 flashes'
+- Datasheet URL: 'https://www.rodin-3d.com/resin-products' → 'https://cdn.prod.website-files.com/6658caa04adfae7600225370/699e36b2d0f1b2da4dbdfd30_TDS%20-%20BioArch.pdf'
+- Notes: 'Flexible resin for printed partial-denture frameworks/bases. Values are estimates.' → 'Official manufacturer source. Cure state: post-processing in Otoflash for 5000 flashes flexural_strength_mpa is published as 42.0 - 45.0 and is not stored as a single number. flexural_modulus_mpa is published as 600 - 670 and is not stored as a single number. tensile_strength_mpa is published as 36.0 - 38.0 and is not stored as a single number. tensile_modulus_mpa is published as 250 - 300 and is not stored as a single number. viscosity_mpa_s is published as 2000 - 2500 and is not stored as a single number. Fracture toughness Kmax 2.3-3.0; work of fracture 8000-9000 J/m^2; water solubility <1 µg/mm3; water sorption <5 µg/mm3 (ISO 4049). Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### Rodin Bite Tray (`pac-dent-rodin-bite-tray`)
+Source: https://www.rodin-3d.com/products/bite-tray
+- Flexural strength: 70 → None
+- Flexural modulus: 1800 → None
+- Shore D: 80 → None
+- Price USD/L: 285 → None
+- Notes: 'Custom bite and impression trays (2 mm minimum wall), $260.70 per kg. Values are estimates.' → 'Official manufacturer source. Shop price is per 1 kg bottle, not USD per litre. IFU has no mechanical property table.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 1
+
+#### Rodin Denture Base 2.0 (`pac-dent-rodin-denture-base-2-0`)
+Source: https://cdn.prod.website-files.com/6658caa04adfae7600225370/66c7a7593c7d053a89ba79c4_TDS-RODIN-Denture-Base-2.0.pdf
+- Flexural strength: 130 → None
+- Flexural modulus: 2600 → None
+- Shore D: 82 → None
+- Water absorption: 0.3 → None
+- Price USD/L: 450 → None
+- Shelf life: 36 → None
+- Post-cure: 'Rodin Chroma Flash' → 'post-processing in Otoflash for 5000 flashes'
+- Datasheet URL: 'https://www.rodin-3d.com/products/denture-base-2-0' → 'https://cdn.prod.website-files.com/6658caa04adfae7600225370/66c7a7593c7d053a89ba79c4_TDS-RODIN-Denture-Base-2.0.pdf'
+- Notes: 'Class II denture base with flexural strength 130 MPa (Pac-Dent) and high fracture toughness; modulus/Shore D estimated. $417.75 per 1 kg.' → 'Official manufacturer source. Cure state: post-processing in Otoflash for 5000 flashes flexural_strength_mpa is published as 114 - 130 and is not stored as a single number. flexural_modulus_mpa is published as 2063 - 2826 and is not stored as a single number. tensile_strength_mpa is published as 98 -107 and is not stored as a single number. tensile_modulus_mpa is published as 600 - 800 and is not stored as a single number. viscosity_mpa_s is published as 1300 - 2400 and is not stored as a single number. Water sorption < 15 µg/mm3 and solubility <1 µg/mm3 (ISO 4049), not a percent. Fracture toughness 3.9-4.8; work of fracture 5369-5640 J/m^2. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### Rodin Flexisplint (`pac-dent-rodin-flexisplint`)
+Source: https://cdn.prod.website-files.com/6658caa04adfae7600225370/68e6a39c3867e9c7c8e3a185_TDS-FLEXI-SPLINT.pdf
+- Elongation at break: 30 → None
+- Flexural strength: 50 → None
+- Flexural modulus: 1100 → None
+- Shore D: 72 → None
+- Price USD/L: 390 → None
+- Shelf life: 36 → None
+- Post-cure: 'Rodin Chroma Flash' → 'post-processing in Otoflash for 5000 flashes'
+- Datasheet URL: 'https://www.rodin-3d.com/products/flexisplint' → 'https://cdn.prod.website-files.com/6658caa04adfae7600225370/68e6a39c3867e9c7c8e3a185_TDS-FLEXI-SPLINT.pdf'
+- Notes: 'Comfort night guards, occlusal splints and snoring appliances; $357.73 per kg. Estimates.' → 'Official manufacturer source. Cure state: post-processing in Otoflash for 5000 flashes flexural_strength_mpa is published as 18 - 32 MPa and is not stored as a single number. flexural_modulus_mpa is published as 276 - 393 MPa and is not stored as a single number. elongation_at_break_pct is published as 70% - 95% and is not stored as a single number. shore_hardness_a is published as 70 - 90 Shore A and is not stored as a single number. tensile_strength_mpa is published as 28 - 40 MPa and is not stored as a single number. tensile_modulus_mpa is published as 198 -286 MPa and is not stored as a single number. viscosity_mpa_s is published as 800 - 1100 cP and is not stored as a single number. Hardness is Shore A 70-90, not Shore D. Water sorption < 20 µg/mm3 (ISO 4049). Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 0
+
+#### Rodin RapidCeram (`pac-dent-rodin-rapidceram`)
+Source: https://cdn.prod.website-files.com/6658caa04adfae7600225370/695ef618134c9e71546adfdb_TDS-RapidCeram_.pdf
+- Flexural strength: 160 → 140
+- Flexural modulus: 5000 → 6700
+- Shore D: 90 → None
+- Price USD/L: 1900 → None
+- Shelf life: 24 → None
+- Datasheet URL: 'https://www.rodin-3d.com/products/rapidceram' → 'https://cdn.prod.website-files.com/6658caa04adfae7600225370/695ef618134c9e71546adfdb_TDS-RapidCeram_.pdf'
+- Notes: 'Same-day ceramic nanohybrid (>51 % filler) for single crowns and long-term provisionals; 300 g $490, 600 g $749. Mechanical values are estimates.' → 'Official manufacturer source. density_g_cm3 is published as 1.55 - 1.65 g/cm3 and is not stored as a single number. viscosity_mpa_s is published as 800 - 1400 cP and is not stored as a single number. Bi-axial flexural strength 150-181 MPa (ISO 6872:2015). Filler content 53 ± 2%. Fracture toughness 2.4 ± 0.5 MPa·m^1/2. Water sorption < 15 µg/mm3.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 2
+
+#### Rodin Sculpture 2.0 (`pac-dent-rodin-sculpture-2-0`)
+Source: https://cdn.prod.website-files.com/6658caa04adfae7600225370/66c7a7598831f40889c9ab46_TDS-Sculpture-2.0.pdf
+- Flexural strength: 200 → None
+- Flexural modulus: 6000 → None
+- Shore D: 92 → None
+- Density: 1.7 → None
+- Price USD/L: 1150 → None
+- Shelf life: 24 → None
+- Post-cure: 'Rodin Chroma Flash / nitrogen cure' → 'all samples cured with Otoflash at 5000flashes'
+- Datasheet URL: 'https://www.rodin-3d.com/products/sculpture' → 'https://cdn.prod.website-files.com/6658caa04adfae7600225370/66c7a7598831f40889c9ab46_TDS-Sculpture-2.0.pdf'
+- Notes: 'Zirconia-infused ceramic hybrid with >60 % filler; Pac-Dent quotes biaxial flexural strength >200 MPa (ISO 6872). Modulus, Shore D and density are estimates. 1.2 kg $876.50, 600 g $437.70, 300 g $328.' → 'Official manufacturer source. Cure state: all samples cured with Otoflash at 5000flashes flexural_strength_mpa is published as 160 - 195 MPa and is not stored as a single number. flexural_modulus_mpa is published as 11700 - 14400 MPa and is not stored as a single number. density_g_cm3 is published as 1.78 - 1.82 g/cm3 and is not stored as a single number. viscosity_mpa_s is published as 3000 - 4500 cP and is not stored as a single number. Bi-axial flexural strength 184-200 MPa (ISO 6872:2015). Vickers hardness 44. Water sorption < 15 µg/mm3. Fracture toughness 2.9 ± 0.5 MPa·m^1/2. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### Rodin Splint 2.0 (`pac-dent-rodin-splint-2-0`)
+Source: https://www.rodin-3d.com/products/splint-2-0
+- Flexural strength: 90 → None
+- Flexural modulus: 2300 → None
+- Shore D: 83 → None
+- Price USD/L: 390 → None
+- Notes: 'Crystal-clear rigid splint/nightguard/retainer resin for long-term intraoral use; $357.73 per kg. Values are estimates.' → 'Official manufacturer source. Product page and IFU publish no flexural or Shore numbers. Price is per 1 kg, not per litre.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 1
+
+#### Rodin Surgical Guide 2.0 (`pac-dent-rodin-surgical-guide-2-0`)
+Source: https://cdn.prod.website-files.com/6658caa04adfae7600225370/66c7a759854833de6d86aade_TDS-RODIN-Surgical-Guide-2.0.pdf
+- Flexural strength: 90 → None
+- Flexural modulus: 2300 → None
+- Shore D: 83 → None
+- Price USD/L: 245 → None
+- Shelf life: 36 → None
+- Post-cure: 'Rodin Chroma Flash' → 'post-processing in Otoflash for 5000 flashes'
+- Datasheet URL: 'https://www.rodin-3d.com/products/surgical-guide-2-0' → 'https://cdn.prod.website-files.com/6658caa04adfae7600225370/66c7a759854833de6d86aade_TDS-RODIN-Surgical-Guide-2.0.pdf'
+- Notes: 'Full-arch and quadrant guides, shatter-resistant and autoclave-stable; $225.23 per kg. Values are estimates.' → 'Official manufacturer source. Cure state: post-processing in Otoflash for 5000 flashes flexural_strength_mpa is published as 120 - 132 and is not stored as a single number. flexural_modulus_mpa is published as 2038 - 2716 and is not stored as a single number. tensile_strength_mpa is published as 100 - 105 and is not stored as a single number. tensile_modulus_mpa is published as 542 - 684 and is not stored as a single number. viscosity_mpa_s is published as 400 - 800 and is not stored as a single number. Water sorption < 15 µg/mm3 (ISO 4049). Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### Rodin Titan (`pac-dent-rodin-titan`)
+Source: https://cdn.prod.website-files.com/6658caa04adfae7600225370/66c7a75955cda2a0bc076e47_TDS-Rodin-Titan-040124.pdf
+- Flexural strength: 170 → None
+- Flexural modulus: 4500 → None
+- Shore D: 90 → None
+- Price USD/L: 1600 → None
+- Shelf life: 24 → None
+- Post-cure: 'Rodin Chroma Flash / nitrogen cure' → 'all samples cured with Otoflash at 5000flashes'
+- Datasheet URL: 'https://www.rodin-3d.com/products/titan' → 'https://cdn.prod.website-files.com/6658caa04adfae7600225370/66c7a75955cda2a0bc076e47_TDS-Rodin-Titan-040124.pdf'
+- Notes: 'Ceramic nanohybrid (>51 % filler) with a lowered modulus for full-arch provisionals and hybrid dentures; three-point flexural strength 170 MPa (Pac-Dent). Modulus/Shore D estimated. 1.2 kg $1285.71, 600 g $642.21.' → 'Official manufacturer source. Cure state: all samples cured with Otoflash at 5000flashes flexural_strength_mpa is published as 133 - 152 MPa and is not stored as a single number. flexural_modulus_mpa is published as 3800 - 4700 MPa and is not stored as a single number. density_g_cm3 is published as 1.55 - 1.65 g/cm3 and is not stored as a single number. viscosity_mpa_s is published as 2000 - 3000 cP and is not stored as a single number. Bi-axial flexural strength 141-170 MPa (ISO 6872:2015). Vickers hardness 36. Water sorption < 20 µg/mm3. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### Rodin TruModel (`pac-dent-rodin-trumodel`)
+Source: https://cdn.prod.website-files.com/6658caa04adfae7600225370/69b8497cb1c0683033f07f97_c9d9e5a4115d7e963fb82706b5109b3c_TDS-TruModel.pdf
+- Flexural strength: 80 → None
+- Flexural modulus: 2200 → None
+- Shore D: 84 → None
+- Price USD/L: 65 → None
+- Shelf life: 36 → None
+- Post-cure: 'Rodin Chroma Flash' → 'post-processing in Otoflash for 5000 flashes'
+- Datasheet URL: 'https://www.rodin-3d.com/products/trumodel' → 'https://cdn.prod.website-files.com/6658caa04adfae7600225370/69b8497cb1c0683033f07f97_c9d9e5a4115d7e963fb82706b5109b3c_TDS-TruModel.pdf'
+- Notes: 'Economy model resin (±50 µm accuracy on validated printers), $59 per kg / $222 per 4 kg. Values are estimates.' → 'Official manufacturer source. Cure state: post-processing in Otoflash for 5000 flashes flexural_modulus_mpa is published as 4000 - 5000 MPa and is not stored as a single number. tensile_strength_mpa is published as 75 - 85 MPa and is not stored as a single number. tensile_modulus_mpa is published as 500 - 800 MPa and is not stored as a single number. viscosity_mpa_s is published as 600 - 900 cP and is not stored as a single number. Water sorption < 15 µg/mm3 (ISO 4049). Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### Castable 2 (`sprintray-castable-2`)
+Source: https://sprintray.com/en-uk-mother/3d-printing-products/sprintray-resins/
+- Flexural strength: 68 → None
+- Datasheet URL: 'https://sprintray.com/dental-3d-printing-materials/' → 'https://sprintray.com/en-uk-mother/3d-printing-products/sprintray-resins/'
+- Notes: "Castable pattern resin for crowns, bridges and RPD frameworks. EU listing ('Castable Red') gives flexural 68 MPa; modulus not published." → 'Official manufacturer source. Castable 2 section prints no flexural number. EU Castable Red on the same page is a different listing and prints 68 MPa; that number is not used for Castable 2. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 1 → 0
+
+#### Ceramic Crown (`sprintray-ceramic-crown`)
+Source: https://sprintray.com/dental-3d-printing-materials/
+- Flexural strength: 150 → None
+- Flexural modulus: 7800 → None
+- Notes: "Ceramic-filled resin for definitive single crowns, partial crowns and veneers; flexural ~150 MPa / 7800 MPa, shear bond strength 34.7 MPa. Successor marketed as 'SprintRay Crown' (A1-D3 shades, 1936 N breaking load) - not entered separately." → 'Official manufacturer source. Shear bond strength SPRINTRAY CERAMIC CROWN 34.7 MPA is printed. Flexural strength and flexural modulus are not. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 0
+
+#### Denture Teeth (`sprintray-denture-teeth`)
+Source: https://sprintray.com/en-uk/3d-printing-products/sprintray-resins/
+- Datasheet URL: 'https://sprintray.com/dental-3d-printing-materials/' → 'https://sprintray.com/en-uk/3d-printing-products/sprintray-resins/'
+- Notes: "Denture tooth / long-term temporary resin (EU name 'Temporary Crown and Teeth'): flexural 112 MPa. Modulus not published. Being replaced by Apex Teeth in the US." → 'Official manufacturer source. UK resins page lists this as SprintRay EU Temporary Crown and Teeth, including denture teeth.'
+- Data confidence: 'approximate' → 'datasheet'
+
+#### Gingiva Mask (`sprintray-gingiva-mask`)
+Source: https://sprintray.com/en-uk-mother/3d-printing-products/sprintray-resins/
+- Elongation at break: 60 → None
+- Shore A: 50 → None
+- Datasheet URL: 'https://sprintray.com/dental-3d-printing-materials/' → 'https://sprintray.com/en-uk-mother/3d-printing-products/sprintray-resins/'
+- Notes: 'Soft pink gingiva-mask resin for implant/restorative models. SprintRay does not publish mechanical data; Shore A and elongation are class-typical estimates.' → 'Official manufacturer source. Gingiva Mask section describes tear resistance and flexibility and prints no Shore or elongation number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+#### IDB 2 (`sprintray-idb-2`)
+Source: https://sprintray.com/dental-3d-printing-materials/
+- Elongation at break: None → 55
+- Shore A: None → 70
+- Notes: 'Second-generation indirect bonding tray resin: tensile 3 MPa, tensile modulus 9 MPa (SprintRay). Still sold alongside IDB 3.' → 'Official manufacturer source. The UK mother resins page prints a separate IDB 2 elongation of 40% next to a Formlabs comparison. The US materials page property labels are the values stored here.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 2 → 4
+
+#### NightGuard Flex (`sprintray-nightguard-flex`)
+Source: https://sprintray.com/dental-3d-printing-materials/
+- Notched Izod: 118 → None
+- Notes: "First-generation flexible nightguard resin, 44 min full arch. SprintRay quotes impact strength 118 J/m (test method not stated, assumed notched Izod); Shore D 57.5 and elongation 30 % from SprintRay's Flex 1 vs Flex 2 comparison. Superseded by NightGuard Flex 2." → 'Official manufacturer source. NightGuard Flex section prints impact strength 118 J/m with no test method. The Flex 2 comparison prints FLEX 1 impact 85.7 J/m. Neither line is labeled notched Izod, so izod_impact_notched_j_m is left unset. FLEX 1 on the NightGuard comparison is the predecessor NightGuard Flex: elongation 30% and Shore D 57.5. Impact 118 J/m is not labeled notched Izod and is not stored.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 2
+
+#### KeyDenture Base (`keystone-keydenture-base`)
+Source: https://keyprint.keystoneindustries.com/wp-content/uploads/2025/06/tds_keydenturebase_2025-1.pdf
+- Elongation at break: 50 → None
+- Flexural modulus: 2500 → None
+- Viscosity: 1700 → None
+- Shelf life: 36 → None
+- Datasheet URL: 'https://keyprint.keystoneindustries.com/keydenture-base/' → 'https://keyprint.keystoneindustries.com/wp-content/uploads/2025/06/tds_keydenturebase_2025-1.pdf'
+- Notes: 'High-impact 3D denture base in four Diamond D shades. Catalog (ISO 20795-1): flexural modulus 2000-3000 MPa, max stress intensity factor 1.9-2.5 MPa*m^0.5, total work of fracture 2500-5000 J/m2, sorption 31.7 ug/mm3, solubility 0.8 ug/mm3, elongation >50 %, viscosity 1500-1900 cP (midpoints used). TPO-free. Flexural strength not published.' → 'Official manufacturer source. viscosity_mpa_s is published as 1500-1900 cP and is not stored as a single number. Maximum stress intensity factor ≥1.9 MPa·m^1/2; total fracture work ≥900 J/m^2; water sorption ≤32 μg/mm3; solubility ≤1.6 μg/mm3 (ISO 20795-1). A 2026 sales sheet on the same domain prints flexural modulus 2,000–2,300 MPa; this 04/2025 TDS prints the minimum ≥2000 MPa. The 10/2026 TDS URL returned HTTP 403. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 0
+
+#### KeyDenture Try-In (`keystone-keydenture-try-in`)
+Source: https://keyprint.keystoneindustries.com/wp-content/uploads/2022/02/KeyDenture_Try-In_TDS_R2.pdf
+- Elongation at break: 36.5 → None
+- Flexural strength: 62 → None
+- Flexural modulus: 1625 → None
+- Shore D: None → 80
+- Viscosity: None → 360
+- Shelf life: 36 → None
+- Datasheet URL: 'https://keyprint.keystoneindustries.com/keydenture-try-in/' → 'https://keyprint.keystoneindustries.com/wp-content/uploads/2022/02/KeyDenture_Try-In_TDS_R2.pdf'
+- Notes: 'Monolithic short-term try-in denture resin for checking fit, occlusion and aesthetics. Catalog: ASTM D790 flexural 56-68 MPa / 1500-1750 MPa, elongation 30-43 % (midpoints used), sorption 9-13 ug/mm3 (ISO 20795-1). Polishes to high gloss; BPA/MMA/phthalate free.' → 'Official manufacturer source. flexural_strength_mpa is published as 56-68 MPa and is not stored as a single number. flexural_modulus_mpa is published as 1500-1750 MPa and is not stored as a single number. elongation_at_break_pct is published as 30-43% and is not stored as a single number. density_g_cm3 is published as 1.0–1.15 g/cm3 and is not stored as a single number. Water sorption result 9-13 ug/mm3 (ISO 20795-1), not a percent. Solubility 1.10 ug/mm3.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 2
+
+#### KeyGuard (`keystone-keyguard`)
+Source: https://keyprint.keystoneindustries.com/wp-content/uploads/2025/06/ss_keyguard_2025.pdf
+- Shore A: 82.5 → None
+- Water absorption: None → 5.7
+- Shelf life: 36 → None
+- Datasheet URL: 'https://keyprint.keystoneindustries.com/keyguard/' → 'https://keyprint.keystoneindustries.com/wp-content/uploads/2025/06/ss_keyguard_2025.pdf'
+- Notes: 'Soft elastomeric resin for custom sports mouthguards (not a nightguard). Catalog: Shore A 75-90 (midpoint used), tear strength 30 kN/m (ASTM D624), Charpy impact 27.5 kJ/m2 / 220 J/m (ISO 179-1, not Izod), water absorption 5.7 % after 3 h (ASTM D570), energy return 27 % at 25 C.' → 'Official manufacturer source. shore_hardness_a is published as 75-90 A and is not stored as a single number. Impact strength ISO 179-1 (Charpy, not Izod) 27.5 kJ/m2 and impact resistance 220 J/m. Energy returned 27% at 25C.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 4
+
+#### KeyOrtho IBT (`keystone-keyortho-ibt`)
+Source: https://keyprint.keystoneindustries.com/wp-content/uploads/2020/10/TDS_KeyOrtho-IBT_10-2020.pdf
+- Tensile strength: 9.25 → None
+- Tensile modulus: 23 → None
+- Elongation at break: 130 → None
+- Viscosity: 1000 → None
+- Shelf life: 36 → None
+- Datasheet URL: 'https://keyprint.keystoneindustries.com/keyortho-ibt/' → 'https://keyprint.keystoneindustries.com/wp-content/uploads/2020/10/TDS_KeyOrtho-IBT_10-2020.pdf'
+- Notes: "Odourless, tasteless indirect bonding tray resin that releases orthodontic adhesives cleanly. Catalog: tensile 8.0-10.5 MPa, Young's modulus 15.5-31 MPa (midpoints used), elongation >130 %, viscosity <1000 cP (ASTM D7867)." → 'Official manufacturer source. tensile_strength_mpa is published as 8.0 - 10.5 MPa and is not stored as a single number. tensile_modulus_mpa is published as 15.5 - 31.0 MPa and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### KeySplint Hard (`keystone-keysplint-hard`)
+Source: https://keyprint.keystoneindustries.com/wp-content/uploads/2022/11/KeySplint-hard_TDS_R5.pdf
+- Flexural strength: 62.5 → None
+- Flexural modulus: 1555 → None
+- Notched Izod: None → 29
+- Shore D: None → 89
+- Price USD/L: 280 → None
+- Shelf life: 36 → None
+- Datasheet URL: 'https://keyprint.keystoneindustries.com/keysplint-hard/' → 'https://keyprint.keystoneindustries.com/wp-content/uploads/2022/11/KeySplint-hard_TDS_R5.pdf'
+- Notes: 'Rigid splint resin for bruxism therapy and dental immobilisation. Catalog (04/2025) gives ISO 20795-2 flexural strength 60-65 MPa and modulus 1510-1600 MPa (midpoints used), sorption 18 ug/mm3, elongation 9 % (ASTM D638). Independent wear testing comparable to Lucitone 199. BPA/MMA/phthalate free.' → 'Official manufacturer source. flexural_strength_mpa is published as 100-110 MPa and is not stored as a single number. flexural_modulus_mpa is published as 2300-2400 MPa and is not stored as a single number. density_g_cm3 is published as 1.0–1.15 g/cm3 and is not stored as a single number. viscosity_mpa_s is published as 400–500 cP and is not stored as a single number. ISO 20795-2 sorption 18 ug/mm3; solubility 0.1 ug/mm3.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 3
+
+#### KeySplint Soft (`keystone-keysplint-soft`)
+Source: https://keyprint.keystoneindustries.com/wp-content/uploads/2024/03/KeySplint-Soft_Tinted_TDS_R5.pdf
+- Tensile strength: 52 → None
+- Tensile modulus: 1790 → None
+- Elongation at break: 110 → None
+- Flexural strength: 45.5 → None
+- Flexural modulus: 1250 → None
+- Notched Izod: 46.5 → None
+- Shore D: 82.5 → None
+- Viscosity: 700 → None
+- Density: 1.05 → None
+- Price USD/L: 420 → None
+- Shelf life: 36 → None
+- Datasheet URL: 'https://keyprint.keystoneindustries.com/wp-content/uploads/2021/09/KeySplint-Soft_Tinted_TDS_R4.pdf' → 'https://keyprint.keystoneindustries.com/wp-content/uploads/2024/03/KeySplint-Soft_Tinted_TDS_R5.pdf'
+- Notes: "Flexible, non-brittle splint/nightguard resin that softens in warm water for seating. TDS R4 gives ranges: ASTM D790 flexural 44-47 MPa / 1100-1400 MPa, Shore D 80-85, Izod 45-48 J/m, viscosity 600-800 cP (midpoints used). ISO 20795-2 'ultimate flexural strength' 2.6-4.4 MPa and modulus 135-200 MPa (37 C water-conditioned); sorption <18 ug/mm3, solubility <4.8 ug/mm3. BPA/MMA/phthalate free." → "Official manufacturer source. flexural_strength_mpa is published as 44–47 MPa and is not stored as a single number. flexural_modulus_mpa is published as 1,100–1,400 MPa and is not stored as a single number. shore_hardness_d is published as 80–85 MPa and is not stored as a single number. izod_impact_notched_j_m is published as 45–48 J/m and is not stored as a single number. density_g_cm3 is published as 1.0–1.1 g/cm3 and is not stored as a single number. viscosity_mpa_s is published as 600–800 cP and is not stored as a single number. TDS item numbers include 4220161. A May 2025 KeySplint Soft sheet on the same domain prints tensile strength 52 MPa, Young's modulus 1790 MPa, elongation 110%, and ASTM flexural modulus 1356 MPa for tinted and clear together. Those singles are not on this TDS. Previously stored estimates were removed because this official page does not print them as single values."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 11 → 0
+
+#### KeySplint Soft Clear (`keystone-keysplint-soft-clear`)
+Source: https://keyprint.keystoneindustries.com/wp-content/uploads/2024/03/KeySplint-Soft_Tinted_TDS_R5.pdf
+- Tensile strength: 52 → None
+- Tensile modulus: 1790 → None
+- Elongation at break: 110 → None
+- Flexural strength: 45.5 → None
+- Flexural modulus: 1250 → None
+- Notched Izod: 46.5 → None
+- Shore D: 82.5 → None
+- Viscosity: 700 → None
+- Density: 1.05 → None
+- Price USD/L: 420 → None
+- Shelf life: 36 → None
+- Datasheet URL: 'https://keyprint.keystoneindustries.com/keysplint-soft/' → 'https://keyprint.keystoneindustries.com/wp-content/uploads/2024/03/KeySplint-Soft_Tinted_TDS_R5.pdf'
+- Notes: 'Untinted (colourless) version of KeySplint Soft (SKU 4200161 / 4220161); same indications and the same published mechanical ranges as the tinted grade - values here copied from the tinted TDS, verify against the Clear TDS before use.' → "Official manufacturer source. flexural_strength_mpa is published as 44–47 MPa and is not stored as a single number. flexural_modulus_mpa is published as 1,100–1,400 MPa and is not stored as a single number. shore_hardness_d is published as 80–85 MPa and is not stored as a single number. izod_impact_notched_j_m is published as 45–48 J/m and is not stored as a single number. density_g_cm3 is published as 1.0–1.1 g/cm3 and is not stored as a single number. viscosity_mpa_s is published as 600–800 cP and is not stored as a single number. Same TDS as tinted KeySplint Soft (item #4220005/4200005/4220161). May 2025 sheet also lists clear bottles #4200161 and #4220161 with tensile 52 MPa and Young's modulus 1790 MPa. Previously stored estimates were removed because this official page does not print them as single values."
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 11 → 0
+
+#### FotoDent cast (`dreve-fotodent-cast`)
+Source: http://dentamidshop.dreve.de/daten/enu_dentamid_tds_fotodent_cast_de_gb.pdf
+- Elongation at break: 9.25 → None
+- Flexural strength: 100 → None
+- Flexural modulus: 2000 → None
+- Shore D: 85 → None
+- Viscosity: 300 → None
+- Ash content: None → 1.5
+- Price USD/L: 330 → None
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'http://dentamidshop.dreve.de/daten/enu_dentamid_tds_fotodent_cast_de_gb.pdf'
+- Notes: 'Castable resin compatible with all common investments (also sold for Carbon DLS): flexural >=100 MPa, modulus >=2000 MPa, Shore D 80-90, elongation 7.5-11 % (midpoints), viscosity <0.3 Pa*s. Price from brochure cost/part.' → 'Official manufacturer source. elongation_at_break_pct is published as 7.5–11 % and is not stored as a single number.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 1
+
+#### FotoDent denture (`dreve-fotodent-denture`)
+Source: http://dentamidshop.dreve.de/daten/enu_dentamid_tds_fotodent_denture_gb.pdf
+- Flexural strength: 80 → None
+- Flexural modulus: 2000 → None
+- Shore D: 80 → None
+- Viscosity: 500 → None
+- Price USD/L: 385 → None
+- Post-cure: 'Dreve PCU LED N2 or PCU vario (nitrogen) per IFU' → 'Post curing time using PCU LED N2 12 min 80 % light power (incl. nitrogen)'
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'http://dentamidshop.dreve.de/daten/enu_dentamid_tds_fotodent_denture_gb.pdf'
+- Notes: 'MMA-free denture base resin: flexural >80 MPa, modulus >2000 MPa, Shore D 80, viscosity 0.4-0.6 Pa*s (midpoint used). Price from brochure cost/part.' → 'Official manufacturer source. Cure state: Post curing time using PCU LED N2 12 min 80 % light power (incl. nitrogen) density_g_cm3 is published as 1.0–1.2 g / cm3 and is not stored as a single number. viscosity_mpa_s is published as 0.4–0.6 Pa s and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### FotoDent guide (`dreve-fotodent-guide`)
+Source: http://dentamidshop.dreve.de/daten/enu_dentamid_tds_fotodent_guide_405nm_de_gb.pdf
+- Elongation at break: 12.5 → None
+- Flexural strength: 75 → None
+- Flexural modulus: 1700 → None
+- Shore D: 82.5 → None
+- Price USD/L: 360 → None
+- Post-cure: 'Dreve PCU LED N2 or PCU vario (nitrogen) per IFU' → 'Post curing time using PCU EVO 10 min in a protective gas atmosphere'
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'http://dentamidshop.dreve.de/daten/enu_dentamid_tds_fotodent_guide_405nm_de_gb.pdf'
+- Notes: 'Drill-guide resin in two wavelength grades (D35650 clear 385 nm, D35600 blue 405 nm) sharing one TDS: flexural >=75 MPa, modulus >1700 MPa, Shore D >80-85, elongation >10-15 % (midpoints used). Price derived from brochure cost/part.' → 'Official manufacturer source. Cure state: Post curing time using PCU EVO 10 min in a protective gas atmosphere density_g_cm3 is published as 1.1–1.2 g/cm3 and is not stored as a single number. viscosity_mpa_s is published as 0.65–1.05 Pa s and is not stored as a single number. 405 nm TDS Rev. 1 dated 2026-07-01. Shore D is not on this TDS. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### FotoDent model (`dreve-fotodent-model`)
+Source: https://dentamidshop.dreve.de/daten/deu_dentamid_tds_fotodent_model_de_gb.pdf
+- Elongation at break: 13 → None
+- Flexural strength: 85 → None
+- Flexural modulus: 1750 → None
+- Shore D: 82.5 → None
+- Viscosity: 1000 → None
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'https://dentamidshop.dreve.de/daten/deu_dentamid_tds_fotodent_model_de_gb.pdf'
+- Notes: 'Original FotoDent model resin for orthodontic and prosthetic models: flexural >=85 MPa, modulus >=1750 MPa, Shore D 80-85, elongation >11-15 %, viscosity 0.8-1.2 Pa*s (range midpoints used). Superseded by model2.' → 'Official manufacturer source. density_g_cm3 is published as approx. 1.1–1.2 g/cm³ and is not stored as a single number. viscosity_mpa_s is published as 0.8–1.3 Pa s and is not stored as a single number. elongation_at_break_pct is published as 11–15 % and is not stored as a single number. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### FotoDent model2 (`dreve-fotodent-model2`)
+Source: http://dentamidshop.dreve.de/daten/enu_dentamid_tds_fotodent_model2_de_gb.pdf
+- Elongation at break: 8 → None
+- Flexural strength: 85 → None
+- Flexural modulus: 1900 → None
+- Shore D: 83 → None
+- Density: None → 1.1
+- Price USD/L: 225 → None
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'http://dentamidshop.dreve.de/daten/enu_dentamid_tds_fotodent_model2_de_gb.pdf'
+- Notes: 'Faster model2 generation: flexural >=85 MPa, modulus >=1900 MPa, Shore D 80-86 (midpoint), elongation >=8 %, viscosity 0.8-1.2 Pa*s. Colour-specific TDSs exist; print times differ by colour. 385 nm and 385/405 nm grades share one TDS. Price from EU reseller (~EUR 189/kg).' → 'Official manufacturer source. English TDS is the beige 385 nm grade, Rev. 0 / 01.2018. Shore D is not on this TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 2
+
+#### FotoTec DLP.A (`dreve-fototec-dlp-a`)
+Source: https://otoplastik.dreve.de/fileadmin/medienablage/Otoplastik/Downloads_allgemein/20591en_otoplastik_catalog_26.pdf
+- Tensile strength: 45 → None
+- Elongation at break: 8 → None
+- Flexural strength: 75 → None
+- Flexural modulus: 2000 → None
+- Shore D: 82 → None
+- Datasheet URL: 'https://otoplastik.dreve.de/en/highlights/3d-printing-resins' → 'https://otoplastik.dreve.de/fileadmin/medienablage/Otoplastik/Downloads_allgemein/20591en_otoplastik_catalog_26.pdf'
+- Notes: "Dreve's premium 385 nm DLP shell/earmold resin: optimised initiator system, low viscosity, 17 colours in 1 kg (some 0.5 kg). Mechanical values are class-typical estimates." → 'Official manufacturer source. Catalog describes DLP.A as low viscosity without a number. No tensile, flexural, elongation, or Shore value is printed. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### FotoTec DLP.flex (`dreve-fototec-dlp-flex`)
+Source: https://otoplastik.dreve.de/fileadmin/medienablage/Otoplastik/Downloads_allgemein/20591en_otoplastik_catalog_26.pdf
+- Tensile strength: 6 → None
+- Elongation at break: 80 → None
+- Datasheet URL: 'https://otoplastik.dreve.de/en/highlights/3d-printing-resins' → 'https://otoplastik.dreve.de/fileadmin/medienablage/Otoplastik/Downloads_allgemein/20591en_otoplastik_catalog_26.pdf'
+- Notes: 'First flexible DLP earmold/RIC material, sold as 70 Shore A (art. 42100) and 90 Shore A (art. 42200) grades; Shore values from the Dreve catalogue, elongation/tensile estimated.' → 'Official manufacturer source. Catalog also lists a 90 Shore A grade, art. 42200, clear transparent.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 1
+
+#### FotoTec SL.E (`dreve-fototec-sl-e`)
+Source: https://otoplastik.dreve.de/fileadmin/medienablage/Otoplastik/Downloads_allgemein/20591en_otoplastik_catalog_26.pdf
+- Tensile strength: 42 → None
+- Elongation at break: 10 → None
+- Flexural strength: 70 → None
+- Flexural modulus: 1900 → None
+- Shore D: 80 → None
+- Datasheet URL: 'https://otoplastik.dreve.de/en/highlights/3d-printing-resins' → 'https://otoplastik.dreve.de/fileadmin/medienablage/Otoplastik/Downloads_allgemein/20591en_otoplastik_catalog_26.pdf'
+- Notes: 'One resin for several platforms (SLA and DLP) aimed at thin-walled BTE/RIC earmolds and shells. Values are estimates.' → 'Official manufacturer source. Catalog describes SL.E for SLA and DLP earmolds and shells and prints no mechanical numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 0
+
+#### ABS-Like Resin 2.0 (`creality-abs-like-resin-2-0`)
+Source: https://mvip.creality.com/en/goods/goodsDetail/2218
+- Tensile strength: 57.5 → None
+- Tensile modulus: 825 → None
+- Elongation at break: 5 → None
+- Flexural strength: 90 → None
+- Flexural modulus: 2250 → None
+- Notched Izod: 65 → None
+- Shore D: 82.5 → None
+- Viscosity: 500 → None
+- Price USD/L: 30 → None
+- Notes: 'Creality ranges: tensile 50-65 MPa, modulus 0.65-1 GPa, bending 80-100 MPa / 2-2.5 GPa, impact 50-80 J/m, 80-85D, 400-600 cP; the 4.98 % figure is elongation at yield, not break.' → 'Official manufacturer source. Product page lists flexibility and low viscosity with no mechanical numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 0
+
+#### Water Wash ABS-Like Resin (`sunlu-water-wash-abs-like-resin`)
+Source: https://www.sunlu.com/products/water-wash-abs-like-resin
+- Tensile strength: 35 → 26
+- Elongation at break: 18 → 24
+- Flexural strength: None → 34
+- Notched Izod: None → 120
+- Shore D: 80 → None
+- Viscosity: 250 → None
+- Shrinkage: None → 8.8
+- Price USD/L: 28 → None
+- Notes: 'Combines water washing with ABS-like impact and bend resistance; sold in 1-3 kg bundles. Class-typical values.' → 'Official manufacturer source. viscosity_mpa_s is published as Resin viscosity（mPa.s/℃） | 400-800 and is not stored as a single number. Shore Hardness（HA/HD） 77, scale not identified as A or D. Heat Deflection Temperature 47 °C, load not stated.'
+- Data confidence: 'estimated' → 'datasheet'
+
+#### F39 Flexible Rubber-like (`resione-f39`)
+Source: https://www.resione.com/products/f39-white-flexible-rubber-like-3d-printer-resin-1kg-1
+- Tensile strength: 7.9 → 6.59
+- Tensile modulus: None → 31.59
+- Elongation at break: 255 → 222.21
+- Shore A: 68 → 71
+- Tear strength: 47.2 → 17.59
+- Viscosity: 1250 → 1145
+- Density: None → 1.15
+- Water absorption: None → 1.74
+- Price USD/L: 55 → None
+- Post-cure: '5-10 min, 405 nm LED' → 'For prints thicker than 3 mm, both sides cured more than 10 minutes in a 40W UV box'
+- Notes: 'High-tear-strength rubber-like resin; F39T is the transparent version with the same spec. Shore A is the midpoint of the stated 60-75 A range.' → 'Official manufacturer source. Cure state: For prints thicker than 3 mm, both sides cured more than 10 minutes in a 40W UV box Description also prints Shore hardness 60-75A. Liquid density 1.079 g/cm³.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 8
+
+#### G217 Clear Tough (`resione-g217`)
+Source: https://www.resione.com/products/g217-clear-tough-abs-like-3d-printer-resin-1kg-1
+- Tensile strength: None → 62.3
+- Tensile modulus: None → 1880
+- Elongation at break: None → 17.88
+- Flexural strength: None → 80.4
+- Flexural modulus: None → 2250
+- Notched Izod: None → 34.7
+- Density: 1.19 → 1.189
+- Water absorption: None → 1.07
+- Price USD/L: 55 → None
+- Notes: 'Highly transparent, non-yellowing tough clear with a slight blue tint; only hardness, viscosity and density were available from the product page.' → 'Official manufacturer source. Liquid density 1.116 g/cm³.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 10
+
+#### TH72 Tough (`resione-th72`)
+Source: https://www.resione.com/products/th72
+- Tensile strength: 23 → 26.23
+- Tensile modulus: None → 541
+- Elongation at break: 25.4 → 29.35
+- Notched Izod: None → 27
+- Shore D: 76 → 75
+- Viscosity: 618 → 516
+- Density: 1.2 → 1.198
+- Water absorption: 0.6 → 0.69
+- Price USD/L: 34 → None
+- Post-cure: '5-10 min, 405 nm LED' → 'Post-cured 15-30 min, 385-405 nm UV (40 W)'
+- Notes: 'Long-lasting non-brittle resin for thin hollow figurine parts (hair, capes, swords); also used as a toughening additive. Izod reported as 27 kJ/m² (not converted); Shore D midpoint of 74-78.' → 'Official manufacturer source. Cure state: Post-cured 15-30 min, 385-405 nm UV (40 W) Prose also states a water absorption rate (48hr) of 0.6%. Table value stored is the 24 hr ASTM D570 result. Liquid density 1.112 g/cm³.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 10
+
+#### Blu Tough (`siraya-tech-blu`)
+Source: https://siraya.tech/pages/blu-tough-resin-tds-for-regular-blu
+- Tensile strength: 39 → 50
+- Tensile modulus: 1500 → 1800
+- Elongation at break: 25 → 32
+- Flexural modulus: None → 1750
+- Shore D: 85 → 80
+- HDT 0.45 MPa: None → 70
+- Density: None → 1.15
+- Water absorption: None → 0.75
+- Price USD/L: 50 → None
+- Post-cure: '10-15 min, 395-405 nm LED' → 'Cure approximately 15 minutes at 395-405 nm'
+- Notes: "Siraya Tech's original tough resin; Emerald Blue, Clear V2 and Obsidian Black share one TDS. Values from retailer copies of the TDS (older TDS quoted 50 MPa)." → 'Official manufacturer source. Cure state: Cure approximately 15 minutes at 395-405 nm Tensile stress at yield 51 MPa (ASTM D638). IZOD Impact (Notched) is printed with unit J as 45, not J/m. Liquid density 1.1. Viscosity at 25°C is printed as 800 with method ASTM D7867 and no unit.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 8
+
+#### Cast (`siraya-tech-cast`)
+Source: https://siraya.tech/pages/cast-castable-resin-tds
+- Tensile modulus: None → 600
+- Elongation at break: 5 → None
+- HDT 0.45 MPa: None → 50
+- Viscosity: None → 300
+- Density: None → 1.2
+- Shrinkage: None → 6
+- Ash content: 0.1 → None
+- Price USD/L: 75 → None
+- Post-cure: 'Short UV cure only, 395-405 nm' → 'Cure approximately 10 minutes at 395-405 nm; direct cure without water'
+- Notes: 'Castable jewelry resin with <0.1 % ash after burnout; mechanical values from secondary summaries of the TDS.' → 'Official manufacturer source. Cure state: Cure approximately 10 minutes at 395-405 nm; direct cure without water Cast Purple elongation 5% and Shore 70D; Cast True Blue/Royal Blue elongation 4% and Shore 65D. Shared values stored. Ash content is not on this TDS.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 6
+
+#### Craft Glow (`siraya-tech-craft-glow`)
+Source: https://siraya.tech/products/craft-resin-by-siraya-tech
+- Tensile modulus: None → 950
+- Shore D: None → 84
+- HDT 0.45 MPa: None → 65
+- Price USD/L: 70 → None
+- Notes: 'Glow-in-the-dark creative resin; values from a third-party summary of the TDS.' → 'Official manufacturer source. IZOD impact is printed as a dash. Bottle volume is not stated, so the USD price is not stored per litre. Craft Ultra Clear is a different resin on the same page (tensile 38 MPa).'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 5
+
+#### Hard & Tough Resin (`epax-hard-and-tough-resin`)
+Source: https://epax3d.com/products/epax-abs-like-resin-gray
+- Tensile strength: 45 → None
+- Elongation at break: 15 → None
+- Flexural strength: 60 → None
+- Viscosity: 350 → None
+- Price USD/L: 45 → None
+- Notes: "Epax's ABS-like (81 Shore D and ~3 % shrinkage from Epax; other values class-typical)." → 'Official manufacturer source. Bottle volume is not stated, so the USD price is not stored per litre.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 7 → 2
+
+#### Water Washable Resin 10K (`jamghe-water-washable-resin-10k`)
+Source: https://www.jamghe.com/products/water-washable-resin-8k
+- Tensile strength: 41 → None
+- Tensile modulus: 371 → None
+- Elongation at break: 7.7 → None
+- Flexural modulus: 616 → None
+- Shore D: 82 → None
+- Viscosity: 120 → None
+- Price USD/L: 25 → None
+- Notes: 'Jamg He quotes tensile 30-52 MPa, elongation 7.65 % +/-10 %, 82D, 70-175 mPa.s, tensile modulus 371 MPa, flexural modulus 616 MPa; also sold as 8K. Rated for 385 nm DLP as well.' → 'Official manufacturer source. Current product page (Water-Washable 10K Plus) publishes no tensile, modulus, elongation, hardness, or viscosity numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 0
+
+#### Dentifix-3D Gingiva (`funtodo-dentifix-3d-gingiva`)
+Source: https://funtodo.eu/shop/dentifix-3d-gingiva/dentifix-3d-gingiva-500-g/
+- Shore A: 62 → None
+- Shrinkage: 0.2 → None
+- Price USD/L: 157 → None
+- Notes: 'Flexible pink gingiva-mask resin (RAL 3014); Shore A is the midpoint of the stated 60-65 range. Sold in 500 g and 1 kg.' → 'Official manufacturer source. shore_hardness_a is published as Hardness Shore A: 60-65 and is not stored as a single number. UV cure wavelength printed as from 225 to 415 nm.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 1
+
+#### NanoPrint Hard 90 (`funtodo-nanoprint-hard-90`)
+Source: https://funtodo.eu/shop/funtodo-resins/nanoprint-hard-90-clear/
+- Shore D: 90 → None
+- Price USD/L: 108 → None
+- Notes: 'Very hard, brittle rigid resin (HDT 160 °C); Shore D stated as >90.' → 'Official manufacturer source. '
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 9 → 7
+
+#### NanoPrint Heat (`funtodo-nanoprint-heat`)
+Source: https://funtodo.eu/shop/funtodo-resins/nanoprint-heat-clear/
+- Shore D: 90 → None
+- Price USD/L: 108 → None
+- Datasheet URL: 'https://funtodo.eu/shop/nanoprint-heat/' → 'https://funtodo.eu/shop/funtodo-resins/nanoprint-heat-clear/'
+- Notes: 'Extreme heat-resistant rigid resin (HDT 225 °C at 0.45 MPa, Tg 170 °C); Shore D stated as >90.' → 'Official manufacturer source. Prose also says temperature tolerance reaching up to 225°C.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 6
+
+#### Castable Cyan (`applylabwork-castable-cyan`)
+Source: https://applylabwork.com/msla-resins/specialty/
+- Tensile strength: 6.5 → None
+- Elongation at break: 8 → None
+- Flexural modulus: 105 → None
+- Viscosity: 325 → None
+- Price USD/L: 79 → None
+- Notes: 'Castable developed for jewelry and dental casting; values are midpoints of published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as Tensile(MPa) | 6 - 7 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%) | 7 - 9 and is not stored as a single number. flexural_modulus_mpa is published as Flexure Modulus(MPa) | 90 - 120 and is not stored as a single number. viscosity_mpa_s is published as Viscosity(cP) | 300 - 350 and is not stored as a single number. Hardness cell for Castable Cyan is a dash. Does not require UV post curing. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### Castable Plus Black (`applylabwork-castable-plus-black`)
+Source: https://applylabwork.com/castable-plus-black-multi-printers/
+- Tensile strength: 16.5 → None
+- Elongation at break: 10.5 → None
+- Flexural modulus: 250 → None
+- Viscosity: 140 → None
+- Price USD/L: 99 → None
+- Notes: 'Low-viscosity, stronger castable for easier cleaning and drainage; values are midpoints of published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as Tensile(MPa): | 15-18 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 9-12 and is not stored as a single number. flexural_strength_mpa is published as Flexural Strength(MPa): | 13-17 and is not stored as a single number. flexural_modulus_mpa is published as Flexure Modulus (MPa): | 200-300 and is not stored as a single number. viscosity_mpa_s is published as Viscosity at 77°F/25°C: | 100-180 and is not stored as a single number. Hardness, impact, HDT and tear cells are dashes. Does not require UV post-curing. Size 1 KG. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### DLP SG Clear (`applylabwork-dlp-sg-clear`)
+Source: https://applylabwork.com/dlp-sg-clear-multi-printers/
+- Tensile strength: 68.5 → None
+- Elongation at break: 6.5 → None
+- Flexural modulus: 2150 → None
+- Shore D: 89 → None
+- Viscosity: 600 → None
+- Price USD/L: 149 → None
+- Notes: 'Biocompatible surgical-guide resin for DLP and LCD printers; values are midpoints of published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as Tensile (MPa): | 67 - 70 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 4 - 9 and is not stored as a single number. flexural_strength_mpa is published as Flexural Strength(MPa): | 115 - 125 and is not stored as a single number. flexural_modulus_mpa is published as Flexure Modulus (MPa): | 2000 - 2300 and is not stored as a single number. viscosity_mpa_s is published as Viscosity at 77°F/25°C: | 550 - 650 and is not stored as a single number. Hardness(Shore) cell prints 88 - 90 with no A or D letter. HDT cell is a dash. ISO 10993-5, -10 and -23 Pass. Size 1 KG. Autoclavable 121°C/15 min or 134°C/20 min. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 6 → 0
+
+#### Flex BT Translucent (`applylabwork-flex-bt-translucent`)
+Source: https://applylabwork.com/flex-bt-translucent-multi-printers/
+- Tensile strength: 8.75 → None
+- Elongation at break: 135 → None
+- Shore A: 81 → None
+- Tear strength: 4 → None
+- Viscosity: 260 → None
+- Density: 1.115 → None
+- Price USD/L: 149 → None
+- Notes: 'Shore A 81 biocompatible flexible with 1-2 % compression set; values are midpoints of published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as Tensile (MPa): | 7.5 - 10 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 125 - 145 and is not stored as a single number. shore_hardness_a is published as Hardness(Shore): | 80 - 82 A and is not stored as a single number. viscosity_mpa_s is published as Viscosity at 77°F/25°C: | 240 - 280 and is not stored as a single number. Tear strength, flexural strength and flexural modulus cells are dashes. ISO 10993-5 Pass. Size 1 KG. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 0
+
+#### MSLA Expert Gray (`applylabwork-msla-expert-gray`)
+Source: https://applylabwork.com/prototype-engineering-series-msla-expert-gray-for-lcd-masked-printers/
+- Tensile strength: 70 → None
+- Elongation at break: 2 → None
+- Flexural modulus: 2925 → None
+- Notched Izod: 27.5 → None
+- Shore D: 88 → None
+- HDT 0.45 MPa: 250 → None
+- Viscosity: 650 → None
+- Price USD/L: 60 → None
+- Post-cure: None → 'Elegoo Mercury 30 min'
+- Notes: 'Stiffest ApplyLabWork MSLA resin with a claimed HDT of 250 °C. HDT load not stated by the maker; values are midpoints of the published ranges.' → 'Official manufacturer source. Cure state: Elegoo Mercury 30 min tensile_strength_mpa is published as Tensile(MPa): | 65 -74 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 3 - 6 and is not stored as a single number. shore_hardness_d is published as Hardness(Shore): | 91 - 93 D and is not stored as a single number. flexural_strength_mpa is published as Flexural Strength(MPa): | 110 -130 and is not stored as a single number. flexural_modulus_mpa is published as Flexural Modulus(MPa): | 2200 - 2400 and is not stored as a single number. viscosity_mpa_s is published as Viscosity (cP): | 600-700 and is not stored as a single number. Impact(J/m) 25 - 27 is not labeled Izod. HDT printed 160.9°F/71.6°C with no load. Size 1 KG. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### MSLA Heat Gray (`applylabwork-msla-heat-gray`)
+Source: https://applylabwork.com/prototype-engineering-series-msla-heat-resin-gray-for-lcd-masked-printers/
+- Tensile strength: 65 → None
+- Elongation at break: 1.5 → None
+- Flexural modulus: 2600 → None
+- Notched Izod: 22 → None
+- Shore D: 86 → None
+- HDT 0.45 MPa: 109 → None
+- Viscosity: 500 → None
+- Price USD/L: 60 → 59.99
+- Post-cure: None → 'FormCure at 35℃/60min'
+- Notes: 'Heat-resistant rigid resin (HDT 109 °C). HDT load not stated by the maker; values are midpoints of the published ranges.' → 'Official manufacturer source. Cure state: FormCure at 35℃/60min tensile_strength_mpa is published as Tensile (MPa) | 55 - 75 and is not stored as a single number. elongation_at_break_pct is published as Elongation (%) | 1 - 2 and is not stored as a single number. shore_hardness_d is published as Hardness (Shore) | 85 - 87 D and is not stored as a single number. flexural_strength_mpa is published as Flexure strength (MPa) | 130 - 145 and is not stored as a single number. flexural_modulus_mpa is published as Flexure modulus (MPa) | 2550 - 2650 and is not stored as a single number. viscosity_mpa_s is published as Viscosity (cP) | 450 - 550 and is not stored as a single number. Standard column is FormCure at 35°C/60 min. Optional oven column: tensile 60-80 MPa, elongation 1-3%, impact 24-31 J/m, Shore 87-89 D, flexure strength 135-185 MPa, flexure modulus 2850-3000 MPa, HDT 482°F/250°C. Description says HDT of 250 °C at 0.45 MPa for that oven state. Standard-column HDT is 228.2°F/109°C with no load printed on that cell. Impact (J/m) 19-25 is not labeled Izod. Size 1 Liter.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 1
+
+#### MSLA Modeling Clear (`applylabwork-msla-modeling-clear`)
+Source: https://applylabwork.com/design-concept-series-msla-modeling-clear-for-led-lcd-printers/
+- Tensile strength: 60 → None
+- Elongation at break: 2 → None
+- Flexural modulus: 1900 → None
+- Notched Izod: 30 → None
+- Shore D: 86 → None
+- HDT 0.45 MPa: 65.3 → None
+- Viscosity: 405 → None
+- Price USD/L: 40 → 39.99
+- Post-cure: None → 'FormCure 60℃, 15min'
+- Notes: 'Clear modeling resin. HDT load not stated by the maker; values are midpoints of the published ranges.' → 'Official manufacturer source. Cure state: FormCure 60℃, 15min tensile_strength_mpa is published as Tensile(MPa): | 53-67 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 1-3 and is not stored as a single number. shore_hardness_d is published as Hardness(Shore): | 85-88D and is not stored as a single number. flexural_strength_mpa is published as Flexural Strength(MPa): | 95-105 and is not stored as a single number. flexural_modulus_mpa is published as Flexure Modulus (MPa): | 1800-2000 and is not stored as a single number. viscosity_mpa_s is published as Viscosity at 77°F/25°C: | 360-450 and is not stored as a single number. Impact(J/m) 29-31 is not labeled Izod. HDT printed 149.54°F/65.3°C with no load.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 1
+
+#### MSLA Modeling Dental (`applylabwork-msla-modeling-dental`)
+Source: https://applylabwork.com/msla-resins/modeling/
+- Tensile strength: 51 → None
+- Elongation at break: 2.5 → None
+- Flexural modulus: 2200 → None
+- Notched Izod: 22 → None
+- Shore D: 88 → None
+- HDT 0.45 MPa: 58.8 → None
+- Viscosity: 335 → None
+- Price USD/L: 40 → None
+- Notes: 'Dental-shade model resin. HDT load not stated by the maker; values are midpoints of the published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as MODELING DENTAL Tensile(MPa) 47 - 55 and is not stored as a single number. elongation_at_break_pct is published as MODELING DENTAL Tensile(MPa) 47 - 55 Elongation(%) 1 - 4 and is not stored as a single number. shore_hardness_d is published as Hardness(Shore) 86 - 90D and is not stored as a single number. flexural_modulus_mpa is published as MODELING DENTAL Tensile(MPa) 47 - 55 Elongation(%) 1 - 4 Impact(J/m) 18 - 26 Hardness(Shore) 86 - 90D Flexure Modulus(MPa) 2100 - 2300 and is not stored as a single number. viscosity_mpa_s is published as MODELING DENTAL Tensile(MPa) 47 - 55 Elongation(%) 1 - 4 Impact(J/m) 18 - 26 Hardness(Shore) 86 - 90D Flexure Modulus(MPa) 2100 - 2300 HDT(°F/°C) 137.84/58.8 Viscosity(cP) 300 - 370 and is not stored as a single number. Impact(J/m) 18 - 26 is not labeled Izod. HDT 137.84°F/58.8°C, load not stated. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### MSLA Modeling Gray (`applylabwork-msla-modeling-gray`)
+Source: https://applylabwork.com/msla-resins/modeling/
+- Tensile strength: 56 → None
+- Elongation at break: 3 → None
+- Flexural modulus: 2200 → None
+- Notched Izod: 24 → None
+- Shore D: 90 → None
+- HDT 0.45 MPa: 60.2 → None
+- Viscosity: 345 → None
+- Price USD/L: 40 → None
+- Notes: 'Standard grey modeling resin of the Design Concept series. HDT load not stated by the maker; values are midpoints of the published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as MODELING GRAY Tensile(MPa) 52 - 60 and is not stored as a single number. elongation_at_break_pct is published as MODELING GRAY Tensile(MPa) 52 - 60 Elongation(%) 2 - 4 and is not stored as a single number. shore_hardness_d is published as Hardness(Shore) 89 - 92D and is not stored as a single number. flexural_modulus_mpa is published as MODELING GRAY Tensile(MPa) 52 - 60 Elongation(%) 2 - 4 Impact(J/m) 20 - 28 Hardness(Shore) 89 - 92D Flexure Modulus(MPa) 2100 - 2300 and is not stored as a single number. viscosity_mpa_s is published as MODELING GRAY Tensile(MPa) 52 - 60 Elongation(%) 2 - 4 Impact(J/m) 20 - 28 Hardness(Shore) 89 - 92D Flexure Modulus(MPa) 2100 - 2300 HDT(°F/°C) 140.36/60.2 Viscosity(cP) 310 - 380 and is not stored as a single number. Impact(J/m) 20 - 28 is not labeled Izod. HDT 140.36°F/60.2°C, load not stated. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### MSLA Modeling Sand (`applylabwork-msla-modeling-sand`)
+Source: https://applylabwork.com/design-concept-series-msla-modeling-sand-for-led-lcd-asiga-printers/
+- Tensile strength: 67 → None
+- Elongation at break: 5 → None
+- Flexural modulus: 2150 → None
+- Notched Izod: 26 → None
+- Shore D: 88 → None
+- HDT 0.45 MPa: 64.2 → None
+- Viscosity: 915 → None
+- Price USD/L: 40 → None
+- Post-cure: None → 'MERCURY X CURE 30min'
+- Notes: 'Higher-strength sand-coloured modeling resin also profiled for Asiga DLP. HDT load not stated by the maker; values are midpoints of the published ranges.' → 'Official manufacturer source. Cure state: MERCURY X CURE 30min tensile_strength_mpa is published as Tensile(MPa): | 65-70 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 3-7 and is not stored as a single number. flexural_strength_mpa is published as Flexural Strength(MPa): | 100-120 and is not stored as a single number. flexural_modulus_mpa is published as Flexure Modulus (MPa): | 2100-2200 and is not stored as a single number. viscosity_mpa_s is published as Viscosity at 77°F/25°C: | 890-940 and is not stored as a single number. Hardness(Shore) prints 87-89 with no A or D letter. Impact(J/m) 25-27 is not labeled Izod. HDT 147.6°F/64.2°C, load not stated. A feature line also says tensile strength (57-63 MPa). Size 1 Kg. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### MSLA Rigid Dusty Olive (`applylabwork-msla-rigid-dusty-olive`)
+Source: https://applylabwork.com/prototype-engineering-series-msla-rigid-dusty-olive-for-lcd-masked-printers/
+- Tensile strength: 69.5 → None
+- Elongation at break: 4.5 → None
+- Flexural modulus: 2300 → None
+- Notched Izod: 26 → None
+- Shore D: 92 → None
+- HDT 0.45 MPa: 71.6 → None
+- Viscosity: 725 → None
+- Price USD/L: 60 → None
+- Notes: 'Rigid engineering resin with the best strength/elongation balance of the series. HDT load not stated by the maker; values are midpoints of the published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as Tensile(MPa): | 55 - 60 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 8 - 12 and is not stored as a single number. flexural_strength_mpa is published as Flexural Strength(MPa): | 85 - 100 and is not stored as a single number. flexural_modulus_mpa is published as Flexural Modulus(MPa): | 1600 - 1800 and is not stored as a single number. viscosity_mpa_s is published as Viscosity (cP): | 650 - 800 and is not stored as a single number. Hardness(Shore) prints 89 - 92 with no A or D letter. Impact(J/m) 40 - 45 is not labeled Izod. HDT 147.4°F/64.1°C, load not stated. Size 1 KG. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 8 → 0
+
+#### MSLA Spring (`applylabwork-msla-spring`)
+Source: https://applylabwork.com/prototype-engineering-series-msla-spring-resin-black-for-lcd-masked-printers/
+- Tensile strength: 1.5 → None
+- Elongation at break: 58 → None
+- Shore A: 60 → None
+- Tear strength: 4 → None
+- Viscosity: 500 → None
+- Density: 1.115 → None
+- Price USD/L: 60 → 59.99
+- Notes: 'Soft Shore A 60 elastic resin sold in Black and Pink (identical spec); values are midpoints of published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as Tensile(MPa): | 1.2 - 1.8 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 45 - 65 and is not stored as a single number. shore_hardness_a is published as Hardness(Shore): | 57 - 62 and is not stored as a single number. tear_strength_kn_m is published as Tear Strength(kN/m): | 3 - 5 and is not stored as a single number. viscosity_mpa_s is published as Viscosity (cP): | 480 - 520 and is not stored as a single number. density_g_cm3 is published as Density (g/cm3): | 1.11 – 1.12 and is not stored as a single number. Compression 1 - 2%. Description: soft (57-60A Shore). Size 1 Liter.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 7 → 1
+
+#### Tray Orange (`applylabwork-tray-orange`)
+Source: https://applylabwork.com/tray-orange-multi-printers/
+- Tensile strength: 75 → None
+- Elongation at break: 5 → None
+- Shore D: 91 → None
+- Viscosity: 850 → None
+- Price USD/L: 79 → None
+- Notes: 'Rigid impression-tray resin; values are midpoints of published ranges.' → 'Official manufacturer source. tensile_strength_mpa is published as Tensile (MPa): | 70 - 80 and is not stored as a single number. elongation_at_break_pct is published as Elongation(%): | 4 - 6 and is not stored as a single number. shore_hardness_d is published as Hardness(Shore): | 90 - 92D and is not stored as a single number. flexural_modulus_mpa is published as Flexure Modulus(MPa): | 2300 - 2600 and is not stored as a single number. viscosity_mpa_s is published as Viscosity at 77°F/25°C: | 750 - 950 and is not stored as a single number. HDT 175.5°F/79.7°C, load not stated. ISO 10993-5 Pass. Size 1 Kg. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 5 → 0
+
+#### Resin BASIC (`zortrax-resin-basic`)
+Source: https://zortrax.com/wp-content/uploads/2018/11/Zortrax_Resin_Basic_WhiteIvoryGrey_Technical_Data_Sheet_eng_1.pdf
+- Tensile strength: 44 → None
+- Tensile modulus: 2080 → None
+- Elongation at break: 15.5 → None
+- Flexural strength: 64.5 → None
+- Flexural modulus: 2130 → None
+- Notched Izod: 46.5 → None
+- HDT 0.45 MPa: 80 → None
+- Viscosity: 175 → None
+- Density: 1.09 → None
+- Shrinkage: 4 → None
+- Price USD/L: 110 → None
+- Datasheet URL: 'https://zortrax.com/resins/resin-basic/' → 'https://zortrax.com/wp-content/uploads/2018/11/Zortrax_Resin_Basic_WhiteIvoryGrey_Technical_Data_Sheet_eng_1.pdf'
+- Notes: 'Versatile resin tuned for the Inkspire; the TDS gives ranges across the three colours (e.g. tensile 36-52 MPa, Izod 44-49 J/m) so midpoints are listed. HDT 80 °C is quoted without a load.' → 'Official manufacturer source. tensile_strength_mpa is published as Tensile Strength 36 - 52 MPa and is not stored as a single number. tensile_modulus_mpa is published as Tensile Modulus 1.779 - 2.385 GPa and is not stored as a single number. elongation_at_break_pct is published as Elongation at Break 11 - 20% and is not stored as a single number. flexural_strength_mpa is published as Flexural Strength 59 - 70 MPa and is not stored as a single number. flexural_modulus_mpa is published as Flexural Modulus 1.882 - 2.385 GPa and is not stored as a single number. izod_impact_notched_j_m is published as Izod Impact, Notched 44 - 49 J/m and is not stored as a single number. viscosity_mpa_s is published as Viscosity 150 - 200 mPa·s and is not stored as a single number. shrinkage_pct is published as Shrinkage 3.72 - 4.24% and is not stored as a single number. This TDS is White/Ivory/Grey. Density is printed as 1.05 - 1.13 g with no cm3. Hot deformation temperature 80° C, load not stated. A separate pigment-free TDS exists.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 13 → 2
+
+#### Resin FLEXIBLE (`zortrax-resin-flexible`)
+Source: https://zortrax.com/wp-content/uploads/2018/11/Zortrax_Resin_Flexible_Technical_Data_Sheet_eng.pdf
+- Tensile strength: None → 7.16
+- Tensile modulus: None → 39
+- Price USD/L: 130 → None
+- Datasheet URL: 'https://zortrax.com/resins/resin-flexible/' → 'https://zortrax.com/wp-content/uploads/2018/11/Zortrax_Resin_Flexible_Technical_Data_Sheet_eng.pdf'
+- Notes: 'Semi-flexible, impact-resistant epoxy-based resin (60 Shore D, 19 % elongation, ~2 % shrinkage); bends rather than stretches, so not an elastomer.' → 'Official manufacturer source. viscosity_mpa_s is published as Viscosity 33 - 57 mPa·s and is not stored as a single number.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 4 → 5
+
+#### Resin PRO (`zortrax-resin-pro`)
+Source: https://zortrax.com/wp-content/uploads/2018/11/Zortrax_Resin_Pro_Technical_Data_Sheet_eng.pdf
+- Tensile strength: 65.3 → 19.9
+- Tensile modulus: None → 590
+- Elongation at break: None → 4.1
+- Flexural modulus: 1789 → None
+- Shore D: None → 76.33
+- Shrinkage: None → 2
+- Price USD/L: 150 → None
+- Datasheet URL: 'https://zortrax.com/resins/resin-pro/' → 'https://zortrax.com/wp-content/uploads/2018/11/Zortrax_Resin_Pro_Technical_Data_Sheet_eng.pdf'
+- Notes: 'Higher-strength engineering resin for functional parts; TDS tensile strength 65.3 MPa and flexural modulus 1789 MPa, other properties not captured (site unavailable during compilation).' → 'Official manufacturer source. viscosity_mpa_s is published as Viscosity 33 - 57 mPa·s and is not stored as a single number.'
+- Data confidence: 'approximate' → 'datasheet'
+- Property count: 3 → 5
+
+#### Cherry Resin (`b9creations-cherry`)
+Source: https://shop.b9c.com/materials/b9r-1-cherry
+- Shore D: 80 → None
+- Datasheet URL: 'https://www.b9c.com/products/materials' → 'https://shop.b9c.com/materials/b9r-1-cherry'
+- Notes: 'Original B9R-1 jewelry casting resin, best at 30–50 µm slices; Yellow (B9R-4) is the faster high-strength casting sibling. Hardness class-typical.' → 'Official manufacturer source. Product page lists clean burnout and readable detail with no Shore or other mechanical numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 1 → 0
+
+#### ESD - Rigid (`b9creations-esd-rigid`)
+Source: https://www.b9c.com/hubfs/Material%20Data%20Sheets/B9Creations%20ESD%20-%20Rigid%20Material%20Properties.pdf
+- Tensile strength: 55 → 99
+- Tensile modulus: 2500 → 3300
+- Elongation at break: 5 → 3.3
+- Flexural strength: None → 128
+- Flexural modulus: None → 3500
+- Notched Izod: None → 23
+- Shore D: 85 → 88
+- HDT 0.45 MPa: 90 → 91.3
+- HDT 1.8/1.82 MPa: None → 91.4
+- Viscosity: None → 878.1
+- Density: None → 1.1
+- Water absorption: None → 0.9
+- Post-cure: '5 min in B9 Model Cure (TDS samples cured 5 min)' → 'Models cured for 10 minutes on each side in water'
+- Notes: 'Static-dissipative rigid resin marketed with high tensile strength and HDT for electronics fixtures. Values are class-typical estimates.' → 'Official manufacturer source. Cure state: Models cured for 10 minutes on each side in water Yield strength 61 MPa (ASTM D638-14). Specific gravity ~1.1. Surface resistance printed as 107 Ω. Flexural note: specimens did not yield within 5% strain under Procedure A.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 5 → 12
+
+#### Model DENT (`b9creations-model-dent`)
+Source: https://shop.b9c.com/model-dent
+- Flexural modulus: 2200 → None
+- Shore D: 85 → None
+- Datasheet URL: 'https://www.b9c.com/products/materials' → 'https://shop.b9c.com/model-dent'
+- Notes: 'B9 dental model resin; Keystone Surgical Guide and Keystone Gingival Mask complete the dental line. Class-typical values.' → 'Official manufacturer source. Product page has no flexural modulus, hardness, or other mechanical numbers. Previously stored estimates were removed because this official page does not print them as single values.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 2 → 0
+
+### Liqcreate official product pages
+
+#### ABS-Like Resin (`sunlu-abs-like-resin`)
+Source: https://www.sunlu.com/products/abs-like-resin
+- Notched Izod: None → 70
+- Notes: 'Official SUNLU ABS-Like product page. Viscosity is published only as 300–700 mPa·s. Shore hardness is labeled HA/HD without a scale, so it is not stored. No USD per litre price is on the page.' → 'Official SUNLU ABS-Like product page. Viscosity is published only as 300–700 mPa·s. Shore hardness is labeled HA/HD without a scale, so it is not stored. No USD per litre price is on the page. Notched Izod on the same SUNLU page is 70 J/m.'
+- Property count: 4 → 5
+
+#### High Toughness Resin (`sunlu-high-toughness-resin`)
+Source: https://www.sunlu.com/products/toughness-resin
+- Notched Izod: None → 120
+- Notes: 'Official SUNLU Toughness Resin product page. Viscosity is 200–350 mPa·s. Shore hardness is labeled HA/HD without a scale, so it is not stored. Mold shrinkage is 8%. No USD per litre price is on the page.' → 'Official SUNLU Toughness Resin product page. Viscosity is 200–350 mPa·s. Shore hardness is labeled HA/HD without a scale, so it is not stored. Mold shrinkage is 8%. No USD per litre price is on the page. Notched Izod on the same SUNLU page is 120 J/m.'
+- Property count: 4 → 5
+
+#### Resin TOUGH (`zortrax-resin-tough`)
+Source: https://zortrax.com/wp-content/uploads/2021/03/Zortrax_Resin_Tough_Technical_Data_Sheet_eng_1.pdf
+- Tensile strength: None → 52.5
+- Tensile modulus: None → 674.8
+- Flexural strength: None → 60.8
+- Flexural modulus: None → 1586.8
+- Shore D: None → 82
+- Density: None → 1.115
+- Datasheet URL: 'https://zortrax.com/resins/zortrax-resin-tough/' → 'https://zortrax.com/wp-content/uploads/2021/03/Zortrax_Resin_Tough_Technical_Data_Sheet_eng_1.pdf'
+- Notes: 'Official Zortrax Resin Tough page. Elongation 16.8% (ASTM D638-14) and notched Izod 58.4 J/m (ASTM D256-10). Shore hardness is printed as 82 by ASTM D2240-05 without an A or D scale, so it is not stored. Tensile strength is not on this page. No USD per litre price is on the page.' → 'Official Zortrax Resin Tough technical data sheet (19 Oct 2021), primary table. Tensile strength 52.5 MPa, elastic modulus 674.8 MPa, elongation 16.8%, flexural strength 60.8 MPa, flexural modulus 1586.8 MPa, notched Izod 58.4 J/m, Shore D 82. Liquid density 1.115 g/cm³; solid density 1.211 g/cm³. Viscosity is printed as 307 MPa·s at 25°C, which is not a usable viscosity unit, so it is not stored. No USD per litre price is on the TDS.'
+- Property count: 2 → 8
+
