@@ -691,3 +691,86 @@ Source: https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_fp3d.pd
 - Data confidence: 'approximate' → 'datasheet'
 - Property count: 4 → 2
 
+### Liqcreate official product pages
+
+#### ABS-Like Resin (`sunlu-abs-like-resin`)
+Source: https://www.sunlu.com/products/abs-like-resin
+- Tensile strength: 35 → 28
+- Elongation at break: 20 → 25
+- Flexural strength: 50 → 36
+- Shore D: 80 → None
+- Viscosity: 300 → None
+- Shrinkage: None → 8
+- Price USD/L: 25 → None
+- Datasheet URL: 'https://www.sunlu.com/wiki/resin-category' → 'https://www.sunlu.com/products/abs-like-resin'
+- Notes: 'Entry-level ABS-like. Class-typical values.' → 'Official SUNLU ABS-Like product page. Viscosity is published only as 300–700 mPa·s. Shore hardness is labeled HA/HD without a scale, so it is not stored. No USD per litre price is on the page.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 4
+
+#### Standard Resin (`sunlu-standard-resin`)
+Source: https://www.sunlu.com/products/standard-3d-printing-resin
+- Tensile strength: 40 → 45
+- Elongation at break: 10 → 13.5
+- Flexural strength: 60 → 57
+- Notched Izod: None → 40
+- Shore D: 80 → None
+- Viscosity: 250 → None
+- Shrinkage: None → 8.9
+- Price USD/L: 22 → None
+- Datasheet URL: 'https://www.sunlu.com/wiki/resin-category' → 'https://www.sunlu.com/products/standard-3d-printing-resin'
+- Notes: 'Budget general-purpose resin sold for 395-405 nm LCD/DLP. Sunlu publishes only broad ranges; class-typical values.' → 'Official SUNLU Standard Resin product page. Viscosity is 300–600 mPa·s. Heat deflection temperature is printed as 55°C with no test load, so it is not stored in the 0.45 or 1.82 MPa fields. Shore hardness is labeled HA/HD without a scale. Mold shrinkage is 8.9%. No USD per litre price is on the page.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 5
+
+#### High Toughness Resin (`sunlu-high-toughness-resin`)
+Source: https://www.sunlu.com/products/toughness-resin
+- Tensile strength: 35 → 20
+- Elongation at break: 30 → 50
+- Flexural strength: 45 → 20
+- Shore D: 78 → None
+- Viscosity: 300 → None
+- Shrinkage: None → 8
+- Price USD/L: 30 → None
+- Datasheet URL: 'https://www.sunlu.com/wiki/resin-category' → 'https://www.sunlu.com/products/toughness-resin'
+- Notes: "Sunlu's 'Toughness' grade above ABS-Like. Class-typical values." → 'Official SUNLU Toughness Resin product page. Viscosity is 200–350 mPa·s. Shore hardness is labeled HA/HD without a scale, so it is not stored. Mold shrinkage is 8%. No USD per litre price is on the page.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 6 → 4
+
+#### Water Washable Resin (`sunlu-water-washable-resin`)
+Source: https://www.sunlu.com/products/water-wash-standard-resin
+- Tensile strength: 32 → 25
+- Flexural strength: None → 35
+- Notched Izod: None → 40
+- Shore D: 80 → None
+- Viscosity: 200 → None
+- Shrinkage: None → 9
+- Price USD/L: 25 → None
+- Datasheet URL: 'https://www.sunlu.com/wiki/resin-category' → 'https://www.sunlu.com/products/water-wash-standard-resin'
+- Notes: 'Tap-water washable budget resin. Class-typical values.' → 'Official SUNLU Water Wash Standard product page. Viscosity is 200–600 mPa·s. Heat deflection temperature is printed as 50°C with no test load, so it is not stored in the 0.45 or 1.82 MPa fields. Shore hardness is labeled HA/HD without a scale. Mold shrinkage is 9%. No USD per litre price is on the page.'
+- Data confidence: 'estimated' → 'datasheet'
+
+#### Resin TOUGH (`zortrax-resin-tough`)
+Source: https://zortrax.com/resins/zortrax-resin-tough/
+- Tensile strength: 40 → None
+- Elongation at break: 20 → 16.8
+- Notched Izod: None → 58.4
+- Shore D: 80 → None
+- Price USD/L: 150 → None
+- Datasheet URL: 'https://zortrax.com/resins/' → 'https://zortrax.com/resins/zortrax-resin-tough/'
+- Notes: 'Impact-resistant clear resin introduced in 2021 (TDS dated March 2021). The TDS could not be retrieved; values are class-typical estimates and must be verified.' → 'Official Zortrax Resin Tough page. Elongation 16.8% (ASTM D638-14) and notched Izod 58.4 J/m (ASTM D256-10). Shore hardness is printed as 82 by ASTM D2240-05 without an A or D scale, so it is not stored. Tensile strength is not on this page. No USD per litre price is on the page.'
+- Data confidence: 'estimated' → 'datasheet'
+- Property count: 4 → 2
+
+### Liqcreate official product pages
+
+#### Resin Flex80 (`prusa-prusament-resin-flex80`)
+Source: https://blog.prusa3d.com/how-and-what-to-print-with-prusament-resin-flex80_83433/
+- Tensile modulus: None → 17
+- Elongation at break: None → 60
+- Shore A: 80 → None
+- Price USD/L: 69 → None
+- Post-cure: '3 min in CW1S after IPA wash' → '60 min in the Original Prusa CW1S'
+- Datasheet URL: 'https://prusament.com/resin-material/prusament-resin-flex/' → 'https://blog.prusa3d.com/how-and-what-to-print-with-prusament-resin-flex80_83433/'
+- Notes: '80 Shore A flexible resin that washes in IPA without special handling; Anatomic Red and Gingiva Mask colours target medical and dental soft-tissue models. Tensile strength (9 MPa after 60 min cure) from the TDS; elongation not captured.' → 'Official Prusa blog article for Prusament Resin Flex80. Mechanical figures are after 60 min curing in the CW1S: tensile modulus 17 MPa, tensile strength 9 MPa, elongation 60%, measured on 1 mm specimens at 50 mm/min. Shore hardness is published only as 70–80A and is not stored. No USD per litre price is on the page.'
+- Data confidence: 'approximate' → 'datasheet'
+
