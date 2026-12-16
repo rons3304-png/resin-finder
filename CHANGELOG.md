@@ -4658,3 +4658,5 @@ Third pass, 2026-12-07. One new row. No existing value was overwritten.
 ## 2026-12-07 — static SEO pages
 
 No catalog values were added or changed. `index.html` is unchanged. Static resin, comparison, and category pages were generated from the existing `window.RESIN_DATA`.
+
+Regenerated from the merged 802-row catalog: 802 resin pages, 394 comparison pages, 3 category pages, and 1,200 sitemap URLs. Comparison pages the generator no longer produces were removed.
