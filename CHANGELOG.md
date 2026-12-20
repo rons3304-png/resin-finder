@@ -2,6 +2,109 @@
 
 Every data change is logged with: date, resin, field, old value, new value, source URL.
 
+## 2026-12-20
+
+Added 94 verified polymer powder bed fusion materials (75 SLS, 12 MJF, 5 SAF, 2 HSS). Existing 802 photopolymer resin rows were left unchanged. Catalog total is 896 materials. `meta.built` is `2026-12-20`.
+
+Technology filter buttons and descriptions were added for `SLS`, `MJF`, `SAF`, and `HSS`. The page title, meta description, header count, and About text now describe both photopolymer resins and polymer powder-bed materials. Detail and SEO pages hide empty wavelength and material-system fields so powder rows do not show blank or `null` pills.
+
+### Added polymer PBF materials
+
+- **Nylon 12 Powder** (`formlabs-nylon-12-powder`) — SLS, Formlabs. Source: https://formlabs.com/materials/tds/nylon-12-powder/
+- **Nylon 11 Pro Powder** (`formlabs-nylon-11-pro-powder`) — SLS, Formlabs. Source: https://formlabs.com/materials/tds/nylon-11-pro-powder/
+- **Nylon 11 Powder** (`formlabs-nylon-11-powder`) — SLS, Formlabs. Source: https://media.formlabs.com/m/151bd67a83b2334f/original/-ENUS-Nylon-11-TDS.pdf
+- **Nylon 11 CF Powder** (`formlabs-nylon-11-cf-powder`) — SLS, Formlabs. Source: https://media.formlabs.com/m/78601243ded7e922/original/-ENUS-Nylon-11-CF-TDS.pdf
+- **Nylon 12 GF Powder** (`formlabs-nylon-12-gf-powder`) — SLS, Formlabs. Source: https://media.formlabs.com/m/683bfc0206057ef0/original/-ENUS-Nylon-12-GF-TDS.pdf
+- **Nylon 12 Tough Powder** (`formlabs-nylon-12-tough-powder`) — SLS, Formlabs. Source: https://media.formlabs.com/m/193cb61bc0ace02b/original/-ENUS-Nylon-12-Tough-TDS.pdf
+- **Nylon 12 White Powder** (`formlabs-nylon-12-white-powder`) — SLS, Formlabs. Source: https://media.formlabs.com/m/7643d18452021a4d/original/-ENUS-Nylon-12-White-TDS.pdf
+- **TPU 90A Powder** (`formlabs-tpu-90a-powder`) — SLS, Formlabs. Source: https://media.formlabs.com/m/46427fb426628e6a/original/-ENUS-TPU-90A-TDS.pdf
+- **Polypropylene Powder** (`formlabs-polypropylene-powder`) — SLS, Formlabs. Source: https://media.formlabs.com/m/2308ddb72f7edcbc/original/-ENUS-Polypropylene-TDS.pdf
+- **HP 3D HR PA 12 enabled by Evonik** (`hp-3d-hr-pa-12-enabled-by-evonik`) — MJF, HP. Source: https://hp.widen.net/s/flt7rnfqgc/hp-mjf-pa-12_5200-material-datasheet_low-res_aug26_8532852
+- **HP 3D HR PA 12 W** (`hp-3d-hr-pa-12-w`) — MJF, HP. Source: https://hp.widen.net/s/txqhwkjr6f/hp-mjf-pa-12-w_5600_material-datasheet_low-res_aug26_8568201
+- **HP 3D HR PA 12 GB** (`hp-3d-hr-pa-12-gb`) — MJF, HP. Source: https://hp.widen.net/s/kdxm6k5bkq/hr-pa12-gb_datasheet-4aa8-5030enw_5275701
+- **HP 3D HR PA 11** (`hp-3d-hr-pa-11`) — MJF, HP. Source: https://hp.widen.net/s/zm9bvcbhfp/pa11-5200-datasheet-4aa8-5027enw_5279152
+- **HP 3D HR PA 11 Gen2** (`hp-3d-hr-pa-11-gen2`) — MJF, HP. Source: https://www8.hp.com/h20195/v2/GetDocument.aspx?docname=4AA8-5018ENW
+- **HP 3D HR PP enabled by Forward AM** (`hp-3d-hr-pp-enabled-by-forward-am`) — MJF, HP. Source: https://hp.widen.net/s/rd87g5btpl/hp-mjf-pp_5200_material-datasheet_low-res_aug26_8597754
+- **HP 3D HR PA 12 FR enabled by Evonik** (`hp-3d-hr-pa-12-fr-enabled-by-evonik`) — MJF, HP. Source: https://www8.hp.com/h20195/v2/GetDocument.aspx?docname=4AA8-4683ENW
+- **HP 3D HR PA 12 S enabled by Arkema** (`hp-3d-hr-pa-12-s-enabled-by-arkema`) — MJF, HP. Source: https://www8.hp.com/h20195/v2/GetDocument.aspx?docname=4AA8-4684ENW
+- **HP 3D HR TPA enabled by Evonik** (`hp-3d-hr-tpa-enabled-by-evonik`) — MJF, HP. Source: https://www.hp.com/us-en/printers/3d-printers/materials.html
+- **Alumide** (`eos-alumide`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-alumide
+- **EOS TPU 1301** (`eos-tpu-1301`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-eos-tpu-1301
+- **PA 1100** (`eos-pa-1100`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-pa-1100
+- **PA 1101** (`eos-pa-1101`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-pa-1101
+- **PA 2200** (`eos-pa-2200`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-pa-2200
+- **PA 2201** (`eos-pa-2201`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-pa-2201
+- **PA 2210 FR** (`eos-pa-2210-fr`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-pa-2210-fr
+- **PA 2220 HighReuse** (`eos-pa-2220-highreuse`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-pa-2220-high-reuse
+- **PA 2241 FR** (`eos-pa-2241-fr`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-pa-2241-fr
+- **PA 3200 GF** (`eos-pa-3200-gf`) — SLS, EOS. Source: https://www.eos.info/polymer-solutions/polymer-materials/data-sheets/mds-pa-3200-gf
+- **DuraForm ProX PA** (`3d-systems-duraform-prox-pa`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2022-02/3d-systems-duraform-prox-pa-sls-datasheet-usen-2022-02-11-a-print.pdf
+- **DuraForm PA** (`3d-systems-duraform-pa`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2017-03/3D-Systems_DuraForm_PA_DATASHEET_USEN_2017.03.22_a_WEB.pdf
+- **DuraForm GF** (`3d-systems-duraform-gf`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2017-06/3D-Systems_DuraForm_GF_DATASHEET_USEN_2017.06.08_WEB.pdf
+- **DuraForm HST Composite** (`3d-systems-duraform-hst-composite`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2025-12/3d-systems-duraform-hst-datasheet-usen-2020-06-11-web-b.pdf
+- **DuraForm ProX HST Composite** (`3d-systems-duraform-prox-hst-composite`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2023-02/3d-systems-duraform-hst-composite-sls-datasheet-usen-2023-02-10-a-print.pdf
+- **DuraForm ProX GF** (`3d-systems-duraform-prox-gf`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2020-07/3d-systems-duraform-prox-gf-plastic-sls-datasheet-usen-2020-06-10-web.pdf
+- **DuraForm ProX AF+** (`3d-systems-duraform-prox-afplus`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2017-12/3d-systems-duraForm-prox-af%2B-datasheet-usen-2017-10-10-web.pdf
+- **DuraForm PA CF** (`3d-systems-duraform-pa-cf`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2023-11/3d-systems-duraform-pa-cf-datasheet-us-en-2023-10-31-a_web65.pdf
+- **DuraForm PA12 Black** (`3d-systems-duraform-pa12-black`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-duraform-pa12-black-datasheet-us-en-2025-04-03-web.pdf
+- **DuraForm PA11 Black** (`3d-systems-duraform-pa11-black`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-duraform-pa11-black-datasheet-us-a4-2025-03-04-web.pdf
+- **DuraForm PA11 Natural** (`3d-systems-duraform-pa11-natural`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2025-09/3d-systems-duraform-pa-11-natural-datasheet-us-a4-2025-08-20-a.pdf
+- **DuraForm PAx Black** (`3d-systems-duraform-pax-black`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-duraform-pax-black-datasheet-usen-2025-04-03-web.pdf
+- **DuraForm PAx Natural** (`3d-systems-duraform-pax-natural`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2022-10/3d-systems-duraform-pax-natural-sls-datasheet-usen-2022-07-13-a-print.pdf
+- **DuraForm FR 106** (`3d-systems-duraform-fr-106`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-duraform-fr-106-datasheet-us-en-2025-03-04-web.pdf
+- **DuraForm Flex TPU** (`3d-systems-duraform-flex-tpu`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2017-02/3D-Systems_DuraForm_TPU_Elastomer_SLS_Datasheet_09.23.16_USEN_WEB.pdf
+- **DuraForm TPU 90A** (`3d-systems-duraform-tpu-90a`) — SLS, 3D Systems. Source: https://www.3dsystems.com/sites/default/files/2025-04/3d-systems-duraform-tpu-90a-datasheet-us-en-2025-04-03-web.pdf
+- **CastForm PS** (`3d-systems-castform-ps`) — SLS, 3D Systems. Source: https://www.3dsystems.com/materials/castform-ps
+- **SAF PA12** (`stratasys-saf-pa12`) — SAF, Stratasys. Source: https://www.stratasys.com/contentassets/09b8f05c09914d40a96127cc609978cd/mds_saf_pa12-extended_0724a.pdf?v=4a240c
+- **SAF PA12 Powered by Evonik** (`stratasys-saf-pa12-powered-by-evonik`) — SAF, Stratasys. Source: https://www.stratasys.com/siteassets/materials/materials-catalog/saf-materials/saf-pa12-by-evonik/mds_saf_pa12-powered-by-evonik_0326a.pdf?v=496cea
+- **High Yield PA11** (`stratasys-high-yield-pa11`) — SAF, Stratasys. Source: https://www.stratasys.com/siteassets/materials/materials-catalog/saf-materials/pa11/mds_saf_pa11_0724a.pdf?v=48f73b
+- **SAF PP (Polypropylene)** (`stratasys-saf-pp-polypropylene`) — SAF, Stratasys. Source: https://www.stratasys.com/siteassets/materials/materials-catalog/saf-materials/pp/mds_saf_pp_0624a.pdf?v=48f4a8
+- **SAF ReLife PA12** (`stratasys-saf-relife-pa12`) — SAF, Stratasys. Source: https://www.stratasys.com/en/materials/materials-catalog/saf-materials/saf-relife-pa12/
+- **PA12 (HSS)** (`voxeljet-pa12-hss`) — HSS, voxeljet. Source: https://www.voxeljet.com/wp-content/uploads/2021/01/material-data-sheet-hss.pdf
+- **TPU (HSS)** (`voxeljet-tpu-hss`) — HSS, voxeljet. Source: https://www.voxeljet.com/wp-content/uploads/2021/01/material-data-sheet-hss.pdf
+- **Ultrasint PA11** (`basf-forward-am-ultrasint-pa11`) — SLS, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/pa-11-line/ultrasint-pa11/
+- **Ultrasint PA11 Black** (`basf-forward-am-ultrasint-pa11-black`) — SLS, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/pa-11-line/ultrasint-pa11-black/
+- **Ultrasint PA11 Black CF** (`basf-forward-am-ultrasint-pa11-black-cf`) — SLS, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/pa-11-line/ultrasint-pa11-black-cf/
+- **PA11 RCF** (`basf-forward-am-pa11-rcf`) — SLS, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/pa-11-line/pa11-rcf/
+- **Ultrasint PA11 ESD** (`basf-forward-am-ultrasint-pa11-esd`) — SLS, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/pa-11-line/ultrasint-pa11-esd/
+- **Ultrasint PP 1400 Black** (`basf-forward-am-ultrasint-pp-1400-black`) — SLS, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/pp-line/ultrasint-pp-1400-black/
+- **Ultrasint TPU01** (`basf-forward-am-ultrasint-tpu01`) — MJF, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/tpu-line/ultrasint-tpu01/
+- **Ultrasint TPU 88A** (`basf-forward-am-ultrasint-tpu-88a`) — MJF, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/tpu-line/ultrasint-tpu-88a/
+- **Ultrasint TPU 88A Black** (`basf-forward-am-ultrasint-tpu-88a-black`) — MJF, BASF Forward AM. Source: https://forward-am.com/material-portfolio/ultrasint-powders-for-powder-bed-fusion-pbf/tpu-line/ultrasint-tpu-88a-black/
+- **PA6X BLK** (`tpm3d-pa6x-blk`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/pa6x-blk-dark-grey-polyamide-613/
+- **Precimid1130 88A** (`tpm3d-precimid1130-88a`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1130-88a-natural-white-tpu-material/
+- **Precimid1171 FR BLK** (`tpm3d-precimid1171-fr-blk`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1171-fr-blk-flame-retardant-ash-black-nylon-12-powder/
+- **Precimid1171 GF30 FR BLK** (`tpm3d-precimid1171-gf30-fr-blk`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1171-gf30-fr-blk-glass-filled-flame-retardant-ash-black-nylon-12-powder/
+- **Precimid1172Pro BLK** (`tpm3d-precimid1172pro-blk`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1172pro-blk-black-pa12-powder/
+- **Precimid1172Pro** (`tpm3d-precimid1172pro`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1172pro-bright-white-pa12-powder/
+- **Precimid1172Pro GF30 BLK** (`tpm3d-precimid1172pro-gf30-blk`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1172pro-gf30-blk-ash-black-glass-filled-nylon-12-powder/
+- **Precimid1171Pro** (`tpm3d-precimid1171pro`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1171pro-biocompatible-white-nylon-12/
+- **Precimid1171Pro AF40** (`tpm3d-precimid1171pro-af40`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1171pro-af40-metallic-grey-aluminum-filled-nylon-12-powder/
+- **Precimid1176Pro BLK** (`tpm3d-precimid1176pro-blk`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1176pro-blk-black-nylon-12-powder/
+- **Precimid1176Pro GF30 BLK** (`tpm3d-precimid1176pro-gf30-blk`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1176pro-gf30-blk-glass-filled-black-nylon-12/
+- **Precimid1180** (`tpm3d-precimid1180`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1180-natural-white-nylon-11/
+- **Precimid1180 BLK** (`tpm3d-precimid1180-blk`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1180-blk-black-nylon-11/
+- **Precimid1174Pro CF** (`tpm3d-precimid1174pro-cf`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/precimid1174pro-cf-carbon-fiber-reinforced-black-nylon-12-powder/
+- **TPM3D PEEK IND** (`tpm3d-peek-ind`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/tpm3d-peek-ind-yellowish-black-peek/
+- **TPM3D PEKK IND** (`tpm3d-pekk-ind`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/tpm3d-pekk-ind-yellowish-black-pekk/
+- **TPM3D PP Pro** (`tpm3d-pp-pro`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/tpm3d-pp-pro-white-polypropylene/
+- **TPM3D PPS IND** (`tpm3d-pps-ind`) — SLS, TPM3D. Source: https://english.tpm3d.com/material/tpm3d-pps-ind-yellowish-black-pps-material/
+- **FS3300PA** (`farsoon-fs3300pa`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs3300pa/
+- **FS3201PA-F** (`farsoon-fs3201pa-f`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs3201pa-f/
+- **FS3250MF** (`farsoon-fs3250mf`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs3250mf/
+- **FS3401GB** (`farsoon-fs3401gb`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs3401gb/
+- **FS3401GB-F** (`farsoon-fs3401gb-f`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs3401gb-f/
+- **FS4100PA** (`farsoon-fs4100pa`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs4100pa/
+- **FS6140GF** (`farsoon-fs6140gf`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs6140gf/
+- **FS8100PPS-GF** (`farsoon-fs8100pps-gf`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs8100pps/
+- **FS1088A-TPU** (`farsoon-fs1088a-tpu`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs1088a-tpu/
+- **FS1092A-TPU** (`farsoon-fs1092a-tpu`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs1092a-tpu/
+- **Ultrasint PP nat 01** (`farsoon-ultrasint-pp-nat-01`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/ultrasint-pp-nat-01/
+- **LUVOSINT TPU X92A-1064 WT** (`farsoon-luvosint-tpu-x92a-1064-wt`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/luvosint-tpu-x92a-1064-wt/
+- **FS3200PA-F** (`farsoon-fs3200pa-f`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs3200pa-f/
+- **FS6130CF-F** (`farsoon-fs6130cf-f`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs6130cf-f/
+- **FS6140GF-F** (`farsoon-fs6140gf-f`) — SLS, Farsoon. Source: https://www.farsoon-gl.com/jhwcl/fs6140gf-f/
+
 ## 2026-12-07
 
 Imported the existing site unchanged. No data changes.
