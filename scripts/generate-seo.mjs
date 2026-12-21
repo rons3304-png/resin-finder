@@ -41,6 +41,7 @@ const PROPS = [
   { key: "hdt_0_45_mpa_c", label: "HDT @ 0.45 MPa (66 psi)", short: "HDT at 0.45 MPa", unit: "°C", group: "Thermal" },
   { key: "hdt_1_82_mpa_c", label: "HDT @ 1.82 MPa (264 psi)", short: "HDT at 1.82 MPa", unit: "°C", group: "Thermal" },
   { key: "tg_c", label: "Glass Transition (Tg)", short: "Glass transition", unit: "°C", group: "Thermal" },
+  { key: "thermal_conductivity_w_mk", label: "Thermal Conductivity", short: "Thermal conductivity", unit: "W/m·K", group: "Thermal" },
   { key: "viscosity_mpa_s", label: "Viscosity @ 25 °C", short: "Viscosity", unit: "mPa·s", group: "General" },
   { key: "density_g_cm3", label: "Density", short: "Density", unit: "g/cm³", group: "General" },
   { key: "water_absorption_pct", label: "Water Absorption (24 h)", short: "Water absorption", unit: "%", group: "General" },

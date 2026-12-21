@@ -2,6 +2,68 @@
 
 Every data change is logged with: date, resin, field, old value, new value, source URL.
 
+## 2026-12-21
+
+Added the `thermal_conductivity_w_mk` field (Thermal Conductivity, W/m·K) to every catalog row. Unpublished values stay `null`. 42 materials received a verified numeric value from official manufacturer sources; 6 materials publish only a range, so the numeric field stays `null` and the range is recorded in `notes`. `property_count` increased by 1 on the 42 populated rows. `meta.stats.property_coverage.thermal_conductivity_w_mk` is 42. `meta.stats.avg_properties_per_resin` is 5. `meta.built` is `2026-12-21`. Existing `datasheet_url` values were not changed. Where the thermal-conductivity source URL differs from the row's `datasheet_url`, the source URL was added to `notes`.
+
+The finder now lists Thermal Conductivity in `PROPS` (Thermal group, `better: null`), the Thermal filter slider, table sorting, the column picker, radar axes, scatter X/Y selectors, CSV export, the About property-coverage section, and the detail dialog Thermal table. Default columns and default radar axes are unchanged. Static SEO pages were regenerated from `scripts/generate-seo.mjs`.
+
+### Numeric thermal conductivity values
+
+- **LithaLox 350** (`lithoz-lithalox-350`) — 29 W/m·K. Source: https://www.lithoz.com/wp-content/uploads/2024/12/Lithoz_Materialfolder_EN_WEB.pdf. Existing datasheet_url left unchanged: https://www.lithoz.com/en/materials/.
+- **LithaLox HP 500** (`lithoz-lithalox-hp-500`) — 37 W/m·K. Source: https://www.lithoz.com/wp-content/uploads/2024/12/Lithoz_Materialfolder_EN_WEB.pdf. Existing datasheet_url left unchanged: https://www.lithoz.com/en/materials/.
+- **LithaNit 780** (`lithoz-lithanit-780`) — 28 W/m·K. Source: https://www.lithoz.com/wp-content/uploads/2024/12/Lithoz_Materialfolder_EN_WEB.pdf. Existing datasheet_url left unchanged: https://www.lithoz.com/en/materials/.
+- **LithaFlux 211** (`lithoz-lithaflux-211`) — 211 W/m·K. Source: https://www.lithoz.com/wp-content/uploads/2024/12/Lithoz_Materialfolder_EN_WEB.pdf. Existing datasheet_url left unchanged: https://www.lithoz.com/en/materials/.
+- **LithaCon ATZ 980** (`lithoz-lithacon-atz-980`) — 6 W/m·K. Source: https://www.lithoz.com/wp-content/uploads/2025/11/Lithoz_Materialfolder_EN_Digital.pdf. Existing datasheet_url left unchanged: https://www.lithoz.com/en/materials/.
+- **AdmaPrint A130** (`admatec-admaprint-a130`) — 30 W/m·K. Source: https://admateceurope.com/ceramics/. Existing datasheet_url left unchanged: https://admateceurope.com/ceramics.
+- **Alumina 4N Resin** (`formlabs-alumina-4n`) — 32 W/m·K. Source: https://media.formlabs.com/m/35a40632d8faa55d/original/-ENUS-Alumina-4N-TDS.pdf. Existing datasheet_url left unchanged: https://formlabs.com/materials/ceramic/.
+- **DuraForm PA** (`3d-systems-duraform-pa`) — 0.7 W/m·K. Source: https://www.3dsystems.com/sites/default/files/2017-03/3D-Systems_DuraForm_PA_DATASHEET_USEN_2017.03.22_a_WEB.pdf.
+- **DuraForm GF** (`3d-systems-duraform-gf`) — 0.47 W/m·K. Source: https://www.3dsystems.com/sites/default/files/2017-06/3D-Systems_DuraForm_GF_DATASHEET_USEN_2017.06.08_WEB.pdf.
+- **DuraForm HST Composite** (`3d-systems-duraform-hst-composite`) — 0.29 W/m·K. Source: https://www.3dsystems.com/sites/default/files/2025-12/3d-systems-duraform-hst-datasheet-usen-2020-06-11-web-b.pdf.
+- **DuraForm ProX PA** (`3d-systems-duraform-prox-pa`) — 0.21 W/m·K. Source: https://www.3dsystems.com/sites/default/files/2022-02/3d-systems-duraform-prox-pa-sls-datasheet-usen-2022-02-11-a-print.pdf.
+- **DuraForm ProX GF** (`3d-systems-duraform-prox-gf`) — 0.33 W/m·K. Source: https://www.3dsystems.com/sites/default/files/2020-07/3d-systems-duraform-prox-gf-plastic-sls-datasheet-usen-2020-06-10-web.pdf.
+- **DuraForm ProX AF+** (`3d-systems-duraform-prox-afplus`) — 0.42 W/m·K. Source: https://www.3dsystems.com/sites/default/files/2017-12/3d-systems-duraForm-prox-af%2B-datasheet-usen-2017-10-10-web.pdf.
+- **DuraForm ProX HST Composite** (`3d-systems-duraform-prox-hst-composite`) — 0.29 W/m·K. Source: https://www.3dsystems.com/sites/default/files/2023-02/3d-systems-duraform-hst-composite-sls-datasheet-usen-2023-02-10-a-print.pdf.
+- **SAF PA12** (`stratasys-saf-pa12`) — 0.192 W/m·K. Source: https://www.stratasys.com/contentassets/09b8f05c09914d40a96127cc609978cd/mds_saf_pa12-extended_0724a.pdf?v=4a240c.
+- **High Yield PA11** (`stratasys-high-yield-pa11`) — 0.263 W/m·K. Source: https://www.stratasys.com/siteassets/materials/materials-catalog/saf-materials/pa11/mds_saf_pa11_0724a.pdf?v=48f73b.
+- **SAF PP (Polypropylene)** (`stratasys-saf-pp-polypropylene`) — 0.196 W/m·K. Source: https://www.stratasys.com/siteassets/materials/materials-catalog/saf-materials/pp/mds_saf_pp_0624a.pdf?v=48f4a8.
+- **3D 3843 HDT60 High Toughness** (`loctite-3d-3843`) — 0.21 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-3843-HDT60-High-Tough. Existing datasheet_url left unchanged: https://design.engineering.ucdavis.edu/sites/g/files/dgvnsk10031/files/inline-files/Loctite-3D-3843-HDT60-High-Tough.pdf.
+- **3D 3172 HDT50 High Impact** (`loctite-3d-3172`) — 0.2 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-3172-HDT50-High-Impact. Existing datasheet_url left unchanged: https://www.loctiteam.com/data-sheets/.
+- **3D 3860 HDT180 High Temperature** (`loctite-3d-3860`) — 0.19 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-3860. Existing datasheet_url left unchanged: https://www.loctiteam.com/wp-content/uploads/2022/11/Loctite-3D-3860-2022_11_10.pdf.
+- **3D 3955 HDT280 FST** (`loctite-3d-3955`) — 0.22 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-3955.
+- **3D IND147 HDT230 High Heat** (`loctite-3d-ind147`) — 0.2 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND147.
+- **3D IND3380 ESD** (`loctite-3d-ind3380`) — 0.2 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND3380.
+- **3D IND402 A70 High Rebound** (`loctite-3d-ind402`) — 0.16 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND402-A70-High-Rebound. Existing datasheet_url left unchanged: https://www.loctiteam.com/data-sheets/.
+- **3D IND405 HDT50 High Elongation** (`loctite-3d-ind405`) — 0.18 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND405-HDT50-High-Elongation. Existing datasheet_url left unchanged: https://www.loctiteam.com/wp-content/uploads/2023/02/Loctite-3D-IND405-HDT50-High-Elongation-2023_02_06.pdf.
+- **3D IND406 HDT100 Tough** (`loctite-3d-ind406`) — 0.206 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND406.
+- **3D IND475 A60 Elastomer** (`loctite-3d-ind475`) — 0.17 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND475-A60-High-Rebound. Existing datasheet_url left unchanged: https://www.loctiteam.com/data-sheets/.
+- **3D MED414 Elastomer A50** (`loctite-3d-med414`) — 0.2 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-MED414-A50-Blue.
+- **3D IND3785** (`henkel-loctite-3d-ind3785`) — 0.15 W/m·K. Source: https://dm.henkel-dam.com/is/content/henkel/LOCTITE-3D-IND3785. Existing datasheet_url left unchanged: https://www.loctiteam.com/production-resins/.
+- **CE 221** (`carbon-ce-221`) — 0.17 W/m·K. Source: https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_ce-221.pdf.
+- **EPX 150** (`carbon-epx-150`) — 0.176 W/m·K. Source: https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_epx-150.pdf.
+- **EPX 82** (`carbon-epx-82`) — 0.2 W/m·K. Source: https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_epx-82.pdf.
+- **EPX 86FR** (`carbon-epx-86fr`) — 0.2 W/m·K. Source: https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_epx-86fr.pdf.
+- **FPU 50** (`carbon-fpu-50`) — 0.14 W/m·K. Source: https://docs.carbon3d.com/files/technical-data-sheets/tds_carbon_fpu-50.pdf.
+- **xABS3843** (`nexa3d-xabs3843`) — 0.21 W/m·K. Source: https://nexa3d.com/wp-content/uploads/2022/03/Nexa3D-xABS3843-TDS-2024-v2.pdf. Existing datasheet_url left unchanged: https://www.pxdental.com/product_img/Nexa3D_2023_MaterialGuide.pdf.
+- **xPEEK147** (`nexa3d-xpeek147`) — 0.2 W/m·K. Source: https://nexa3d.com/wp-content/uploads/2022/03/Nexa3D-xPEEK147-TDS-2024-v1.pdf. Existing datasheet_url left unchanged: https://www.pxdental.com/product_img/Nexa3D_2023_MaterialGuide.pdf.
+- **xFLEX475** (`nexa3d-xflex475`) — 0.17 W/m·K. Source: https://nexa3d.com/wp-content/uploads/2022/03/Nexa3D-xFLEX475-Black-TDS-2024-v2.pdf. Existing datasheet_url left unchanged: https://www.pxdental.com/product_img/Nexa3D_2023_MaterialGuide.pdf.
+- **xFLEX402** (`nexa3d-xflex402`) — 0.16 W/m·K. Source: https://nexa3d.com/wp-content/uploads/2022/11/Nexa3D-xFLEX402-TDS-2024-v1.pdf. Existing datasheet_url left unchanged: https://www.pxdental.com/product_img/Nexa3D_2023_MaterialGuide.pdf.
+- **xPP405** (`nexa3d-xpp405`) — 0.19 W/m·K. Source: https://nexa3d.com/wp-content/uploads/2022/03/Nexa3D-xPP405-Black-TDS-2024-v1.pdf.
+- **xCERAMIC3280** (`nexa3d-xceramic3280`) — 0.47 W/m·K. Source: https://nexa3d.com/wp-content/uploads/2022/11/Nexa3D-xCERAMIC3280-TDS-2024.pdf. Existing datasheet_url left unchanged: https://www.pxdental.com/product_img/Nexa3D_2023_MaterialGuide.pdf.
+- **P3 Dura56 by LOCTITE** (`stratasys-p3-dura-56`) — 0.211 W/m·K. Source: https://www.stratasys.com/contentassets/8683847941874255a2b75f3003689748/stratasys-dura-56-from-loctite-tds-20210820-1.pdf?v=49d993. Existing datasheet_url left unchanged: https://tech-labs.com/sites/default/files/pdf-files/Stratasys%20Dura56%20-%20Material%20Data%20Sheet%20(Technical).pdf.
+- **P3 Stretch IND475** (`stratasys-p3-stretch-ind475`) — 0.17 W/m·K. Source: https://www.stratasys.com/contentassets/ca51eee92cfe47448c68c3cb23cda0ae/mds_p3_p3stretchind475_0325a.pdf?v=4a528b.
+
+### Range-only thermal conductivity notes
+
+These rows keep `thermal_conductivity_w_mk: null`. The published range is stored in `notes` only.
+
+- **LithaCon 3Y 210** (`lithoz-lithacon-3y-210`) — Thermal conductivity 2.5–3.0 W/(m·K), sintered ceramic, measured at 20 °C (range only, not stored as a single number). Source: https://www.lithoz.com/wp-content/uploads/2024/12/Lithoz_Materialfolder_EN_WEB.pdf. Existing datasheet_url left unchanged: https://www.lithoz.com/en/materials/.
+- **AdmaPrint Z130** (`admatec-admaprint-z130`) — Thermal conductivity 2–3 W/mK, sintered (range only, not stored as a single number). Admatec states the values are typical for this type of material. Source: https://admateceurope.com/ceramics/. Existing datasheet_url left unchanged: https://admateceurope.com/ceramics.
+- **3D IND249 High Stiffness** (`loctite-3d-ind249`) — Thermal conductivity 0.2–0.21 W/(m·K), ASTM D5930, post processed (range only, not stored as a single number). Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND249-BK. Existing datasheet_url left unchanged: https://www.loctiteam.com/data-sheets/.
+- **3D IND403 HDT80** (`loctite-3d-ind403`) — Thermal conductivity 220–224 mW/(m·K) (= 0.220–0.224 W/(m·K)), ASTM D5930, post processed, Black (range only, not stored as a single number); Natural colour is 201–202 mW/(m·K). Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND403. Existing datasheet_url left unchanged: https://www.loctiteam.com/data-sheets/.
+- **3D IND6845** (`loctite-3d-ind6845`) — Thermal conductivity 0.20–0.21 W/(m·K), ASTM D5930, post processed (range only, not stored as a single number). Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-IND6845. Existing datasheet_url left unchanged: https://www.loctiteam.com/data-sheets/.
+- **3D PRO410** (`loctite-3d-pro410`) — Thermal conductivity 0.204–0.206 W/(m*K), ASTM D5930, post processed (range only, not stored as a single number). Source: https://dm.henkel-dam.com/is/content/henkel/Loctite-3D-PRO410-High-Accuracy. Existing datasheet_url left unchanged: https://www.loctiteam.com/data-sheets/.
+
 ## 2026-12-20
 
 Added 94 verified polymer powder bed fusion materials (75 SLS, 12 MJF, 5 SAF, 2 HSS). Existing 802 photopolymer resin rows were left unchanged. Catalog total is 896 materials. `meta.built` is `2026-12-20`.
