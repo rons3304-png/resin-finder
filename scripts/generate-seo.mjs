@@ -41,6 +41,7 @@ const PROPS = [
   { key: "hdt_0_45_mpa_c", label: "HDT @ 0.45 MPa (66 psi)", short: "HDT at 0.45 MPa", unit: "°C", group: "Thermal" },
   { key: "hdt_1_82_mpa_c", label: "HDT @ 1.82 MPa (264 psi)", short: "HDT at 1.82 MPa", unit: "°C", group: "Thermal" },
   { key: "tg_c", label: "Glass Transition (Tg)", short: "Glass transition", unit: "°C", group: "Thermal" },
+  { key: "thermal_conductivity_w_mk", label: "Thermal Conductivity", short: "Thermal conductivity", unit: "W/m·K", group: "Thermal" },
   { key: "viscosity_mpa_s", label: "Viscosity @ 25 °C", short: "Viscosity", unit: "mPa·s", group: "General" },
   { key: "density_g_cm3", label: "Density", short: "Density", unit: "g/cm³", group: "General" },
   { key: "water_absorption_pct", label: "Water Absorption (24 h)", short: "Water absorption", unit: "%", group: "General" },
@@ -101,7 +102,7 @@ const CATEGORY_DEFS = [
 ];
 
 const LOGO = `<svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 6.5v13L16 29 5 22.5v-13z"/><path d="M16 3v26M5 9.5l11 6.5 11-6.5"/></svg>`;
-const SITE_NAME = "Resin Finder";
+const SITE_NAME = "MaterialFinder";
 const PBF_TECHS = new Set(["SLS", "MJF", "SAF", "HSS"]);
 
 function isPowder(resin) {
