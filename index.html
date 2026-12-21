@@ -1,5 +1,5 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Resin Finder compares photopolymer resins for DLP, LCD/MSLA, SLA and related vat printers with polymer powder bed fusion materials for SLS, MJF, SAF and HSS."><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Resin Finder</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="MaterialFinder compares photopolymer resins for DLP, LCD/MSLA, SLA and related vat printers with polymer powder bed fusion materials for SLS, MJF, SAF and HSS."><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>MaterialFinder</title>
 <style>
 /* ---------- tokens (reference palette from the dataviz method; light + selected dark) ---------- */
 :root {
@@ -319,7 +319,7 @@ a { color: var(--accent); }
 <header class="topbar">
   <div class="brand">
     <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 6.5v13L16 29 5 22.5v-13z"/><path d="M16 3v26M5 9.5l11 6.5 11-6.5"/></svg>
-    <span class="brand-name">Resin Finder</span>
+    <span class="brand-name">MaterialFinder</span>
     <span class="brand-sub" id="brand-count"></span>
   </div>
   <nav class="views" aria-label="Views">
@@ -1877,7 +1877,7 @@ window.RF = window.RF || {};
     const st = data.meta.stats || {}; const el = document.getElementById('about-body');
     const conf = st.by_confidence || {}; const groups = st.by_category_group || {};
     el.innerHTML = `
-      <p>This finder compares <b>${data.resins.length}</b> materials from <b>${st.manufacturers || '—'}</b> manufacturers across <b>${st.categories || '—'}</b> categories: photopolymer resins and polymer powder bed fusion materials, plus <b>${data.printers.length}</b> DLP, LCD/MSLA and projection-class printers. Data build: ${RF.esc(data.meta.built || '—')}.</p>
+      <p>MaterialFinder compares <b>${data.resins.length}</b> materials from <b>${st.manufacturers || '—'}</b> manufacturers across <b>${st.categories || '—'}</b> categories: photopolymer resins and polymer powder bed fusion materials, plus <b>${data.printers.length}</b> DLP, LCD/MSLA and projection-class printers. Data build: ${RF.esc(data.meta.built || '—')}.</p>
       <p><b>Scope.</b> Photopolymer resins printable on mask- or projection-based vat printers are included: DLP (385/405 nm), LCD/MSLA, Carbon DLS, Stratasys Origin P3, Nexa3D LSPc, BMF PµSL and Lithoz LCM. Polymer powder bed fusion materials are included for SLS, MJF, SAF and HSS.</p>
       <p><b>Values</b> are published manufacturer technical data sheet properties, in fixed units (MPa, %, J/m, °C, mPa·s). Photopolymer figures are post-cured values where the datasheet reports them that way. Each record carries a confidence flag: ● <i>datasheet</i> (read from the TDS), ◐ <i>approximate</i> (recalled or rounded), ○ <i>estimated</i> (typical for the class). Breakdown: ${Object.entries(conf).map(([k, v]) => `${k} ${v}`).join(', ') || '—'}.</p>
       <p><b>By segment:</b> ${Object.entries(groups).map(([k, v]) => `${k} ${v}`).join(' · ') || '—'}.</p>

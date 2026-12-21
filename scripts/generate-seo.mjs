@@ -102,7 +102,7 @@ const CATEGORY_DEFS = [
 ];
 
 const LOGO = `<svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 6.5v13L16 29 5 22.5v-13z"/><path d="M16 3v26M5 9.5l11 6.5 11-6.5"/></svg>`;
-const SITE_NAME = "Resin Finder";
+const SITE_NAME = "MaterialFinder";
 const PBF_TECHS = new Set(["SLS", "MJF", "SAF", "HSS"]);
 
 function isPowder(resin) {

@@ -8,6 +8,8 @@ Added the `thermal_conductivity_w_mk` field (Thermal Conductivity, W/m·K) to ev
 
 The finder now lists Thermal Conductivity in `PROPS` (Thermal group, `better: null`), the Thermal filter slider, table sorting, the column picker, radar axes, scatter X/Y selectors, CSV export, the About property-coverage section, and the detail dialog Thermal table. Default columns and default radar axes are unchanged. Static SEO pages were regenerated from `scripts/generate-seo.mjs`.
 
+The site’s visible name changed from Resin Finder to **MaterialFinder** in the finder title, meta description, header brand, About-facing copy, README title, and generated SEO titles, headers, breadcrumbs, and JSON-LD. Catalog field names, `window.RESIN_DATA`, the GitHub repository URL, and the live GitHub Pages base URL `https://rons3304-png.github.io/resin-finder/` are unchanged.
+
 ### Numeric thermal conductivity values
 
 - **LithaLox 350** (`lithoz-lithalox-350`) — 29 W/m·K. Source: https://www.lithoz.com/wp-content/uploads/2024/12/Lithoz_Materialfolder_EN_WEB.pdf. Existing datasheet_url left unchanged: https://www.lithoz.com/en/materials/.

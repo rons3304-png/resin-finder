@@ -1,6 +1,6 @@
-# resin-finder
+# MaterialFinder
 
-DLP/SLA resin finder. The interactive tool is the single static file `index.html`. GitHub Pages serves this repository as-is (`.nojekyll` is present). There is no site build and no GitHub Actions workflow.
+MaterialFinder compares photopolymer resins and polymer powder-bed materials. The interactive tool is the single static file `index.html`. GitHub Pages serves this repository (`resin-finder`) as-is (`.nojekyll` is present). There is no site build and no GitHub Actions workflow. The live site remains at `https://rons3304-png.github.io/resin-finder/`.
 
 ## Static SEO pages
 
