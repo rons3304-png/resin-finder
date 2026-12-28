@@ -4763,3 +4763,143 @@ Third pass, 2026-12-07. One new row. No existing value was overwritten.
 No catalog values were added or changed. `index.html` is unchanged. Static resin, comparison, and category pages were generated from the existing `window.RESIN_DATA`.
 
 Regenerated from the merged 802-row catalog: 802 resin pages, 394 comparison pages, 3 category pages, and 1,200 sitemap URLs. Comparison pages the generator no longer produces were removed.
+
+## 2026-12-20 — weekly link check
+
+Replaced broken datasheet / manufacturer-page links with the manufacturer's current official URL. Only `datasheet_url` changed; no rows or other values were changed or deleted. Static SEO pages were regenerated from the updated catalog.
+
+#### Spot-A Materials — Spot-LV (spot-a-spot-lv)
+- Datasheet URL: 'http://spotamaterials.com/product/spot-lv-1kg-miicraft/' → 'https://spotamaterials.com/products/spot-lv'
+- Source: https://spotamaterials.com/products/spot-lv (Spot-A Materials official store product page (Spot-LV); checked 2026-12-20)
+
+#### Dreve — FotoDent biobased model (dreve-fotodent-biobased-model)
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'https://dentamidshop.dreve.de/dentamiden/fotodentr-biobased-model-385-nm-5509.html'
+- Source: https://dentamidshop.dreve.de/dentamiden/fotodentr-biobased-model-385-nm-5509.html (Dreve official Dentamid shop product page, linked from the official 3D printing resins category; checked 2026-12-20)
+
+#### Dreve — FotoDent gingiva (dreve-fotodent-gingiva)
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'https://dentamidshop.dreve.de/dentamiden/fotodentr-gingiva-385-nm-4525.html'
+- Source: https://dentamidshop.dreve.de/dentamiden/fotodentr-gingiva-385-nm-4525.html (Dreve official Dentamid shop product page, linked from the official 3D printing resins category; checked 2026-12-20)
+
+#### Dreve — FotoDent splint (dreve-fotodent-splint)
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'https://dentamidshop.dreve.de/dentamiden/fotodentr-splint-405-nm-5882.html'
+- Source: https://dentamidshop.dreve.de/dentamiden/fotodentr-splint-405-nm-5882.html (Dreve official Dentamid shop product page, linked from the official 3D printing resins category; checked 2026-12-20)
+
+#### Dreve — FotoDent tray2 (dreve-fotodent-tray2)
+- Datasheet URL: 'https://dentamidshop.dreve.de/dentamiden/3d-druck/' → 'https://dentamidshop.dreve.de/dentamiden/fotodentr-tray2-385-405-nm-5844.html'
+- Source: https://dentamidshop.dreve.de/dentamiden/fotodentr-tray2-385-405-nm-5844.html (Dreve official Dentamid shop product page, linked from the official 3D printing resins category; checked 2026-12-20)
+
+#### Formlabs — Alumina 4N Resin (formlabs-alumina-4n)
+- Datasheet URL: 'https://formlabs.com/materials/ceramic/' → 'https://formlabs.com/products/ceramic-alumina-4n-resin/'
+- Source: https://formlabs.com/products/ceramic-alumina-4n-resin/ (Formlabs official site product page; checked 2026-12-20)
+
+#### Formlabs — Form 3L (printer, formlabs-form-3l)
+- Manufacturer page URL (printer datasheet_url): 'https://formlabs.com/support/What-is-the-build-volume-of-the-Form-3L-and-Form-3BL/' → 'https://formlabs.com/3d-printers/form-3l/'
+- Source: https://formlabs.com/3d-printers/form-3l/ (Formlabs official site printer product page; checked 2026-12-20)
+
+#### Phrozen — Onyx Impact Plus Resin (phrozen-onyx-impact-plus)
+- Datasheet URL: 'https://global.phrozen3d.com/products/impact-plus-resin' → 'https://us.phrozen3d.com/products/impact-plus-resin'
+- Source: https://us.phrozen3d.com/products/impact-plus-resin (Phrozen official US store product page; checked 2026-12-20)
+
+#### Phrozen — Sonic Mighty 12K (printer, phrozen-sonic-mighty-12k)
+- Manufacturer page URL (printer datasheet_url): 'https://phrozen3d.com/en/products/sonic-mighty-12k' → 'https://info.phrozen3d.com/products/sonic-mighty-12k'
+- Source: https://info.phrozen3d.com/products/sonic-mighty-12k (Phrozen official manufacturer site product page; checked 2026-12-20)
+
+#### Prusa Research — Resin Model+ (prusa-prusament-resin-model-plus)
+- Datasheet URL: 'https://prusament.com/resin-material/prusament-resin-model-plus/' → 'https://prusament.com/resin-material/prusament-resin-model-2/'
+- Source: https://prusament.com/resin-material/prusament-resin-model-2/ (Prusament official site; page title is 'Prusament Resin Model+'; checked 2026-12-20)
+
+#### Dentsply Sirona — Lucitone Digital IPN 3D Premium Tooth Resin (dentsply-lucitone-digital-ipn)
+- Datasheet URL: 'https://www.dentsplysirona.com/en-us/discover/discover-by-brand/lucitone-digital-print.html' → 'https://www.dentsplysirona.com/en-us/discover/discover-by-brand/lucitone-digital-print-denture-system/lucitone-digital-ipn.html'
+- Source: https://www.dentsplysirona.com/en-us/discover/discover-by-brand/lucitone-digital-print-denture-system/lucitone-digital-ipn.html (Dentsply Sirona official site product page; checked 2026-12-20)
+
+#### Dentsply Sirona — Lucitone Digital Print 3D Denture Resin (dentsply-lucitone-digital-print)
+- Datasheet URL: 'https://www.dentsplysirona.com/en-us/discover/discover-by-brand/lucitone-digital-print.html' → 'https://www.dentsplysirona.com/en-us/discover/discover-by-brand/lucitone-digital-print-denture-system.html'
+- Source: https://www.dentsplysirona.com/en-us/discover/discover-by-brand/lucitone-digital-print-denture-system.html (Dentsply Sirona official site product page; checked 2026-12-20)
+
+#### Dentsply Sirona — Lucitone Digital Value (dentsply-lucitone-digital-value)
+- Datasheet URL: 'https://www.dentsplysirona.com/en-us/discover/discover-by-brand/lucitone-digital-print.html' → 'https://www.dentsplysirona.com/en-us/shop/product-page.html/L-BP-1000209008/lucitone-digital-value.html'
+- Source: https://www.dentsplysirona.com/en-us/shop/product-page.html/L-BP-1000209008/lucitone-digital-value.html (Dentsply Sirona official shop product page; checked 2026-12-20)
+
+#### Lithoz — LithaBone HA 480 (lithoz-lithabone-ha-480)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/calciumphosphate/lithabone-ha-480/'
+- Source: https://www.lithoz.com/en/materials/calciumphosphate/lithabone-ha-480/ (Lithoz official site material page; checked 2026-12-20)
+
+#### Lithoz — LithaBone TCP 300 (lithoz-lithabone-tcp-300)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/calciumphosphate/lithabone-tcp-300/'
+- Source: https://www.lithoz.com/en/materials/calciumphosphate/lithabone-tcp-300/ (Lithoz official site material page; checked 2026-12-20)
+
+#### Lithoz — LithaCon 3Y 210 (lithoz-lithacon-3y-210)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/zirconia/lithacon-3y-210/'
+- Source: https://www.lithoz.com/en/materials/zirconia/lithacon-3y-210/ (Lithoz official site material page; checked 2026-12-20)
+
+#### Lithoz — LithaCon ATZ 980 (lithoz-lithacon-atz-980)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/lithacon-atz-980/'
+- Source: https://www.lithoz.com/en/materials/lithacon-atz-980/ (Lithoz official site material page, linked from the official materials overview; checked 2026-12-20)
+
+#### Lithoz — LithaCore 450 (lithoz-lithacore-450)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/lithacore-450/'
+- Source: https://www.lithoz.com/en/materials/lithacore-450/ (Lithoz official site material page, linked from the official materials overview; checked 2026-12-20)
+
+#### Lithoz — LithaFlux 211 (lithoz-lithaflux-211)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/aluminium-nitride/'
+- Source: https://www.lithoz.com/en/materials/aluminium-nitride/ (Lithoz official site aluminium nitride material page, which describes LithaFlux 211; checked 2026-12-20)
+
+#### Lithoz — LithaLox 350 (lithoz-lithalox-350)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/alumina/lithalox-350/'
+- Source: https://www.lithoz.com/en/materials/alumina/lithalox-350/ (Lithoz official site material page; checked 2026-12-20)
+
+#### Lithoz — LithaLox HP 500 (lithoz-lithalox-hp-500)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/materialoverview/'
+- Source: https://www.lithoz.com/en/materials/materialoverview/ (Lithoz official materials overview, which lists LithaLox HP 500 by name; checked 2026-12-20)
+
+#### Lithoz — LithaLox ZTA 1080 (lithoz-lithalox-zta-1080)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/lithalox-zta-1080/'
+- Source: https://www.lithoz.com/en/materials/lithalox-zta-1080/ (Lithoz official site material page, linked from the official materials overview; checked 2026-12-20)
+
+#### Lithoz — LithaNit 780 (lithoz-lithanit-780)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/lithanit-780/'
+- Source: https://www.lithoz.com/en/materials/lithanit-780/ (Lithoz official site material page, linked from the official materials overview; checked 2026-12-20)
+
+#### Lithoz — LithaGlass (lithoz-lithaglass)
+- Datasheet URL: 'https://www.lithoz.com/en/materials/' → 'https://www.lithoz.com/en/materials/pre-series/'
+- Source: https://www.lithoz.com/en/materials/pre-series/ (Lithoz official site 'Weitere Materialien' (pre-series) page, which describes LithaGlass; checked 2026-12-20)
+
+#### Creality — 8K High Precision Resin (creality-8k-high-precision-resin)
+- Datasheet URL: 'https://store.creality.com/collections/resin' → 'https://store.creality.com/products/lcd-8k-high-precision-uv-curable-resin'
+- Source: https://store.creality.com/products/lcd-8k-high-precision-uv-curable-resin (Creality official store product page; checked 2026-12-20)
+
+#### Creality — Fast Resin (creality-fast-resin)
+- Datasheet URL: 'https://store.creality.com/collections/resin' → 'https://store.creality.com/eu/products/fast-resin-uv-curable-resin-1000g'
+- Source: https://store.creality.com/eu/products/fast-resin-uv-curable-resin-1000g (Creality official store (EU) product page; checked 2026-12-20)
+
+#### Creality — Standard Resin (creality-standard-resin)
+- Datasheet URL: 'https://store.creality.com/collections/resin' → 'https://ca.store.creality.com/products/standard-rigid-lcd-uv-resin-1kg'
+- Source: https://ca.store.creality.com/products/standard-rigid-lcd-uv-resin-1kg (Creality official store (Canada) product page for Standard Rigid LCD UV Resin; checked 2026-12-20)
+
+#### Creality — Water Washable Resin (creality-water-washable-resin)
+- Datasheet URL: 'https://store.creality.com/collections/resin' → 'https://store.creality.com/ca/products/water-washable-lcd-uv-resin-1kg'
+- Source: https://store.creality.com/ca/products/water-washable-lcd-uv-resin-1kg (Creality official store (Canada) product page for Water Washable LCD UV Resin; checked 2026-12-20)
+
+#### Creality — Plant-Based Resin (creality-plant-based-resin)
+- Datasheet URL: 'https://store.creality.com/collections/resin' → 'https://mvip.creality.com/en/goods/goodsDetail/1460'
+- Source: https://mvip.creality.com/en/goods/goodsDetail/1460 (Creality official VIP Mall product page, titled 'PLA-based UV Curable Resin 500g' (bio-based); checked 2026-12-20)
+
+#### Monocure 3D — Burnaway Castable (monocure-3d-burnaway)
+- Datasheet URL: 'https://monocure3d.com.au/wp-content/uploads/2024/01/burnaway_tds_ALL_v2_compressed.pdf' → 'https://monocure3d.com.au/products/burnaway-castable-resin'
+- Source: https://monocure3d.com.au/products/burnaway-castable-resin (Monocure3D official site product page (product page; the old TDS PDF now redirects to a coming-soon page); checked 2026-12-20)
+
+#### Monocure 3D — PRO+ High-Performance (monocure-3d-pro-plus)
+- Datasheet URL: 'https://monocure3d.com.au/product-category/3d-printing-resins/industrial-manufacturing/pro-resins/' → 'https://monocure3d.com.au/products/pro-resin'
+- Source: https://monocure3d.com.au/products/pro-resin (Monocure3D official site product page for PRO+ resin, described there as high-performance; checked 2026-12-20)
+
+#### Monocure 3D — Rapid FLEX100 (monocure-3d-flex100)
+- Datasheet URL: 'https://monocure3d.com.au/wp-content/uploads/2021/05/Flex100-Cheatsheet-New.pdf' → 'https://monocure3d.myshopify.com/products/3d-rapid-flex100-clear'
+- Source: https://monocure3d.myshopify.com/products/3d-rapid-flex100-clear (Monocure 3D official Shopify store product page; checked 2026-12-20)
+
+#### Monocure 3D — Rapid Resin (monocure-3d-rapid)
+- Datasheet URL: 'https://monocure3d.com.au/product-category/3d-printing-resins/' → 'https://monocure3d.myshopify.com/products/rapid-resin'
+- Source: https://monocure3d.myshopify.com/products/rapid-resin (Monocure 3D official Shopify store product page; checked 2026-12-20)
+
+#### Whip Mix — VeriTray (whip-mix-veritray)
+- Datasheet URL: 'https://shop.whipmix.com/veritray-p451.aspx' → 'https://whipmix.com/wp-content/uploads/2026/10/VeriTRAY-IFU-SRL0049-Rev-C-.pdf'
+- Source: https://whipmix.com/wp-content/uploads/2026/10/VeriTRAY-IFU-SRL0049-Rev-C-.pdf (Whip Mix official site; VeriTRAY Instructions for Use PDF (Rev C, 2026); checked 2026-12-20)
