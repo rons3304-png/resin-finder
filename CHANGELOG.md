@@ -2,6 +2,46 @@
 
 Every data change is logged with: date, resin, field, old value, new value, source URL.
 
+## 2026-12-27 — weekly link check
+
+Replaced broken Boston Micro Fabrication datasheet links with the manufacturer's current official datasheet PDFs. The previous URL `https://bmf3d.com/micro-3d-printing-materials/` now redirects to a 404 page. Only `datasheet_url` changed; no rows or other values were changed or deleted. Static SEO pages were regenerated from the updated catalog.
+
+#### Boston Micro Fabrication — BIO (bmf-bio)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/BMF-BIOResin-Datasheet-101624.pdf'
+- Source: https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/BMF-BIOResin-Datasheet-101624.pdf (BMF official site menu link "BIO Resin" datasheet PDF, hosted on BMF's HubSpot file store and linked from https://bmf3d.com/; checked 2026-12-27)
+
+#### Boston Micro Fabrication — BMF MED (bmf-med)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/DATA%20SHEET-BMF-MED-RESIN-051024.pdf'
+- Source: https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/DATA%20SHEET-BMF-MED-RESIN-051024.pdf (BMF official site menu link "BMF MED" datasheet PDF, hosted on BMF's HubSpot file store and linked from https://bmf3d.com/; checked 2026-12-27)
+
+#### Boston Micro Fabrication — CLEAR (bmf-clear)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/DATA%20SHEET-CLEAR%20040626.pdf'
+- Source: https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/DATA%20SHEET-CLEAR%20040626.pdf (BMF official site menu link "CLEAR Resin" datasheet PDF, hosted on BMF's HubSpot file store and linked from https://bmf3d.com/; checked 2026-12-27)
+
+#### Boston Micro Fabrication — FR (bmf-fr)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/BMF-DATA%20SHEET-FR-031325.pdf'
+- Source: https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/BMF-DATA%20SHEET-FR-031325.pdf (BMF official blog "Download the FR datasheet" link on https://bmf3d.com/blog/fr-material-available/; checked 2026-12-27)
+
+#### Boston Micro Fabrication — HT 200 (bmf-ht-200)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/BMF-DataSheet--HT200-101524.pdf'
+- Source: https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/BMF-DataSheet--HT200-101524.pdf (BMF official site menu link "HT 200 Resin" datasheet PDF, hosted on BMF's HubSpot file store and linked from https://bmf3d.com/; checked 2026-12-27)
+
+#### Boston Micro Fabrication — HTF (bmf-htf)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://bmf3d.com/wp-content/uploads/2024/07/DATA-SHEET-HTF-073024.pdf'
+- Source: https://bmf3d.com/wp-content/uploads/2024/07/DATA-SHEET-HTF-073024.pdf (BMF official site media library, English HTF Resin data sheet (DATA SHEET-HTF-073024); checked 2026-12-27)
+
+#### Boston Micro Fabrication — HTL (bmf-htl)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/BMF-Data%20Sheet-HTLResin-101624.pdf'
+- Source: https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/BMF-Data%20Sheet-HTLResin-101624.pdf (BMF official site menu link "HTL Resin" datasheet PDF, hosted on BMF's HubSpot file store and linked from https://bmf3d.com/; checked 2026-12-27)
+
+#### Boston Micro Fabrication — RG (bmf-rg)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://bmf3d.com/wp-content/uploads/2023/10/RG_Harz_Datenblatt2023.pdf'
+- Source: https://bmf3d.com/wp-content/uploads/2023/10/RG_Harz_Datenblatt2023.pdf (BMF official site media library, RG Harz Datenblatt 2023 (German-language RG datasheet published by BMF); checked 2026-12-27)
+
+#### Boston Micro Fabrication — TOUGH (bmf-tough)
+- Datasheet URL: 'https://bmf3d.com/micro-3d-printing-materials/' → 'https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/BMF-Data%20Sheet-Tough%20Resin-101624.pdf'
+- Source: https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/English%20collateral%20for%20QR%20codes/BMF-Data%20Sheet-Tough%20Resin-101624.pdf (BMF official site menu link "TOUGH Resin" datasheet PDF, hosted on BMF's HubSpot file store and linked from https://bmf3d.com/; checked 2026-12-27)
+
 ## 2026-12-20
 
 Added 94 verified polymer powder bed fusion materials (75 SLS, 12 MJF, 5 SAF, 2 HSS). Existing 802 photopolymer resin rows were left unchanged. Catalog total is 896 materials. `meta.built` is `2026-12-20`.
